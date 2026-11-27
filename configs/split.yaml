@@ -1,0 +1,4 @@
+# Fixed once, committed, never changed after Checkpoint 2.
+seed: 42
+test_fraction: 0.30
+stratify_by: organ
