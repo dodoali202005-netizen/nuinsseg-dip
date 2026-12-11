@@ -1,43 +1,406 @@
-# nuinsseg-dip — Nuclei Instance Segmentation & Morphological Analysis
 
-A classical **Digital Image Processing (DIP)** project focused on automated nuclei segmentation and morphological analysis in H&E-stained histopathology images, built on the **NuInsSeg** dataset.
+# NuInsSeg-DIP
 
-> **Status:** Work in progress (Milestones 1 & 2 completed). Full pipeline benchmarks, ablation results, and usage instructions will be updated upon project completion.
+## Classical Nuclei Segmentation and Morphological Analysis
 
----
+A classical Digital Image Processing (DIP) project for CSE281,
+focused on automated nuclei segmentation and morphological
+analysis in H&E-stained histopathology images.
 
-## Project Overview
+The project uses classical image processing techniques without
+machine learning or deep learning models.
 
-Accurate segmentation of cell nuclei in histopathology slides is a foundational step in digital pathology workflows such as cell counting, nuclear morphometry, and tissue analysis. Rather than relying on black-box deep learning models, this project investigates how well-structured **classical image processing pipelines** perform across diverse tissue types, staining variations, and densely packed cellular regions.
+## Project Status
 
-Key objectives:
-- Build a reproducible, modular classical DIP pipeline for nuclei segmentation and instance separation.
-- Evaluate segmentation quality (pixel-level overlap) and object-level counting/morphological accuracy against manual ground-truth masks.
-- Analyze strengths and failure modes across different organs and staining conditions.
+- Phase 1: Problem formulation and project setup completed.
+- Phase 2: Exploratory image analysis and baselines completed.
+- Phase 3: Algorithm implementation, development experiments,
+  pipeline optimization and integration completed.
+- Final requirements audit and Colab verification pending.
+- Ablation studies and held-out test evaluation pending.
 
----
+## Project Objectives
 
-## Dataset: NuInsSeg
+- Segment nuclei from histopathology images.
+- Investigate classical image enhancement techniques.
+- Compare spatial and frequency-domain filtering methods.
+- Evaluate image restoration under synthetic noise.
+- Compare edge detection and thresholding algorithms.
+- Refine segmentation using mathematical morphology.
+- Extract connected-component measurements.
+- Evaluate segmentation using reproducible quantitative metrics.
 
-This project uses the **NuInsSeg** dataset (*Nuclei Instance Segmentation*), a publicly available multi-organ histopathology benchmark:
+## Dataset
 
-- **Total Images:** 665 H&E-stained tissue patches (`512 × 512` pixels)
-- **Annotations:** 30,698 manually segmented nuclei with pixel-level instance and binary masks
-- **Tissue Diversity:** 31 human and mouse organ types (e.g., liver, spleen, kidney, lung, brain, colon)
-- **Split Setup:** 463 images in the development set (`dev`) and 202 images reserved for final evaluation
-- **License:** Creative Commons Attribution 4.0 International (**CC BY 4.0**)
-- **Reference:** Mahbod et al., *Scientific Data* (2024) — DOI: `10.1038/s41597-024-03117-2`
+The project uses the NuInsSeg dataset.
 
----
+| Property | Description |
+|---|---|
+| Dataset | NuInsSeg |
+| Total images | 665 |
+| Image resolution | 512 x 512 |
+| Image type | RGB H&E histopathology |
+| Development set | 463 images |
+| Held-out test set | 202 images |
+| Ground truth | Manual nuclei annotations |
+| Tissue diversity | 31 human and mouse organ types |
+| Declared license | CC BY 4.0 |
 
-## Project Milestones
+Dataset source:
+https://zenodo.org/records/10518968
 
-### Milestone 1 — Problem Formulation, Setup & Baselines
-- Defined the nuclei segmentation and morphological analysis task, data split protocol, and evaluation metrics (IoU, Dice, and object-level metrics).
-- Established a modular repository structure (`src/` for core modules, `notebooks/` for analysis, and `data/` for local dataset organization) with automated unit tests.
-- Implemented and benchmarked initial reference baselines (`trivial_t127` and `otsu_open3`) across the 463 development-set images to establish starting performance benchmarks.
+Paper DOI:
+https://doi.org/10.1038/s41597-024-03117-2
 
-### Milestone 2 — Exploratory Image Analysis & Pipeline Design
-- Conducted quantitative and visual exploratory analysis across organs (`notebooks/01_image_analysis.ipynb`), examining foreground–background contrast, uneven illumination, H&E stain variability, and spatial/intensity resolution trade-offs.
-- Diagnosed baseline limitations in low-contrast and tightly clustered nuclear regions.
-- Mapped EDA findings to candidate classical DIP stages—including contrast enhancement (CLAHE), adaptive and global thresholding, morphological filtering, and marker-controlled watershed—in preparation for multi-pipeline implementation in Milestone 3.
+The dataset license is declared in the existing dataset
+documentation. Independent license verification remains pending.
+
+The raw dataset is not included in the repository.
+
+## Methodology
+
+### Image Enhancement
+
+- Negative transformation
+- Log transformation
+- Gamma correction
+- Contrast stretching
+- Histogram equalization
+- CLAHE
+
+### Spatial Filtering
+
+- Mean filtering
+- Gaussian filtering
+- Median filtering
+- Laplacian sharpening
+- Sobel-based sharpening
+
+### Image Restoration
+
+Noise models:
+
+- Gaussian noise
+- Salt and pepper noise
+
+Restoration methods:
+
+- Mean filter
+- Gaussian filter
+- Median filter
+- Min filter
+- Max filter
+- Midpoint filter
+- Alpha-trimmed mean filter
+
+### Frequency Domain Processing
+
+- Discrete Fourier Transform
+- Frequency spectrum visualization
+- Ideal low-pass and high-pass filtering
+- Butterworth low-pass and high-pass filtering
+- Gaussian low-pass and high-pass filtering
+
+### Edge Detection
+
+- Roberts
+- Prewitt
+- Sobel
+- Laplacian
+- Laplacian of Gaussian response
+
+### Thresholding
+
+- Fixed global thresholding
+- Otsu thresholding
+- Adaptive mean thresholding
+- Adaptive Gaussian thresholding
+
+### Mathematical Morphology
+
+- Erosion
+- Dilation
+- Opening
+- Closing
+- Opening followed by closing
+- Closing followed by opening
+- Hole filling
+- Small-object removal
+- Connected-component analysis
+
+## Optimized Pipelines
+
+### Pipeline A - Basic Segmentation
+
+Grayscale image
+-> Log transformation
+-> Inverse Otsu thresholding
+-> Binary mask
+
+### Pipeline B - Enhanced Segmentation
+
+Grayscale image
+-> Log transformation
+-> Ideal low-pass filtering (D0 = 60)
+-> Sobel sharpening (strength = 1.0)
+-> Adaptive mean thresholding (block = 55, C = 5)
+-> Binary mask
+
+### Pipeline C - Complete Segmentation
+
+Grayscale image
+-> Log transformation
+-> Ideal low-pass filtering (D0 = 60)
+-> Sobel sharpening (strength = 1.0)
+-> Adaptive mean thresholding (block = 55, C = 5)
+-> Opening and closing (5 x 5 elliptical kernel)
+-> Hole filling
+-> Remove objects smaller than 100 pixels
+-> Final binary mask
+-> Connected-component measurements
+
+All three pipelines expose connected-component measurements
+through the public pipeline interface.
+
+## Evaluation Metrics
+
+Segmentation:
+
+- Intersection over Union (IoU)
+- Dice coefficient
+
+Restoration:
+
+- Mean Squared Error (MSE)
+- Peak Signal-to-Noise Ratio (PSNR)
+
+Edge detection:
+
+- Boundary precision
+- Boundary recall
+- Boundary F1-score
+
+Morphological measurements:
+
+- Connected-component count
+- Foreground area
+- Bounding boxes
+
+Connected components are not necessarily individual nuclei.
+Instance-level counting accuracy requires further evaluation.
+
+## Development Results
+
+All reported segmentation results below are development-set
+results calculated on 463 images.
+
+### Historical Baselines
+
+| Method | Mean IoU |
+|---|---:|
+| Fixed threshold 127 | 0.16648 |
+| Otsu + 3x3 opening | 0.34962 |
+
+### Pipeline Optimization Results
+
+| Pipeline | Initial IoU | Optimized IoU | Optimized Dice |
+|---|---:|---:|---:|
+| A | 0.3337 | 0.395284 | 0.520516 |
+| B | 0.2441 | 0.405629 | 0.556754 |
+| C | 0.3017 | 0.418696 | 0.569795 |
+
+Pipeline C achieved the highest mean IoU and Dice among
+the three optimized A/B/C pipelines.
+
+### Stagewise Experimental Reference
+
+A separate stagewise configuration achieved:
+
+- Mean IoU: 0.444619
+- Mean Dice: 0.575707
+
+Its stages are:
+
+Log transformation
+-> Ideal low-pass filtering (D0 = 60)
+-> Sobel sharpening (strength = 1.0)
+-> Inverse Otsu thresholding
+-> Elliptical erosion (5 x 5)
+
+This configuration is an experimental reference and is not
+identical to optimized Pipeline C.
+
+Final model selection and held-out test evaluation remain pending.
+
+## Development Verification
+
+All three integrated pipelines reproduced their optimization
+IoU and Dice results exactly.
+
+| Pipeline | Processing time | Evaluation wall time | Status |
+|---|---:|---:|---|
+| A | 6.30 s | 11.38 s | PASS |
+| B | 35.02 s | 44.07 s | PASS |
+| C | 44.93 s | 53.94 s | PASS |
+
+Total evaluation wall time: 109.39 seconds.
+
+These measurements were obtained on the local Windows machine.
+Google Colab CPU runtime verification remains pending.
+
+## Experiment Summary
+
+- 234 recorded experiment configurations, including verification runs.
+- 108,342 image evaluations, including repeated evaluations.
+- 48 restoration configurations.
+- 77 passing automated tests at the last test execution.
+- 27 documented hand-worked examples.
+- 20 generated visualization figures.
+- Three verified integrated pipelines.
+
+These counts describe the current development checkpoint.
+
+## Repository Structure
+
+    nuinsseg-dip/
+    |
+    |-- archive/
+    |-- configs/
+    |-- data/
+    |-- docs/
+    |-- experiments/
+    |-- notebooks/
+    |-- results/
+    |   |-- visualizations/
+    |   |-- extended_visualizations/
+    |   |-- demo_A/
+    |   |-- demo_B/
+    |   |-- demo_C/
+    |-- src/
+    |-- tests/
+    |-- README.md
+    |-- PHASE_3.md
+    |-- MILESTONES_1_2.md
+    |-- requirements.txt
+
+## Installation
+
+Install the required dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Download and extract the NuInsSeg dataset into:
+
+    data/raw/NuInsSeg/
+
+## Running the Tests
+
+```bash
+python -m pytest tests -v
+```
+
+Last recorded result:
+
+    77 passed
+
+## Running the Pipelines
+
+```bash
+python -m src.run_pipeline "path/to/image.png" --pipeline A --out results/demo_A
+```
+
+```bash
+python -m src.run_pipeline "path/to/image.png" --pipeline B --out results/demo_B
+```
+
+```bash
+python -m src.run_pipeline "path/to/image.png" --pipeline C --out results/demo_C
+```
+
+The output includes intermediate images, the final binary
+mask, parameters and connected-component measurements.
+
+## Development Verification
+
+```bash
+python -m src.run_experiments --author YOUR_NAME
+```
+
+The experiment runner checks the historical development
+membership before evaluating the optimized pipelines.
+
+The verification summary is saved in:
+
+    experiments/final_development_verification.csv
+
+## Generating Visualizations
+
+```bash
+python -m src.generate_visualizations
+```
+
+```bash
+python -m src.generate_extended_visualizations
+```
+
+Figures include:
+
+- Image enhancement comparisons
+- Histograms
+- Spatial filtering
+- Image restoration
+- Frequency spectra
+- Edge detection
+- Thresholding
+- Mathematical morphology
+- Pipeline intermediate outputs
+- Ground-truth comparisons
+- Error overlays
+- Quantitative performance charts
+
+The original visualization script includes the separate
+stagewise experimental reference. The extended visualization
+script includes the integrated optimized A/B/C comparison.
+
+## Reproducibility
+
+- Fixed random seed: 42.
+- Historical development membership verification.
+- Saved optimized JSON configurations.
+- Per-image experiment results.
+- Master experiment log.
+- Automated NumPy and library validation.
+- Hand-worked numerical examples.
+
+## Data Leakage Prevention
+
+All parameter selection and optimization are performed using
+the development set.
+
+The 202 held-out test images remain reserved for final evaluation.
+
+No held-out test scores are reported at this checkpoint.
+
+## Limitations
+
+- Classical segmentation is sensitive to staining variation.
+- Touching nuclei may be merged.
+- Small-object removal may discard valid nuclei.
+- Connected-component counts may differ from true instance counts.
+- Frequency filtering may introduce ringing or boundary artifacts.
+- Development performance does not guarantee test performance.
+
+This project is educational and is not a clinical diagnostic tool.
+
+## Academic Integrity and AI Assistance
+
+AI assistance was used during code development, experiment
+design, debugging, documentation and numerical validation.
+
+Team members are responsible for reviewing, understanding,
+executing and validating their actual contributions.
+
+Contribution records must reflect work genuinely performed
+by each team member.

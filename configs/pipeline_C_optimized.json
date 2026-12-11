@@ -1,0 +1,13 @@
+{
+    "enhancement": "log",
+    "denoise": "ideal60",
+    "sharpen_strength": 1.0,
+    "threshold": "adaptive_mean",
+    "block": 55,
+    "offset": 5,
+    "morphology": "open_close",
+    "morph_size": 5,
+    "morph_shape": "ellipse",
+    "fill_holes": true,
+    "min_area": 100
+}

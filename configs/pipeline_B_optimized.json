@@ -1,0 +1,8 @@
+{
+    "enhancement": "log",
+    "denoise": "ideal60",
+    "sharpen_strength": 1.0,
+    "threshold": "adaptive_mean",
+    "block": 55,
+    "offset": 5
+}

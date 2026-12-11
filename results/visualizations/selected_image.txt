@@ -1,0 +1,4 @@
+Image: data\raw\NuInsSeg\human jejunum\tissue images\human_jejunum_02.png
+Organ: human jejunum
+Seed: 42
+Split: development
