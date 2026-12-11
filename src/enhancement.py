@@ -1,5 +1,4 @@
 """Spatial enhancement; reflect-101 borders for neighbourhood filters."""
-import cv2
 import numpy as np
 from numpy.lib.stride_tricks import sliding_window_view
 
@@ -31,3 +30,4 @@ def correlate(x, kernel):
     h, w = kernel.shape
     padded = np.pad(x.astype(float), ((h//2,h//2),(w//2,w//2)), mode='reflect')
     return np.einsum('ijkl,kl->ij', sliding_window_view(padded, (h,w)), kernel)
+
