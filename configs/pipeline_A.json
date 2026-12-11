@@ -1,0 +1,9 @@
+{
+  "clip": 2.0,
+  "tile": 8,
+  "smooth": 3,
+  "block": 35,
+  "offset": 5,
+  "morph": 3,
+  "min_area": 20
+}

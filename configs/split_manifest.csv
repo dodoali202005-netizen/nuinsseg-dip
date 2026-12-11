@@ -1,0 +1,666 @@
+split,organ,image,mask
+dev,human bladder,NuInsSeg\human bladder\tissue images\human_bladder_12.png,NuInsSeg\human bladder\mask binary\human_bladder_12.png
+dev,human bladder,NuInsSeg\human bladder\tissue images\human_bladder_04.png,NuInsSeg\human bladder\mask binary\human_bladder_04.png
+dev,human bladder,NuInsSeg\human bladder\tissue images\human_bladder_06.png,NuInsSeg\human bladder\mask binary\human_bladder_06.png
+dev,human bladder,NuInsSeg\human bladder\tissue images\human_bladder_03.png,NuInsSeg\human bladder\mask binary\human_bladder_03.png
+dev,human bladder,NuInsSeg\human bladder\tissue images\human_bladder_05.png,NuInsSeg\human bladder\mask binary\human_bladder_05.png
+dev,human bladder,NuInsSeg\human bladder\tissue images\human_bladder_11.png,NuInsSeg\human bladder\mask binary\human_bladder_11.png
+dev,human bladder,NuInsSeg\human bladder\tissue images\human_bladder_02.png,NuInsSeg\human bladder\mask binary\human_bladder_02.png
+dev,human bladder,NuInsSeg\human bladder\tissue images\human_bladder_09.png,NuInsSeg\human bladder\mask binary\human_bladder_09.png
+dev,human brain,NuInsSeg\human brain\tissue images\human_brain_7.png,NuInsSeg\human brain\mask binary\human_brain_7.png
+dev,human brain,NuInsSeg\human brain\tissue images\human_brain_5.png,NuInsSeg\human brain\mask binary\human_brain_5.png
+dev,human brain,NuInsSeg\human brain\tissue images\human_brain_10.png,NuInsSeg\human brain\mask binary\human_brain_10.png
+dev,human brain,NuInsSeg\human brain\tissue images\human_brain_6.png,NuInsSeg\human brain\mask binary\human_brain_6.png
+dev,human brain,NuInsSeg\human brain\tissue images\human_brain_4.png,NuInsSeg\human brain\mask binary\human_brain_4.png
+dev,human brain,NuInsSeg\human brain\tissue images\human_brain_8.png,NuInsSeg\human brain\mask binary\human_brain_8.png
+dev,human brain,NuInsSeg\human brain\tissue images\human_brain_12.png,NuInsSeg\human brain\mask binary\human_brain_12.png
+dev,human brain,NuInsSeg\human brain\tissue images\human_brain_1.png,NuInsSeg\human brain\mask binary\human_brain_1.png
+dev,human cardia,NuInsSeg\human cardia\tissue images\human_cardia_2.png,NuInsSeg\human cardia\mask binary\human_cardia_2.png
+dev,human cardia,NuInsSeg\human cardia\tissue images\human_cardia_1.png,NuInsSeg\human cardia\mask binary\human_cardia_1.png
+dev,human cardia,NuInsSeg\human cardia\tissue images\human_cardia_5.png,NuInsSeg\human cardia\mask binary\human_cardia_5.png
+dev,human cardia,NuInsSeg\human cardia\tissue images\human_cardia_7.png,NuInsSeg\human cardia\mask binary\human_cardia_7.png
+dev,human cardia,NuInsSeg\human cardia\tissue images\human_cardia_11.png,NuInsSeg\human cardia\mask binary\human_cardia_11.png
+dev,human cardia,NuInsSeg\human cardia\tissue images\human_cardia_12.png,NuInsSeg\human cardia\mask binary\human_cardia_12.png
+dev,human cardia,NuInsSeg\human cardia\tissue images\human_cardia_4.png,NuInsSeg\human cardia\mask binary\human_cardia_4.png
+dev,human cardia,NuInsSeg\human cardia\tissue images\human_cardia_10.png,NuInsSeg\human cardia\mask binary\human_cardia_10.png
+dev,human cerebellum,NuInsSeg\human cerebellum\tissue images\human_cerebellum_6.png,NuInsSeg\human cerebellum\mask binary\human_cerebellum_6.png
+dev,human cerebellum,NuInsSeg\human cerebellum\tissue images\human_cerebellum_3.png,NuInsSeg\human cerebellum\mask binary\human_cerebellum_3.png
+dev,human cerebellum,NuInsSeg\human cerebellum\tissue images\human_cerebellum_10.png,NuInsSeg\human cerebellum\mask binary\human_cerebellum_10.png
+dev,human cerebellum,NuInsSeg\human cerebellum\tissue images\human_cerebellum_2.png,NuInsSeg\human cerebellum\mask binary\human_cerebellum_2.png
+dev,human cerebellum,NuInsSeg\human cerebellum\tissue images\human_cerebellum_9.png,NuInsSeg\human cerebellum\mask binary\human_cerebellum_9.png
+dev,human cerebellum,NuInsSeg\human cerebellum\tissue images\human_cerebellum_1.png,NuInsSeg\human cerebellum\mask binary\human_cerebellum_1.png
+dev,human cerebellum,NuInsSeg\human cerebellum\tissue images\human_cerebellum_5.png,NuInsSeg\human cerebellum\mask binary\human_cerebellum_5.png
+dev,human cerebellum,NuInsSeg\human cerebellum\tissue images\human_cerebellum_7.png,NuInsSeg\human cerebellum\mask binary\human_cerebellum_7.png
+dev,human epiglottis,NuInsSeg\human epiglottis\tissue images\human_epiglottis_2.png,NuInsSeg\human epiglottis\mask binary\human_epiglottis_2.png
+dev,human epiglottis,NuInsSeg\human epiglottis\tissue images\human_epiglottis_6.png,NuInsSeg\human epiglottis\mask binary\human_epiglottis_6.png
+dev,human epiglottis,NuInsSeg\human epiglottis\tissue images\human_epiglottis_1.png,NuInsSeg\human epiglottis\mask binary\human_epiglottis_1.png
+dev,human epiglottis,NuInsSeg\human epiglottis\tissue images\human_epiglottis_3.png,NuInsSeg\human epiglottis\mask binary\human_epiglottis_3.png
+dev,human epiglottis,NuInsSeg\human epiglottis\tissue images\human_epiglottis_10.png,NuInsSeg\human epiglottis\mask binary\human_epiglottis_10.png
+dev,human epiglottis,NuInsSeg\human epiglottis\tissue images\human_epiglottis_7.png,NuInsSeg\human epiglottis\mask binary\human_epiglottis_7.png
+dev,human epiglottis,NuInsSeg\human epiglottis\tissue images\human_epiglottis_11.png,NuInsSeg\human epiglottis\mask binary\human_epiglottis_11.png
+dev,human epiglottis,NuInsSeg\human epiglottis\tissue images\human_epiglottis_12.png,NuInsSeg\human epiglottis\mask binary\human_epiglottis_12.png
+dev,human jejunum,NuInsSeg\human jejunum\tissue images\human_jejunum_01.png,NuInsSeg\human jejunum\mask binary\human_jejunum_01.png
+dev,human jejunum,NuInsSeg\human jejunum\tissue images\human_jejunum_09.png,NuInsSeg\human jejunum\mask binary\human_jejunum_09.png
+dev,human jejunum,NuInsSeg\human jejunum\tissue images\human_jejunum_07.png,NuInsSeg\human jejunum\mask binary\human_jejunum_07.png
+dev,human jejunum,NuInsSeg\human jejunum\tissue images\human_jejunum_03.png,NuInsSeg\human jejunum\mask binary\human_jejunum_03.png
+dev,human jejunum,NuInsSeg\human jejunum\tissue images\human_jejunum_02.png,NuInsSeg\human jejunum\mask binary\human_jejunum_02.png
+dev,human jejunum,NuInsSeg\human jejunum\tissue images\human_jejunum_08.png,NuInsSeg\human jejunum\mask binary\human_jejunum_08.png
+dev,human jejunum,NuInsSeg\human jejunum\tissue images\human_jejunum_06.png,NuInsSeg\human jejunum\mask binary\human_jejunum_06.png
+dev,human kidney,NuInsSeg\human kidney\tissue images\human_kidney_03.png,NuInsSeg\human kidney\mask binary\human_kidney_03.png
+dev,human kidney,NuInsSeg\human kidney\tissue images\human_kidney_09.png,NuInsSeg\human kidney\mask binary\human_kidney_09.png
+dev,human kidney,NuInsSeg\human kidney\tissue images\human_kidney_02.png,NuInsSeg\human kidney\mask binary\human_kidney_02.png
+dev,human kidney,NuInsSeg\human kidney\tissue images\human_kidney_01.png,NuInsSeg\human kidney\mask binary\human_kidney_01.png
+dev,human kidney,NuInsSeg\human kidney\tissue images\human_kidney_07.png,NuInsSeg\human kidney\mask binary\human_kidney_07.png
+dev,human kidney,NuInsSeg\human kidney\tissue images\human_kidney_06.png,NuInsSeg\human kidney\mask binary\human_kidney_06.png
+dev,human kidney,NuInsSeg\human kidney\tissue images\human_kidney_11.png,NuInsSeg\human kidney\mask binary\human_kidney_11.png
+dev,human kidney,NuInsSeg\human kidney\tissue images\human_kidney_05.png,NuInsSeg\human kidney\mask binary\human_kidney_05.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_13.png,NuInsSeg\human liver\mask binary\human_liver_13.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_21.png,NuInsSeg\human liver\mask binary\human_liver_21.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_23.png,NuInsSeg\human liver\mask binary\human_liver_23.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_03.png,NuInsSeg\human liver\mask binary\human_liver_03.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_11.png,NuInsSeg\human liver\mask binary\human_liver_11.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_14.png,NuInsSeg\human liver\mask binary\human_liver_14.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_33.png,NuInsSeg\human liver\mask binary\human_liver_33.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_40.png,NuInsSeg\human liver\mask binary\human_liver_40.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_19.png,NuInsSeg\human liver\mask binary\human_liver_19.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_20.png,NuInsSeg\human liver\mask binary\human_liver_20.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_27.png,NuInsSeg\human liver\mask binary\human_liver_27.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_39.png,NuInsSeg\human liver\mask binary\human_liver_39.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_07.png,NuInsSeg\human liver\mask binary\human_liver_07.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_09.png,NuInsSeg\human liver\mask binary\human_liver_09.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_15.png,NuInsSeg\human liver\mask binary\human_liver_15.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_16.png,NuInsSeg\human liver\mask binary\human_liver_16.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_28.png,NuInsSeg\human liver\mask binary\human_liver_28.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_05.png,NuInsSeg\human liver\mask binary\human_liver_05.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_10.png,NuInsSeg\human liver\mask binary\human_liver_10.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_34.png,NuInsSeg\human liver\mask binary\human_liver_34.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_22.png,NuInsSeg\human liver\mask binary\human_liver_22.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_37.png,NuInsSeg\human liver\mask binary\human_liver_37.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_30.png,NuInsSeg\human liver\mask binary\human_liver_30.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_32.png,NuInsSeg\human liver\mask binary\human_liver_32.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_24.png,NuInsSeg\human liver\mask binary\human_liver_24.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_02.png,NuInsSeg\human liver\mask binary\human_liver_02.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_36.png,NuInsSeg\human liver\mask binary\human_liver_36.png
+dev,human liver,NuInsSeg\human liver\tissue images\human_liver_08.png,NuInsSeg\human liver\mask binary\human_liver_08.png
+dev,human lung,NuInsSeg\human lung\tissue images\human_lung_8.png,NuInsSeg\human lung\mask binary\human_lung_8.png
+dev,human lung,NuInsSeg\human lung\tissue images\human_lung_11.png,NuInsSeg\human lung\mask binary\human_lung_11.png
+dev,human lung,NuInsSeg\human lung\tissue images\human_lung_7.png,NuInsSeg\human lung\mask binary\human_lung_7.png
+dev,human lung,NuInsSeg\human lung\tissue images\human_lung_10.png,NuInsSeg\human lung\mask binary\human_lung_10.png
+dev,human lung,NuInsSeg\human lung\tissue images\human_lung_2.png,NuInsSeg\human lung\mask binary\human_lung_2.png
+dev,human lung,NuInsSeg\human lung\tissue images\human_lung_9.png,NuInsSeg\human lung\mask binary\human_lung_9.png
+dev,human lung,NuInsSeg\human lung\tissue images\human_lung_6.png,NuInsSeg\human lung\mask binary\human_lung_6.png
+dev,human lung,NuInsSeg\human lung\tissue images\human_lung_12.png,NuInsSeg\human lung\mask binary\human_lung_12.png
+dev,human melanoma,NuInsSeg\human melanoma\tissue images\human_melanoma_09.png,NuInsSeg\human melanoma\mask binary\human_melanoma_09.png
+dev,human melanoma,NuInsSeg\human melanoma\tissue images\human_melanoma_05.png,NuInsSeg\human melanoma\mask binary\human_melanoma_05.png
+dev,human melanoma,NuInsSeg\human melanoma\tissue images\human_melanoma_06.png,NuInsSeg\human melanoma\mask binary\human_melanoma_06.png
+dev,human melanoma,NuInsSeg\human melanoma\tissue images\human_melanoma_03.png,NuInsSeg\human melanoma\mask binary\human_melanoma_03.png
+dev,human melanoma,NuInsSeg\human melanoma\tissue images\human_melanoma_01.png,NuInsSeg\human melanoma\mask binary\human_melanoma_01.png
+dev,human melanoma,NuInsSeg\human melanoma\tissue images\human_melanoma_10.png,NuInsSeg\human melanoma\mask binary\human_melanoma_10.png
+dev,human melanoma,NuInsSeg\human melanoma\tissue images\human_melanoma_11.png,NuInsSeg\human melanoma\mask binary\human_melanoma_11.png
+dev,human melanoma,NuInsSeg\human melanoma\tissue images\human_melanoma_12.png,NuInsSeg\human melanoma\mask binary\human_melanoma_12.png
+dev,human muscle,NuInsSeg\human muscle\tissue images\human_muscle_3.png,NuInsSeg\human muscle\mask binary\human_muscle_3.png
+dev,human muscle,NuInsSeg\human muscle\tissue images\human_muscle_10.png,NuInsSeg\human muscle\mask binary\human_muscle_10.png
+dev,human muscle,NuInsSeg\human muscle\tissue images\human_muscle_8.png,NuInsSeg\human muscle\mask binary\human_muscle_8.png
+dev,human muscle,NuInsSeg\human muscle\tissue images\human_muscle_5.png,NuInsSeg\human muscle\mask binary\human_muscle_5.png
+dev,human muscle,NuInsSeg\human muscle\tissue images\human_muscle_2.png,NuInsSeg\human muscle\mask binary\human_muscle_2.png
+dev,human muscle,NuInsSeg\human muscle\tissue images\human_muscle_7.png,NuInsSeg\human muscle\mask binary\human_muscle_7.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_22.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_22.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_16.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_16.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_12.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_12.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_13.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_13.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_40.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_40.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_24.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_24.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_11.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_11.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_23.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_23.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_10.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_10.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_26.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_26.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_48.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_48.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_47.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_47.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_17.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_17.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_02.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_02.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_35.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_35.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_04.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_04.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_31.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_31.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_32.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_32.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_43.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_43.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_21.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_21.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_09.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_09.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_42.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_42.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_14.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_14.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_46.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_46.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_45.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_45.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_29.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_29.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_06.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_06.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_01.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_01.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_37.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_37.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_03.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_03.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_34.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_34.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_05.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_05.png
+dev,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_18.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_18.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_06.png,NuInsSeg\human pancreas\mask binary\human_pancreas_06.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_44.png,NuInsSeg\human pancreas\mask binary\human_pancreas_44.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_30.png,NuInsSeg\human pancreas\mask binary\human_pancreas_30.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_03.png,NuInsSeg\human pancreas\mask binary\human_pancreas_03.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_12.png,NuInsSeg\human pancreas\mask binary\human_pancreas_12.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_09.png,NuInsSeg\human pancreas\mask binary\human_pancreas_09.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_41.png,NuInsSeg\human pancreas\mask binary\human_pancreas_41.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_26.png,NuInsSeg\human pancreas\mask binary\human_pancreas_26.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_31.png,NuInsSeg\human pancreas\mask binary\human_pancreas_31.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_22.png,NuInsSeg\human pancreas\mask binary\human_pancreas_22.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_32.png,NuInsSeg\human pancreas\mask binary\human_pancreas_32.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_17.png,NuInsSeg\human pancreas\mask binary\human_pancreas_17.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_08.png,NuInsSeg\human pancreas\mask binary\human_pancreas_08.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_02.png,NuInsSeg\human pancreas\mask binary\human_pancreas_02.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_01.png,NuInsSeg\human pancreas\mask binary\human_pancreas_01.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_29.png,NuInsSeg\human pancreas\mask binary\human_pancreas_29.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_28.png,NuInsSeg\human pancreas\mask binary\human_pancreas_28.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_16.png,NuInsSeg\human pancreas\mask binary\human_pancreas_16.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_33.png,NuInsSeg\human pancreas\mask binary\human_pancreas_33.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_21.png,NuInsSeg\human pancreas\mask binary\human_pancreas_21.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_25.png,NuInsSeg\human pancreas\mask binary\human_pancreas_25.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_43.png,NuInsSeg\human pancreas\mask binary\human_pancreas_43.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_13.png,NuInsSeg\human pancreas\mask binary\human_pancreas_13.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_40.png,NuInsSeg\human pancreas\mask binary\human_pancreas_40.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_18.png,NuInsSeg\human pancreas\mask binary\human_pancreas_18.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_23.png,NuInsSeg\human pancreas\mask binary\human_pancreas_23.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_38.png,NuInsSeg\human pancreas\mask binary\human_pancreas_38.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_42.png,NuInsSeg\human pancreas\mask binary\human_pancreas_42.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_35.png,NuInsSeg\human pancreas\mask binary\human_pancreas_35.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_15.png,NuInsSeg\human pancreas\mask binary\human_pancreas_15.png
+dev,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_14.png,NuInsSeg\human pancreas\mask binary\human_pancreas_14.png
+dev,human peritoneum,NuInsSeg\human peritoneum\tissue images\human_peritoneum_11.png,NuInsSeg\human peritoneum\mask binary\human_peritoneum_11.png
+dev,human peritoneum,NuInsSeg\human peritoneum\tissue images\human_peritoneum_2.png,NuInsSeg\human peritoneum\mask binary\human_peritoneum_2.png
+dev,human peritoneum,NuInsSeg\human peritoneum\tissue images\human_peritoneum_5.png,NuInsSeg\human peritoneum\mask binary\human_peritoneum_5.png
+dev,human peritoneum,NuInsSeg\human peritoneum\tissue images\human_peritoneum_3.png,NuInsSeg\human peritoneum\mask binary\human_peritoneum_3.png
+dev,human peritoneum,NuInsSeg\human peritoneum\tissue images\human_peritoneum_9.png,NuInsSeg\human peritoneum\mask binary\human_peritoneum_9.png
+dev,human peritoneum,NuInsSeg\human peritoneum\tissue images\human_peritoneum_4.png,NuInsSeg\human peritoneum\mask binary\human_peritoneum_4.png
+dev,human peritoneum,NuInsSeg\human peritoneum\tissue images\human_peritoneum_10.png,NuInsSeg\human peritoneum\mask binary\human_peritoneum_10.png
+dev,human peritoneum,NuInsSeg\human peritoneum\tissue images\human_peritoneum_8.png,NuInsSeg\human peritoneum\mask binary\human_peritoneum_8.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_34.png,NuInsSeg\human placenta\mask binary\human_placenta_34.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_05.png,NuInsSeg\human placenta\mask binary\human_placenta_05.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_11.png,NuInsSeg\human placenta\mask binary\human_placenta_11.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_19.png,NuInsSeg\human placenta\mask binary\human_placenta_19.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_07.png,NuInsSeg\human placenta\mask binary\human_placenta_07.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_24.png,NuInsSeg\human placenta\mask binary\human_placenta_24.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_14.png,NuInsSeg\human placenta\mask binary\human_placenta_14.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_04.png,NuInsSeg\human placenta\mask binary\human_placenta_04.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_15.png,NuInsSeg\human placenta\mask binary\human_placenta_15.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_13.png,NuInsSeg\human placenta\mask binary\human_placenta_13.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_21.png,NuInsSeg\human placenta\mask binary\human_placenta_21.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_22.png,NuInsSeg\human placenta\mask binary\human_placenta_22.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_38.png,NuInsSeg\human placenta\mask binary\human_placenta_38.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_06.png,NuInsSeg\human placenta\mask binary\human_placenta_06.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_33.png,NuInsSeg\human placenta\mask binary\human_placenta_33.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_32.png,NuInsSeg\human placenta\mask binary\human_placenta_32.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_03.png,NuInsSeg\human placenta\mask binary\human_placenta_03.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_08.png,NuInsSeg\human placenta\mask binary\human_placenta_08.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_37.png,NuInsSeg\human placenta\mask binary\human_placenta_37.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_18.png,NuInsSeg\human placenta\mask binary\human_placenta_18.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_10.png,NuInsSeg\human placenta\mask binary\human_placenta_10.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_26.png,NuInsSeg\human placenta\mask binary\human_placenta_26.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_39.png,NuInsSeg\human placenta\mask binary\human_placenta_39.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_28.png,NuInsSeg\human placenta\mask binary\human_placenta_28.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_25.png,NuInsSeg\human placenta\mask binary\human_placenta_25.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_40.png,NuInsSeg\human placenta\mask binary\human_placenta_40.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_29.png,NuInsSeg\human placenta\mask binary\human_placenta_29.png
+dev,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_36.png,NuInsSeg\human placenta\mask binary\human_placenta_36.png
+dev,human pylorus,NuInsSeg\human pylorus\tissue images\human_pylorus_11.png,NuInsSeg\human pylorus\mask binary\human_pylorus_11.png
+dev,human pylorus,NuInsSeg\human pylorus\tissue images\human_pylorus_9.png,NuInsSeg\human pylorus\mask binary\human_pylorus_9.png
+dev,human pylorus,NuInsSeg\human pylorus\tissue images\human_pylorus_3.png,NuInsSeg\human pylorus\mask binary\human_pylorus_3.png
+dev,human pylorus,NuInsSeg\human pylorus\tissue images\human_pylorus_8.png,NuInsSeg\human pylorus\mask binary\human_pylorus_8.png
+dev,human pylorus,NuInsSeg\human pylorus\tissue images\human_pylorus_12.png,NuInsSeg\human pylorus\mask binary\human_pylorus_12.png
+dev,human pylorus,NuInsSeg\human pylorus\tissue images\human_pylorus_5.png,NuInsSeg\human pylorus\mask binary\human_pylorus_5.png
+dev,human pylorus,NuInsSeg\human pylorus\tissue images\human_pylorus_10.png,NuInsSeg\human pylorus\mask binary\human_pylorus_10.png
+dev,human pylorus,NuInsSeg\human pylorus\tissue images\human_pylorus_2.png,NuInsSeg\human pylorus\mask binary\human_pylorus_2.png
+dev,human rectum,NuInsSeg\human rectum\tissue images\human_rectum_4.png,NuInsSeg\human rectum\mask binary\human_rectum_4.png
+dev,human rectum,NuInsSeg\human rectum\tissue images\human_rectum_1.png,NuInsSeg\human rectum\mask binary\human_rectum_1.png
+dev,human rectum,NuInsSeg\human rectum\tissue images\human_rectum_10.png,NuInsSeg\human rectum\mask binary\human_rectum_10.png
+dev,human rectum,NuInsSeg\human rectum\tissue images\human_rectum_5.png,NuInsSeg\human rectum\mask binary\human_rectum_5.png
+dev,human rectum,NuInsSeg\human rectum\tissue images\human_rectum_7.png,NuInsSeg\human rectum\mask binary\human_rectum_7.png
+dev,human rectum,NuInsSeg\human rectum\tissue images\human_rectum_8.png,NuInsSeg\human rectum\mask binary\human_rectum_8.png
+dev,human rectum,NuInsSeg\human rectum\tissue images\human_rectum_11.png,NuInsSeg\human rectum\mask binary\human_rectum_11.png
+dev,human rectum,NuInsSeg\human rectum\tissue images\human_rectum_3.png,NuInsSeg\human rectum\mask binary\human_rectum_3.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_24.png,NuInsSeg\human salivory gland\mask binary\human_salivory_24.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_32.png,NuInsSeg\human salivory gland\mask binary\human_salivory_32.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_16.png,NuInsSeg\human salivory gland\mask binary\human_salivory_16.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_44.png,NuInsSeg\human salivory gland\mask binary\human_salivory_44.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_37.png,NuInsSeg\human salivory gland\mask binary\human_salivory_37.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_21.png,NuInsSeg\human salivory gland\mask binary\human_salivory_21.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_18.png,NuInsSeg\human salivory gland\mask binary\human_salivory_18.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_39.png,NuInsSeg\human salivory gland\mask binary\human_salivory_39.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_27.png,NuInsSeg\human salivory gland\mask binary\human_salivory_27.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_38.png,NuInsSeg\human salivory gland\mask binary\human_salivory_38.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_15.png,NuInsSeg\human salivory gland\mask binary\human_salivory_15.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_05.png,NuInsSeg\human salivory gland\mask binary\human_salivory_05.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_07.png,NuInsSeg\human salivory gland\mask binary\human_salivory_07.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_42.png,NuInsSeg\human salivory gland\mask binary\human_salivory_42.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_11.png,NuInsSeg\human salivory gland\mask binary\human_salivory_11.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_13.png,NuInsSeg\human salivory gland\mask binary\human_salivory_13.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_36.png,NuInsSeg\human salivory gland\mask binary\human_salivory_36.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_20.png,NuInsSeg\human salivory gland\mask binary\human_salivory_20.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_03.png,NuInsSeg\human salivory gland\mask binary\human_salivory_03.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_40.png,NuInsSeg\human salivory gland\mask binary\human_salivory_40.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_41.png,NuInsSeg\human salivory gland\mask binary\human_salivory_41.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_31.png,NuInsSeg\human salivory gland\mask binary\human_salivory_31.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_06.png,NuInsSeg\human salivory gland\mask binary\human_salivory_06.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_10.png,NuInsSeg\human salivory gland\mask binary\human_salivory_10.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_12.png,NuInsSeg\human salivory gland\mask binary\human_salivory_12.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_04.png,NuInsSeg\human salivory gland\mask binary\human_salivory_04.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_17.png,NuInsSeg\human salivory gland\mask binary\human_salivory_17.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_02.png,NuInsSeg\human salivory gland\mask binary\human_salivory_02.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_25.png,NuInsSeg\human salivory gland\mask binary\human_salivory_25.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_30.png,NuInsSeg\human salivory gland\mask binary\human_salivory_30.png
+dev,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_28.png,NuInsSeg\human salivory gland\mask binary\human_salivory_28.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_12.png,NuInsSeg\human spleen\mask binary\human_spleen_12.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_18.png,NuInsSeg\human spleen\mask binary\human_spleen_18.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_14.png,NuInsSeg\human spleen\mask binary\human_spleen_14.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_17.png,NuInsSeg\human spleen\mask binary\human_spleen_17.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_25.png,NuInsSeg\human spleen\mask binary\human_spleen_25.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_08.png,NuInsSeg\human spleen\mask binary\human_spleen_08.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_26.png,NuInsSeg\human spleen\mask binary\human_spleen_26.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_02.png,NuInsSeg\human spleen\mask binary\human_spleen_02.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_21.png,NuInsSeg\human spleen\mask binary\human_spleen_21.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_09.png,NuInsSeg\human spleen\mask binary\human_spleen_09.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_15.png,NuInsSeg\human spleen\mask binary\human_spleen_15.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_03.png,NuInsSeg\human spleen\mask binary\human_spleen_03.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_27.png,NuInsSeg\human spleen\mask binary\human_spleen_27.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_29.png,NuInsSeg\human spleen\mask binary\human_spleen_29.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_34.png,NuInsSeg\human spleen\mask binary\human_spleen_34.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_06.png,NuInsSeg\human spleen\mask binary\human_spleen_06.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_07.png,NuInsSeg\human spleen\mask binary\human_spleen_07.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_22.png,NuInsSeg\human spleen\mask binary\human_spleen_22.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_01.png,NuInsSeg\human spleen\mask binary\human_spleen_01.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_13.png,NuInsSeg\human spleen\mask binary\human_spleen_13.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_16.png,NuInsSeg\human spleen\mask binary\human_spleen_16.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_28.png,NuInsSeg\human spleen\mask binary\human_spleen_28.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_04.png,NuInsSeg\human spleen\mask binary\human_spleen_04.png
+dev,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_19.png,NuInsSeg\human spleen\mask binary\human_spleen_19.png
+dev,human testis,NuInsSeg\human testis\tissue images\human_testis_10.png,NuInsSeg\human testis\mask binary\human_testis_10.png
+dev,human testis,NuInsSeg\human testis\tissue images\human_testis_2.png,NuInsSeg\human testis\mask binary\human_testis_2.png
+dev,human testis,NuInsSeg\human testis\tissue images\human_testis_6.png,NuInsSeg\human testis\mask binary\human_testis_6.png
+dev,human testis,NuInsSeg\human testis\tissue images\human_testis_11.png,NuInsSeg\human testis\mask binary\human_testis_11.png
+dev,human testis,NuInsSeg\human testis\tissue images\human_testis_3.png,NuInsSeg\human testis\mask binary\human_testis_3.png
+dev,human testis,NuInsSeg\human testis\tissue images\human_testis_5.png,NuInsSeg\human testis\mask binary\human_testis_5.png
+dev,human testis,NuInsSeg\human testis\tissue images\human_testis_12.png,NuInsSeg\human testis\mask binary\human_testis_12.png
+dev,human testis,NuInsSeg\human testis\tissue images\human_testis_9.png,NuInsSeg\human testis\mask binary\human_testis_9.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_04.png,NuInsSeg\human tongue\mask binary\human_tongue_04.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_16.png,NuInsSeg\human tongue\mask binary\human_tongue_16.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_31.png,NuInsSeg\human tongue\mask binary\human_tongue_31.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_29.png,NuInsSeg\human tongue\mask binary\human_tongue_29.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_36.png,NuInsSeg\human tongue\mask binary\human_tongue_36.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_21.png,NuInsSeg\human tongue\mask binary\human_tongue_21.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_03.png,NuInsSeg\human tongue\mask binary\human_tongue_03.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_01.png,NuInsSeg\human tongue\mask binary\human_tongue_01.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_32.png,NuInsSeg\human tongue\mask binary\human_tongue_32.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_22.png,NuInsSeg\human tongue\mask binary\human_tongue_22.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_19.png,NuInsSeg\human tongue\mask binary\human_tongue_19.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_09.png,NuInsSeg\human tongue\mask binary\human_tongue_09.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_23.png,NuInsSeg\human tongue\mask binary\human_tongue_23.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_38.png,NuInsSeg\human tongue\mask binary\human_tongue_38.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_28.png,NuInsSeg\human tongue\mask binary\human_tongue_28.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_02.png,NuInsSeg\human tongue\mask binary\human_tongue_02.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_10.png,NuInsSeg\human tongue\mask binary\human_tongue_10.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_06.png,NuInsSeg\human tongue\mask binary\human_tongue_06.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_08.png,NuInsSeg\human tongue\mask binary\human_tongue_08.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_11.png,NuInsSeg\human tongue\mask binary\human_tongue_11.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_12.png,NuInsSeg\human tongue\mask binary\human_tongue_12.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_35.png,NuInsSeg\human tongue\mask binary\human_tongue_35.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_37.png,NuInsSeg\human tongue\mask binary\human_tongue_37.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_24.png,NuInsSeg\human tongue\mask binary\human_tongue_24.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_18.png,NuInsSeg\human tongue\mask binary\human_tongue_18.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_30.png,NuInsSeg\human tongue\mask binary\human_tongue_30.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_14.png,NuInsSeg\human tongue\mask binary\human_tongue_14.png
+dev,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_15.png,NuInsSeg\human tongue\mask binary\human_tongue_15.png
+dev,human tonsile,NuInsSeg\human tonsile\tissue images\human_tonsile_4.png,NuInsSeg\human tonsile\mask binary\human_tonsile_4.png
+dev,human tonsile,NuInsSeg\human tonsile\tissue images\human_tonsile_3.png,NuInsSeg\human tonsile\mask binary\human_tonsile_3.png
+dev,human tonsile,NuInsSeg\human tonsile\tissue images\human_tonsile_6.png,NuInsSeg\human tonsile\mask binary\human_tonsile_6.png
+dev,human tonsile,NuInsSeg\human tonsile\tissue images\human_tonsile_5.png,NuInsSeg\human tonsile\mask binary\human_tonsile_5.png
+dev,human tonsile,NuInsSeg\human tonsile\tissue images\human_tonsile_11.png,NuInsSeg\human tonsile\mask binary\human_tonsile_11.png
+dev,human tonsile,NuInsSeg\human tonsile\tissue images\human_tonsile_2.png,NuInsSeg\human tonsile\mask binary\human_tonsile_2.png
+dev,human tonsile,NuInsSeg\human tonsile\tissue images\human_tonsile_10.png,NuInsSeg\human tonsile\mask binary\human_tonsile_10.png
+dev,human tonsile,NuInsSeg\human tonsile\tissue images\human_tonsile_12.png,NuInsSeg\human tonsile\mask binary\human_tonsile_12.png
+dev,human umbilical cord,NuInsSeg\human umbilical cord\tissue images\human_umbilical_cord_05.png,NuInsSeg\human umbilical cord\mask binary\human_umbilical_cord_05.png
+dev,human umbilical cord,NuInsSeg\human umbilical cord\tissue images\human_umbilical_cord_04.png,NuInsSeg\human umbilical cord\mask binary\human_umbilical_cord_04.png
+dev,human umbilical cord,NuInsSeg\human umbilical cord\tissue images\human_umbilical_cord_08.png,NuInsSeg\human umbilical cord\mask binary\human_umbilical_cord_08.png
+dev,human umbilical cord,NuInsSeg\human umbilical cord\tissue images\human_umbilical_cord_12.png,NuInsSeg\human umbilical cord\mask binary\human_umbilical_cord_12.png
+dev,human umbilical cord,NuInsSeg\human umbilical cord\tissue images\human_umbilical_cord_07.png,NuInsSeg\human umbilical cord\mask binary\human_umbilical_cord_07.png
+dev,human umbilical cord,NuInsSeg\human umbilical cord\tissue images\human_umbilical_cord_11.png,NuInsSeg\human umbilical cord\mask binary\human_umbilical_cord_11.png
+dev,human umbilical cord,NuInsSeg\human umbilical cord\tissue images\human_umbilical_cord_09.png,NuInsSeg\human umbilical cord\mask binary\human_umbilical_cord_09.png
+dev,human umbilical cord,NuInsSeg\human umbilical cord\tissue images\human_umbilical_cord_10.png,NuInsSeg\human umbilical cord\mask binary\human_umbilical_cord_10.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_10.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_10.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_28.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_28.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_09.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_09.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_13.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_13.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_05.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_05.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_07.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_07.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_42.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_42.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_24.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_24.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_23.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_23.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_25.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_25.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_39.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_39.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_37.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_37.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_29.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_29.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_16.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_16.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_02.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_02.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_03.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_03.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_08.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_08.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_01.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_01.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_04.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_04.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_18.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_18.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_41.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_41.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_21.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_21.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_27.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_27.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_19.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_19.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_11.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_11.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_40.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_40.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_06.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_06.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_15.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_15.png
+dev,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_33.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_33.png
+dev,mouse femur,NuInsSeg\mouse femur\tissue images\mouse_femur_05.png,NuInsSeg\mouse femur\mask binary\mouse_femur_05.png
+dev,mouse femur,NuInsSeg\mouse femur\tissue images\mouse_femur_06.png,NuInsSeg\mouse femur\mask binary\mouse_femur_06.png
+dev,mouse femur,NuInsSeg\mouse femur\tissue images\mouse_femur_02.png,NuInsSeg\mouse femur\mask binary\mouse_femur_02.png
+dev,mouse femur,NuInsSeg\mouse femur\tissue images\mouse_femur_01.png,NuInsSeg\mouse femur\mask binary\mouse_femur_01.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_20.png,NuInsSeg\mouse heart\mask binary\mouse_heart_20.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_16.png,NuInsSeg\mouse heart\mask binary\mouse_heart_16.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_14.png,NuInsSeg\mouse heart\mask binary\mouse_heart_14.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_02.png,NuInsSeg\mouse heart\mask binary\mouse_heart_02.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_18.png,NuInsSeg\mouse heart\mask binary\mouse_heart_18.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_24.png,NuInsSeg\mouse heart\mask binary\mouse_heart_24.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_19.png,NuInsSeg\mouse heart\mask binary\mouse_heart_19.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_26.png,NuInsSeg\mouse heart\mask binary\mouse_heart_26.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_22.png,NuInsSeg\mouse heart\mask binary\mouse_heart_22.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_11.png,NuInsSeg\mouse heart\mask binary\mouse_heart_11.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_25.png,NuInsSeg\mouse heart\mask binary\mouse_heart_25.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_12.png,NuInsSeg\mouse heart\mask binary\mouse_heart_12.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_28.png,NuInsSeg\mouse heart\mask binary\mouse_heart_28.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_01.png,NuInsSeg\mouse heart\mask binary\mouse_heart_01.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_03.png,NuInsSeg\mouse heart\mask binary\mouse_heart_03.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_17.png,NuInsSeg\mouse heart\mask binary\mouse_heart_17.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_04.png,NuInsSeg\mouse heart\mask binary\mouse_heart_04.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_06.png,NuInsSeg\mouse heart\mask binary\mouse_heart_06.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_23.png,NuInsSeg\mouse heart\mask binary\mouse_heart_23.png
+dev,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_07.png,NuInsSeg\mouse heart\mask binary\mouse_heart_07.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_02.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_02.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_40.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_40.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_15.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_15.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_27.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_27.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_20.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_20.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_39.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_39.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_16.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_16.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_32.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_32.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_13.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_13.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_25.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_25.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_03.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_03.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_06.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_06.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_14.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_14.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_04.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_04.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_17.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_17.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_31.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_31.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_22.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_22.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_29.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_29.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_36.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_36.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_37.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_37.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_38.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_38.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_34.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_34.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_35.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_35.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_10.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_10.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_09.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_09.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_18.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_18.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_23.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_23.png
+dev,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_07.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_07.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_25.png,NuInsSeg\mouse liver\mask binary\mouse_liver_25.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_07.png,NuInsSeg\mouse liver\mask binary\mouse_liver_07.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_21.png,NuInsSeg\mouse liver\mask binary\mouse_liver_21.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_26.png,NuInsSeg\mouse liver\mask binary\mouse_liver_26.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_20.png,NuInsSeg\mouse liver\mask binary\mouse_liver_20.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_03.png,NuInsSeg\mouse liver\mask binary\mouse_liver_03.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_32.png,NuInsSeg\mouse liver\mask binary\mouse_liver_32.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_34.png,NuInsSeg\mouse liver\mask binary\mouse_liver_34.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_18.png,NuInsSeg\mouse liver\mask binary\mouse_liver_18.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_30.png,NuInsSeg\mouse liver\mask binary\mouse_liver_30.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_29.png,NuInsSeg\mouse liver\mask binary\mouse_liver_29.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_13.png,NuInsSeg\mouse liver\mask binary\mouse_liver_13.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_08.png,NuInsSeg\mouse liver\mask binary\mouse_liver_08.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_24.png,NuInsSeg\mouse liver\mask binary\mouse_liver_24.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_22.png,NuInsSeg\mouse liver\mask binary\mouse_liver_22.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_04.png,NuInsSeg\mouse liver\mask binary\mouse_liver_04.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_36.png,NuInsSeg\mouse liver\mask binary\mouse_liver_36.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_11.png,NuInsSeg\mouse liver\mask binary\mouse_liver_11.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_01.png,NuInsSeg\mouse liver\mask binary\mouse_liver_01.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_23.png,NuInsSeg\mouse liver\mask binary\mouse_liver_23.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_15.png,NuInsSeg\mouse liver\mask binary\mouse_liver_15.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_14.png,NuInsSeg\mouse liver\mask binary\mouse_liver_14.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_35.png,NuInsSeg\mouse liver\mask binary\mouse_liver_35.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_05.png,NuInsSeg\mouse liver\mask binary\mouse_liver_05.png
+dev,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_09.png,NuInsSeg\mouse liver\mask binary\mouse_liver_09.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_15.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_15.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_28.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_28.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_20.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_20.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_07.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_07.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_10.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_10.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_22.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_22.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_13.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_13.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_06.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_06.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_11.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_11.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_05.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_05.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_14.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_14.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_17.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_17.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_21.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_21.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_02.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_02.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_25.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_25.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_01.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_01.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_27.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_27.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_19.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_19.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_16.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_16.png
+dev,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_24.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_24.png
+dev,mouse spleen,NuInsSeg\mouse spleen\tissue images\mouse_spleen_07.png,NuInsSeg\mouse spleen\mask binary\mouse_spleen_07.png
+dev,mouse spleen,NuInsSeg\mouse spleen\tissue images\mouse_spleen_06.png,NuInsSeg\mouse spleen\mask binary\mouse_spleen_06.png
+dev,mouse spleen,NuInsSeg\mouse spleen\tissue images\mouse_spleen_03.png,NuInsSeg\mouse spleen\mask binary\mouse_spleen_03.png
+dev,mouse spleen,NuInsSeg\mouse spleen\tissue images\mouse_spleen_01.png,NuInsSeg\mouse spleen\mask binary\mouse_spleen_01.png
+dev,mouse spleen,NuInsSeg\mouse spleen\tissue images\mouse_spleen_02.png,NuInsSeg\mouse spleen\mask binary\mouse_spleen_02.png
+dev,mouse thymus,NuInsSeg\mouse thymus\tissue images\mouse_thymus_06.png,NuInsSeg\mouse thymus\mask binary\mouse_thymus_06.png
+dev,mouse thymus,NuInsSeg\mouse thymus\tissue images\mouse_thymus_02.png,NuInsSeg\mouse thymus\mask binary\mouse_thymus_02.png
+dev,mouse thymus,NuInsSeg\mouse thymus\tissue images\mouse_thymus_01.png,NuInsSeg\mouse thymus\mask binary\mouse_thymus_01.png
+dev,mouse thymus,NuInsSeg\mouse thymus\tissue images\mouse_thymus_04.png,NuInsSeg\mouse thymus\mask binary\mouse_thymus_04.png
+test,human bladder,NuInsSeg\human bladder\tissue images\human_bladder_01.png,NuInsSeg\human bladder\mask binary\human_bladder_01.png
+test,human bladder,NuInsSeg\human bladder\tissue images\human_bladder_08.png,NuInsSeg\human bladder\mask binary\human_bladder_08.png
+test,human bladder,NuInsSeg\human bladder\tissue images\human_bladder_07.png,NuInsSeg\human bladder\mask binary\human_bladder_07.png
+test,human bladder,NuInsSeg\human bladder\tissue images\human_bladder_10.png,NuInsSeg\human bladder\mask binary\human_bladder_10.png
+test,human brain,NuInsSeg\human brain\tissue images\human_brain_3.png,NuInsSeg\human brain\mask binary\human_brain_3.png
+test,human brain,NuInsSeg\human brain\tissue images\human_brain_9.png,NuInsSeg\human brain\mask binary\human_brain_9.png
+test,human brain,NuInsSeg\human brain\tissue images\human_brain_11.png,NuInsSeg\human brain\mask binary\human_brain_11.png
+test,human brain,NuInsSeg\human brain\tissue images\human_brain_2.png,NuInsSeg\human brain\mask binary\human_brain_2.png
+test,human cardia,NuInsSeg\human cardia\tissue images\human_cardia_8.png,NuInsSeg\human cardia\mask binary\human_cardia_8.png
+test,human cardia,NuInsSeg\human cardia\tissue images\human_cardia_6.png,NuInsSeg\human cardia\mask binary\human_cardia_6.png
+test,human cardia,NuInsSeg\human cardia\tissue images\human_cardia_9.png,NuInsSeg\human cardia\mask binary\human_cardia_9.png
+test,human cardia,NuInsSeg\human cardia\tissue images\human_cardia_3.png,NuInsSeg\human cardia\mask binary\human_cardia_3.png
+test,human cerebellum,NuInsSeg\human cerebellum\tissue images\human_cerebellum_4.png,NuInsSeg\human cerebellum\mask binary\human_cerebellum_4.png
+test,human cerebellum,NuInsSeg\human cerebellum\tissue images\human_cerebellum_12.png,NuInsSeg\human cerebellum\mask binary\human_cerebellum_12.png
+test,human cerebellum,NuInsSeg\human cerebellum\tissue images\human_cerebellum_8.png,NuInsSeg\human cerebellum\mask binary\human_cerebellum_8.png
+test,human cerebellum,NuInsSeg\human cerebellum\tissue images\human_cerebellum_11.png,NuInsSeg\human cerebellum\mask binary\human_cerebellum_11.png
+test,human epiglottis,NuInsSeg\human epiglottis\tissue images\human_epiglottis_8.png,NuInsSeg\human epiglottis\mask binary\human_epiglottis_8.png
+test,human epiglottis,NuInsSeg\human epiglottis\tissue images\human_epiglottis_5.png,NuInsSeg\human epiglottis\mask binary\human_epiglottis_5.png
+test,human epiglottis,NuInsSeg\human epiglottis\tissue images\human_epiglottis_4.png,NuInsSeg\human epiglottis\mask binary\human_epiglottis_4.png
+test,human jejunum,NuInsSeg\human jejunum\tissue images\human_jejunum_04.png,NuInsSeg\human jejunum\mask binary\human_jejunum_04.png
+test,human jejunum,NuInsSeg\human jejunum\tissue images\human_jejunum_10.png,NuInsSeg\human jejunum\mask binary\human_jejunum_10.png
+test,human jejunum,NuInsSeg\human jejunum\tissue images\human_jejunum_05.png,NuInsSeg\human jejunum\mask binary\human_jejunum_05.png
+test,human kidney,NuInsSeg\human kidney\tissue images\human_kidney_08.png,NuInsSeg\human kidney\mask binary\human_kidney_08.png
+test,human kidney,NuInsSeg\human kidney\tissue images\human_kidney_04.png,NuInsSeg\human kidney\mask binary\human_kidney_04.png
+test,human kidney,NuInsSeg\human kidney\tissue images\human_kidney_10.png,NuInsSeg\human kidney\mask binary\human_kidney_10.png
+test,human liver,NuInsSeg\human liver\tissue images\human_liver_04.png,NuInsSeg\human liver\mask binary\human_liver_04.png
+test,human liver,NuInsSeg\human liver\tissue images\human_liver_35.png,NuInsSeg\human liver\mask binary\human_liver_35.png
+test,human liver,NuInsSeg\human liver\tissue images\human_liver_31.png,NuInsSeg\human liver\mask binary\human_liver_31.png
+test,human liver,NuInsSeg\human liver\tissue images\human_liver_01.png,NuInsSeg\human liver\mask binary\human_liver_01.png
+test,human liver,NuInsSeg\human liver\tissue images\human_liver_29.png,NuInsSeg\human liver\mask binary\human_liver_29.png
+test,human liver,NuInsSeg\human liver\tissue images\human_liver_17.png,NuInsSeg\human liver\mask binary\human_liver_17.png
+test,human liver,NuInsSeg\human liver\tissue images\human_liver_06.png,NuInsSeg\human liver\mask binary\human_liver_06.png
+test,human liver,NuInsSeg\human liver\tissue images\human_liver_12.png,NuInsSeg\human liver\mask binary\human_liver_12.png
+test,human liver,NuInsSeg\human liver\tissue images\human_liver_38.png,NuInsSeg\human liver\mask binary\human_liver_38.png
+test,human liver,NuInsSeg\human liver\tissue images\human_liver_25.png,NuInsSeg\human liver\mask binary\human_liver_25.png
+test,human liver,NuInsSeg\human liver\tissue images\human_liver_18.png,NuInsSeg\human liver\mask binary\human_liver_18.png
+test,human liver,NuInsSeg\human liver\tissue images\human_liver_26.png,NuInsSeg\human liver\mask binary\human_liver_26.png
+test,human lung,NuInsSeg\human lung\tissue images\human_lung_1.png,NuInsSeg\human lung\mask binary\human_lung_1.png
+test,human lung,NuInsSeg\human lung\tissue images\human_lung_4.png,NuInsSeg\human lung\mask binary\human_lung_4.png
+test,human lung,NuInsSeg\human lung\tissue images\human_lung_3.png,NuInsSeg\human lung\mask binary\human_lung_3.png
+test,human melanoma,NuInsSeg\human melanoma\tissue images\human_melanoma_07.png,NuInsSeg\human melanoma\mask binary\human_melanoma_07.png
+test,human melanoma,NuInsSeg\human melanoma\tissue images\human_melanoma_02.png,NuInsSeg\human melanoma\mask binary\human_melanoma_02.png
+test,human melanoma,NuInsSeg\human melanoma\tissue images\human_melanoma_04.png,NuInsSeg\human melanoma\mask binary\human_melanoma_04.png
+test,human melanoma,NuInsSeg\human melanoma\tissue images\human_melanoma_08.png,NuInsSeg\human melanoma\mask binary\human_melanoma_08.png
+test,human muscle,NuInsSeg\human muscle\tissue images\human_muscle_9.png,NuInsSeg\human muscle\mask binary\human_muscle_9.png
+test,human muscle,NuInsSeg\human muscle\tissue images\human_muscle_1.png,NuInsSeg\human muscle\mask binary\human_muscle_1.png
+test,human muscle,NuInsSeg\human muscle\tissue images\human_muscle_6.png,NuInsSeg\human muscle\mask binary\human_muscle_6.png
+test,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_07.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_07.png
+test,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_15.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_15.png
+test,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_08.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_08.png
+test,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_44.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_44.png
+test,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_33.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_33.png
+test,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_27.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_27.png
+test,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_41.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_41.png
+test,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_25.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_25.png
+test,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_36.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_36.png
+test,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_39.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_39.png
+test,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_20.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_20.png
+test,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_30.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_30.png
+test,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_28.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_28.png
+test,human oesophagus,NuInsSeg\human oesophagus\tissue images\human_oesophagus_38.png,NuInsSeg\human oesophagus\mask binary\human_oesophagus_38.png
+test,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_04.png,NuInsSeg\human pancreas\mask binary\human_pancreas_04.png
+test,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_24.png,NuInsSeg\human pancreas\mask binary\human_pancreas_24.png
+test,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_20.png,NuInsSeg\human pancreas\mask binary\human_pancreas_20.png
+test,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_36.png,NuInsSeg\human pancreas\mask binary\human_pancreas_36.png
+test,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_11.png,NuInsSeg\human pancreas\mask binary\human_pancreas_11.png
+test,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_05.png,NuInsSeg\human pancreas\mask binary\human_pancreas_05.png
+test,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_19.png,NuInsSeg\human pancreas\mask binary\human_pancreas_19.png
+test,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_34.png,NuInsSeg\human pancreas\mask binary\human_pancreas_34.png
+test,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_07.png,NuInsSeg\human pancreas\mask binary\human_pancreas_07.png
+test,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_39.png,NuInsSeg\human pancreas\mask binary\human_pancreas_39.png
+test,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_27.png,NuInsSeg\human pancreas\mask binary\human_pancreas_27.png
+test,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_37.png,NuInsSeg\human pancreas\mask binary\human_pancreas_37.png
+test,human pancreas,NuInsSeg\human pancreas\tissue images\human_pancreas_10.png,NuInsSeg\human pancreas\mask binary\human_pancreas_10.png
+test,human peritoneum,NuInsSeg\human peritoneum\tissue images\human_peritoneum_12.png,NuInsSeg\human peritoneum\mask binary\human_peritoneum_12.png
+test,human peritoneum,NuInsSeg\human peritoneum\tissue images\human_peritoneum_6.png,NuInsSeg\human peritoneum\mask binary\human_peritoneum_6.png
+test,human peritoneum,NuInsSeg\human peritoneum\tissue images\human_peritoneum_1.png,NuInsSeg\human peritoneum\mask binary\human_peritoneum_1.png
+test,human peritoneum,NuInsSeg\human peritoneum\tissue images\human_peritoneum_7.png,NuInsSeg\human peritoneum\mask binary\human_peritoneum_7.png
+test,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_12.png,NuInsSeg\human placenta\mask binary\human_placenta_12.png
+test,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_23.png,NuInsSeg\human placenta\mask binary\human_placenta_23.png
+test,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_20.png,NuInsSeg\human placenta\mask binary\human_placenta_20.png
+test,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_09.png,NuInsSeg\human placenta\mask binary\human_placenta_09.png
+test,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_01.png,NuInsSeg\human placenta\mask binary\human_placenta_01.png
+test,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_27.png,NuInsSeg\human placenta\mask binary\human_placenta_27.png
+test,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_17.png,NuInsSeg\human placenta\mask binary\human_placenta_17.png
+test,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_02.png,NuInsSeg\human placenta\mask binary\human_placenta_02.png
+test,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_31.png,NuInsSeg\human placenta\mask binary\human_placenta_31.png
+test,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_35.png,NuInsSeg\human placenta\mask binary\human_placenta_35.png
+test,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_30.png,NuInsSeg\human placenta\mask binary\human_placenta_30.png
+test,human placenta,NuInsSeg\human placenta\tissue images\human_placenta_16.png,NuInsSeg\human placenta\mask binary\human_placenta_16.png
+test,human pylorus,NuInsSeg\human pylorus\tissue images\human_pylorus_1.png,NuInsSeg\human pylorus\mask binary\human_pylorus_1.png
+test,human pylorus,NuInsSeg\human pylorus\tissue images\human_pylorus_6.png,NuInsSeg\human pylorus\mask binary\human_pylorus_6.png
+test,human pylorus,NuInsSeg\human pylorus\tissue images\human_pylorus_7.png,NuInsSeg\human pylorus\mask binary\human_pylorus_7.png
+test,human pylorus,NuInsSeg\human pylorus\tissue images\human_pylorus_4.png,NuInsSeg\human pylorus\mask binary\human_pylorus_4.png
+test,human rectum,NuInsSeg\human rectum\tissue images\human_rectum_2.png,NuInsSeg\human rectum\mask binary\human_rectum_2.png
+test,human rectum,NuInsSeg\human rectum\tissue images\human_rectum_9.png,NuInsSeg\human rectum\mask binary\human_rectum_9.png
+test,human rectum,NuInsSeg\human rectum\tissue images\human_rectum_12.png,NuInsSeg\human rectum\mask binary\human_rectum_12.png
+test,human rectum,NuInsSeg\human rectum\tissue images\human_rectum_6.png,NuInsSeg\human rectum\mask binary\human_rectum_6.png
+test,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_08.png,NuInsSeg\human salivory gland\mask binary\human_salivory_08.png
+test,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_35.png,NuInsSeg\human salivory gland\mask binary\human_salivory_35.png
+test,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_26.png,NuInsSeg\human salivory gland\mask binary\human_salivory_26.png
+test,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_22.png,NuInsSeg\human salivory gland\mask binary\human_salivory_22.png
+test,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_09.png,NuInsSeg\human salivory gland\mask binary\human_salivory_09.png
+test,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_01.png,NuInsSeg\human salivory gland\mask binary\human_salivory_01.png
+test,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_34.png,NuInsSeg\human salivory gland\mask binary\human_salivory_34.png
+test,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_19.png,NuInsSeg\human salivory gland\mask binary\human_salivory_19.png
+test,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_14.png,NuInsSeg\human salivory gland\mask binary\human_salivory_14.png
+test,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_29.png,NuInsSeg\human salivory gland\mask binary\human_salivory_29.png
+test,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_33.png,NuInsSeg\human salivory gland\mask binary\human_salivory_33.png
+test,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_43.png,NuInsSeg\human salivory gland\mask binary\human_salivory_43.png
+test,human salivory gland,NuInsSeg\human salivory gland\tissue images\human_salivory_23.png,NuInsSeg\human salivory gland\mask binary\human_salivory_23.png
+test,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_10.png,NuInsSeg\human spleen\mask binary\human_spleen_10.png
+test,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_05.png,NuInsSeg\human spleen\mask binary\human_spleen_05.png
+test,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_30.png,NuInsSeg\human spleen\mask binary\human_spleen_30.png
+test,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_11.png,NuInsSeg\human spleen\mask binary\human_spleen_11.png
+test,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_33.png,NuInsSeg\human spleen\mask binary\human_spleen_33.png
+test,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_32.png,NuInsSeg\human spleen\mask binary\human_spleen_32.png
+test,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_24.png,NuInsSeg\human spleen\mask binary\human_spleen_24.png
+test,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_23.png,NuInsSeg\human spleen\mask binary\human_spleen_23.png
+test,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_31.png,NuInsSeg\human spleen\mask binary\human_spleen_31.png
+test,human spleen,NuInsSeg\human spleen\tissue images\human_spleen_20.png,NuInsSeg\human spleen\mask binary\human_spleen_20.png
+test,human testis,NuInsSeg\human testis\tissue images\human_testis_8.png,NuInsSeg\human testis\mask binary\human_testis_8.png
+test,human testis,NuInsSeg\human testis\tissue images\human_testis_1.png,NuInsSeg\human testis\mask binary\human_testis_1.png
+test,human testis,NuInsSeg\human testis\tissue images\human_testis_4.png,NuInsSeg\human testis\mask binary\human_testis_4.png
+test,human testis,NuInsSeg\human testis\tissue images\human_testis_7.png,NuInsSeg\human testis\mask binary\human_testis_7.png
+test,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_33.png,NuInsSeg\human tongue\mask binary\human_tongue_33.png
+test,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_25.png,NuInsSeg\human tongue\mask binary\human_tongue_25.png
+test,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_17.png,NuInsSeg\human tongue\mask binary\human_tongue_17.png
+test,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_39.png,NuInsSeg\human tongue\mask binary\human_tongue_39.png
+test,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_07.png,NuInsSeg\human tongue\mask binary\human_tongue_07.png
+test,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_13.png,NuInsSeg\human tongue\mask binary\human_tongue_13.png
+test,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_40.png,NuInsSeg\human tongue\mask binary\human_tongue_40.png
+test,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_05.png,NuInsSeg\human tongue\mask binary\human_tongue_05.png
+test,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_34.png,NuInsSeg\human tongue\mask binary\human_tongue_34.png
+test,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_27.png,NuInsSeg\human tongue\mask binary\human_tongue_27.png
+test,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_26.png,NuInsSeg\human tongue\mask binary\human_tongue_26.png
+test,human tongue,NuInsSeg\human tongue\tissue images\human_tongue_20.png,NuInsSeg\human tongue\mask binary\human_tongue_20.png
+test,human tonsile,NuInsSeg\human tonsile\tissue images\human_tonsile_1.png,NuInsSeg\human tonsile\mask binary\human_tonsile_1.png
+test,human tonsile,NuInsSeg\human tonsile\tissue images\human_tonsile_8.png,NuInsSeg\human tonsile\mask binary\human_tonsile_8.png
+test,human tonsile,NuInsSeg\human tonsile\tissue images\human_tonsile_7.png,NuInsSeg\human tonsile\mask binary\human_tonsile_7.png
+test,human tonsile,NuInsSeg\human tonsile\tissue images\human_tonsile_9.png,NuInsSeg\human tonsile\mask binary\human_tonsile_9.png
+test,human umbilical cord,NuInsSeg\human umbilical cord\tissue images\human_umbilical_cord_01.png,NuInsSeg\human umbilical cord\mask binary\human_umbilical_cord_01.png
+test,human umbilical cord,NuInsSeg\human umbilical cord\tissue images\human_umbilical_cord_02.png,NuInsSeg\human umbilical cord\mask binary\human_umbilical_cord_02.png
+test,human umbilical cord,NuInsSeg\human umbilical cord\tissue images\human_umbilical_cord_06.png,NuInsSeg\human umbilical cord\mask binary\human_umbilical_cord_06.png
+test,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_14.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_14.png
+test,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_31.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_31.png
+test,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_12.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_12.png
+test,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_30.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_30.png
+test,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_17.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_17.png
+test,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_32.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_32.png
+test,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_34.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_34.png
+test,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_22.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_22.png
+test,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_36.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_36.png
+test,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_26.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_26.png
+test,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_38.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_38.png
+test,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_35.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_35.png
+test,mouse fat (white and brown)_subscapula,NuInsSeg\mouse fat (white and brown)_subscapula\tissue images\mouse_subscapula_20.png,NuInsSeg\mouse fat (white and brown)_subscapula\mask binary\mouse_subscapula_20.png
+test,mouse femur,NuInsSeg\mouse femur\tissue images\mouse_femur_04.png,NuInsSeg\mouse femur\mask binary\mouse_femur_04.png
+test,mouse femur,NuInsSeg\mouse femur\tissue images\mouse_femur_03.png,NuInsSeg\mouse femur\mask binary\mouse_femur_03.png
+test,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_08.png,NuInsSeg\mouse heart\mask binary\mouse_heart_08.png
+test,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_05.png,NuInsSeg\mouse heart\mask binary\mouse_heart_05.png
+test,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_09.png,NuInsSeg\mouse heart\mask binary\mouse_heart_09.png
+test,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_21.png,NuInsSeg\mouse heart\mask binary\mouse_heart_21.png
+test,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_10.png,NuInsSeg\mouse heart\mask binary\mouse_heart_10.png
+test,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_15.png,NuInsSeg\mouse heart\mask binary\mouse_heart_15.png
+test,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_27.png,NuInsSeg\mouse heart\mask binary\mouse_heart_27.png
+test,mouse heart,NuInsSeg\mouse heart\tissue images\mouse_heart_13.png,NuInsSeg\mouse heart\mask binary\mouse_heart_13.png
+test,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_28.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_28.png
+test,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_30.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_30.png
+test,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_19.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_19.png
+test,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_05.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_05.png
+test,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_33.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_33.png
+test,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_01.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_01.png
+test,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_08.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_08.png
+test,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_12.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_12.png
+test,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_21.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_21.png
+test,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_26.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_26.png
+test,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_24.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_24.png
+test,mouse kidney,NuInsSeg\mouse kidney\tissue images\mouse_kidney_11.png,NuInsSeg\mouse kidney\mask binary\mouse_kidney_11.png
+test,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_06.png,NuInsSeg\mouse liver\mask binary\mouse_liver_06.png
+test,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_27.png,NuInsSeg\mouse liver\mask binary\mouse_liver_27.png
+test,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_19.png,NuInsSeg\mouse liver\mask binary\mouse_liver_19.png
+test,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_16.png,NuInsSeg\mouse liver\mask binary\mouse_liver_16.png
+test,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_28.png,NuInsSeg\mouse liver\mask binary\mouse_liver_28.png
+test,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_12.png,NuInsSeg\mouse liver\mask binary\mouse_liver_12.png
+test,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_17.png,NuInsSeg\mouse liver\mask binary\mouse_liver_17.png
+test,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_02.png,NuInsSeg\mouse liver\mask binary\mouse_liver_02.png
+test,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_10.png,NuInsSeg\mouse liver\mask binary\mouse_liver_10.png
+test,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_33.png,NuInsSeg\mouse liver\mask binary\mouse_liver_33.png
+test,mouse liver,NuInsSeg\mouse liver\tissue images\mouse_liver_31.png,NuInsSeg\mouse liver\mask binary\mouse_liver_31.png
+test,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_18.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_18.png
+test,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_08.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_08.png
+test,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_03.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_03.png
+test,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_26.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_26.png
+test,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_04.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_04.png
+test,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_23.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_23.png
+test,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_09.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_09.png
+test,mouse muscle_tibia,NuInsSeg\mouse muscle_tibia\tissue images\mouse_muscle_tibia_12.png,NuInsSeg\mouse muscle_tibia\mask binary\mouse_muscle_tibia_12.png
+test,mouse spleen,NuInsSeg\mouse spleen\tissue images\mouse_spleen_04.png,NuInsSeg\mouse spleen\mask binary\mouse_spleen_04.png
+test,mouse spleen,NuInsSeg\mouse spleen\tissue images\mouse_spleen_05.png,NuInsSeg\mouse spleen\mask binary\mouse_spleen_05.png
+test,mouse thymus,NuInsSeg\mouse thymus\tissue images\mouse_thymus_03.png,NuInsSeg\mouse thymus\mask binary\mouse_thymus_03.png
+test,mouse thymus,NuInsSeg\mouse thymus\tissue images\mouse_thymus_05.png,NuInsSeg\mouse thymus\mask binary\mouse_thymus_05.png

@@ -41,8 +41,9 @@ def discover_pairs(root):
         mask_dir = img_dir.parent / MASK_DIR_NAME
         for img in sorted(p for p in img_dir.iterdir() if p.suffix.lower() in IMG_EXTS):
             cands = list(mask_dir.glob(img.stem + ".*")) if mask_dir.exists() else []
-            if cands:
-                pairs.append({"organ": organ, "image": img, "mask": cands[0]})
+            if len(cands) != 1:
+                raise ValueError(f"Expected exactly one mask for {img}; found {len(cands)}")
+            pairs.append({"organ": organ, "image": img, "mask": cands[0]})
     return pairs
 
 
@@ -79,3 +80,114 @@ def degrade(img, kind, level, seed):
     else:
         raise ValueError(kind)
     return np.clip(np.rint(x), 0, 255).astype(np.uint8)
+
+def add_noise(image, noise_type, level, seed):
+    """Generate noise using the original restoration experiment protocol.
+
+    Preserves the exact random sampling used in historical experiments.
+    """
+
+    rng = np.random.default_rng(seed)
+
+    if noise_type == "gaussian":
+
+        noise = rng.normal(
+            0, level, image.shape
+        )
+
+        noisy = image.astype(np.float32) + noise
+
+        return np.rint(
+            np.clip(noisy, 0, 255)
+        ).astype(np.uint8)
+
+    if noise_type == "salt_pepper":
+
+        noisy = image.copy()
+
+        random_map = rng.random(image.shape)
+
+        noisy[random_map < level / 2] = 0
+
+        noisy[random_map >= 1 - level / 2] = 255
+
+        return noisy
+
+    raise ValueError(noise_type)
+
+def load_instance_mask(path):
+    """Load an instance label mask without losing label IDs."""
+
+    mask = cv2.imread(
+        str(path),
+        cv2.IMREAD_UNCHANGED
+    )
+
+    if mask is None:
+        raise FileNotFoundError(path)
+
+    if mask.ndim != 2:
+        raise ValueError("Expected a 2D instance mask")
+
+    if not np.issubdtype(mask.dtype, np.integer):
+        raise ValueError("Expected integer instance labels")
+
+    if np.any(mask < 0):
+        raise ValueError("Negative instance labels")
+
+    return mask
+def reduce_spatial_resolution(image, size):
+    """Simulate reduced spatial resolution."""
+
+    if image.ndim != 2 or image.dtype != np.uint8:
+        raise ValueError("Expected uint8 grayscale image")
+
+    h, w = image.shape
+
+    if size < 1 or size > min(h, w):
+        raise ValueError("Invalid target resolution")
+
+    if (h, w) == (size, size):
+        return image.copy()
+
+    reduced = cv2.resize(
+        image,
+        (size, size),
+        interpolation=cv2.INTER_AREA
+    )
+
+    restored = cv2.resize(
+        reduced,
+        (w, h),
+        interpolation=cv2.INTER_LINEAR
+    )
+
+    return restored
+
+
+def reduce_gray_levels(image, levels):
+    """Uniform gray-level quantization."""
+
+    if image.ndim != 2 or image.dtype != np.uint8:
+        raise ValueError("Expected uint8 grayscale image")
+
+    if not isinstance(levels, (int, np.integer)):
+        raise ValueError("Levels must be an integer")
+
+    if levels < 2 or levels > 256:
+        raise ValueError("Levels must be between 2 and 256")
+
+    if levels == 256:
+        return image.copy()
+
+    normalized = image.astype(np.float64) / 255.0
+
+    quantized = np.rint(
+        normalized * (levels - 1)
+    )
+
+    restored = np.rint(
+        quantized * 255.0 / (levels - 1)
+    )
+
+    return restored.astype(np.uint8)

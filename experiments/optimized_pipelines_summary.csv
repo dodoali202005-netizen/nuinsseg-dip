@@ -1,0 +1,4 @@
+pipeline,initial_iou,optimized_iou,improvement,mean_dice,std_iou,total_sec,run_id,parameters
+A,0.33367469541846023,0.3952836516847467,0.061608956266286485,0.5205158306469235,0.24063521947274197,2.437195099075325,99ef53c9b4a8,"{""enhancement"": ""log""}"
+B,0.24405010309184186,0.4056290576961774,0.16157895460433555,0.5567537844931673,0.16150004279214597,26.302329199563246,f4c97021958a,"{""enhancement"": ""log"", ""denoise"": ""ideal60"", ""sharpen_strength"": 1.0, ""threshold"": ""adaptive_mean"", ""block"": 55, ""offset"": 5}"
+C,0.3016711891473945,0.41869618532020403,0.11702499617280954,0.5697953299405544,0.16470474594149037,39.47372549941065,794ffc3f96f5,"{""enhancement"": ""log"", ""denoise"": ""ideal60"", ""sharpen_strength"": 1.0, ""threshold"": ""adaptive_mean"", ""block"": 55, ""offset"": 5, ""morphology"": ""open_close"", ""morph_size"": 5, ""morph_shape"": ""ellipse"", ""fill_holes"": true, ""min_area"": 100}"
