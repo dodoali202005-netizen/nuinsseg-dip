@@ -1,0 +1,464 @@
+organ,image,iou,dice,sec
+human bladder,human_bladder_12.png,0.0,0.0,0.03182179998839274
+human bladder,human_bladder_04.png,0.0,0.0,0.02749700000276789
+human bladder,human_bladder_06.png,0.0,0.0,0.030210800003260374
+human bladder,human_bladder_03.png,0.0,0.0,0.028846399975009263
+human bladder,human_bladder_05.png,0.0,0.0,0.029693300020880997
+human bladder,human_bladder_11.png,0.0,0.0,0.028637600014917552
+human bladder,human_bladder_02.png,0.0,0.0,0.028066400031093508
+human bladder,human_bladder_09.png,0.0,0.0,0.029075299971736968
+human brain,human_brain_7.png,0.0,0.0,0.029032899998128414
+human brain,human_brain_5.png,0.0,0.0,0.029821000003721565
+human brain,human_brain_10.png,0.0,0.0,0.02881270000943914
+human brain,human_brain_6.png,0.0,0.0,0.027917600004002452
+human brain,human_brain_4.png,0.0,0.0,0.028616800031159073
+human brain,human_brain_8.png,0.0,0.0,0.028838299971539527
+human brain,human_brain_12.png,0.0,0.0,0.03177469997899607
+human brain,human_brain_1.png,0.0,0.0,0.030824999965261668
+human cardia,human_cardia_2.png,0.0,0.0,0.031133600044995546
+human cardia,human_cardia_1.png,0.0,0.0,0.03137839998817071
+human cardia,human_cardia_5.png,0.0,0.0,0.0290293000289239
+human cardia,human_cardia_7.png,0.0,0.0,0.029553000000305474
+human cardia,human_cardia_11.png,0.0,0.0,0.031647600000724196
+human cardia,human_cardia_12.png,0.0,0.0,0.029045599978417158
+human cardia,human_cardia_4.png,0.0,0.0,0.03163700003642589
+human cardia,human_cardia_10.png,0.0,0.0,0.030177100037690252
+human cerebellum,human_cerebellum_6.png,0.008564164324902984,0.016982884436778558,0.029701199964620173
+human cerebellum,human_cerebellum_3.png,0.0,0.0,0.02986910002073273
+human cerebellum,human_cerebellum_10.png,0.0,0.0,0.03155239997431636
+human cerebellum,human_cerebellum_2.png,0.04654121447457214,0.08894291754756871,0.031066800002008677
+human cerebellum,human_cerebellum_9.png,0.0,0.0,0.02889730001334101
+human cerebellum,human_cerebellum_1.png,0.007145119847946218,0.01418885860068498,0.029697999998461455
+human cerebellum,human_cerebellum_5.png,0.07272198726544697,0.13558403412766404,0.032310099981259555
+human cerebellum,human_cerebellum_7.png,0.0,0.0,0.04680220002774149
+human epiglottis,human_epiglottis_2.png,0.0,0.0,0.03407990001142025
+human epiglottis,human_epiglottis_6.png,0.0195993031358885,0.03844510892780863,0.03009150002617389
+human epiglottis,human_epiglottis_1.png,0.0,0.0,0.03152550000231713
+human epiglottis,human_epiglottis_3.png,0.014709487619514587,0.02899251026818072,0.03008570004021749
+human epiglottis,human_epiglottis_10.png,0.012594192970437899,0.02487510407993339,0.028616399969905615
+human epiglottis,human_epiglottis_7.png,0.0,0.0,0.028640100033953786
+human epiglottis,human_epiglottis_11.png,0.0,0.0,0.028546599962282926
+human epiglottis,human_epiglottis_12.png,0.0,0.0,0.030019300000276417
+human jejunum,human_jejunum_01.png,0.0,0.0,0.030591599992476404
+human jejunum,human_jejunum_09.png,0.0,0.0,0.027731699985451996
+human jejunum,human_jejunum_07.png,0.0,0.0,0.02984969998942688
+human jejunum,human_jejunum_03.png,0.0,0.0,0.0302143000299111
+human jejunum,human_jejunum_02.png,0.0,0.0,0.028772299992851913
+human jejunum,human_jejunum_08.png,0.0,0.0,0.027593899983912706
+human jejunum,human_jejunum_06.png,0.0,0.0,0.02859049994731322
+human kidney,human_kidney_03.png,0.0,0.0,0.026732300000730902
+human kidney,human_kidney_09.png,0.0,0.0,0.0275518000125885
+human kidney,human_kidney_02.png,0.0,0.0,0.03056380001362413
+human kidney,human_kidney_01.png,0.0,0.0,0.02891619998263195
+human kidney,human_kidney_07.png,0.0,0.0,0.029509500018320978
+human kidney,human_kidney_06.png,0.0,0.0,0.030406500038225204
+human kidney,human_kidney_11.png,0.0,0.0,0.028642200049944222
+human kidney,human_kidney_05.png,0.0,0.0,0.0303742999676615
+human liver,human_liver_13.png,0.0,0.0,0.027278500027023256
+human liver,human_liver_21.png,0.0,0.0,0.02731789997778833
+human liver,human_liver_23.png,0.0,0.0,0.029222299985121936
+human liver,human_liver_03.png,0.0,0.0,0.028830999974161386
+human liver,human_liver_11.png,0.0,0.0,0.02919359999941662
+human liver,human_liver_14.png,0.0,0.0,0.029104400018695742
+human liver,human_liver_33.png,0.0,0.0,0.029316100000869483
+human liver,human_liver_40.png,0.0,0.0,0.028294399962760508
+human liver,human_liver_19.png,0.0,0.0,0.029282999981660396
+human liver,human_liver_20.png,0.0,0.0,0.030159100017044693
+human liver,human_liver_27.png,0.0,0.0,0.02984090003883466
+human liver,human_liver_39.png,0.0,0.0,0.029849399987142533
+human liver,human_liver_07.png,0.0,0.0,0.028863699990324676
+human liver,human_liver_09.png,0.0,0.0,0.02986039995448664
+human liver,human_liver_15.png,0.0,0.0,0.02997699996922165
+human liver,human_liver_16.png,0.0,0.0,0.027238100010436028
+human liver,human_liver_28.png,0.0,0.0,0.028841699997428805
+human liver,human_liver_05.png,0.0,0.0,0.02726290002465248
+human liver,human_liver_10.png,0.0,0.0,0.028375099995173514
+human liver,human_liver_34.png,0.0,0.0,0.028833199990913272
+human liver,human_liver_22.png,0.0,0.0,0.02816069999244064
+human liver,human_liver_37.png,0.0,0.0,0.028527599992230535
+human liver,human_liver_30.png,0.0,0.0,0.02776379999704659
+human liver,human_liver_32.png,0.0,0.0,0.029673000040929765
+human liver,human_liver_24.png,0.0,0.0,0.028054599999450147
+human liver,human_liver_02.png,0.0,0.0,0.028568600013386458
+human liver,human_liver_36.png,0.0,0.0,0.02981549996184185
+human liver,human_liver_08.png,0.0,0.0,0.02966470003593713
+human lung,human_lung_8.png,0.0,0.0,0.027967299974989146
+human lung,human_lung_11.png,0.0,0.0,0.028212099976371974
+human lung,human_lung_7.png,0.0,0.0,0.029475899995304644
+human lung,human_lung_10.png,0.0,0.0,0.029261199990287423
+human lung,human_lung_2.png,0.0,0.0,0.027521799958776683
+human lung,human_lung_9.png,0.008143954083611262,0.01615633174334513,0.02898599999025464
+human lung,human_lung_6.png,0.0,0.0,0.029076200036797673
+human lung,human_lung_12.png,0.0,0.0,0.03221740003209561
+human melanoma,human_melanoma_09.png,0.0,0.0,0.031249199993908405
+human melanoma,human_melanoma_05.png,0.0,0.0,0.02971819997765124
+human melanoma,human_melanoma_06.png,0.0,0.0,0.026631099986843765
+human melanoma,human_melanoma_03.png,0.0,0.0,0.0280110000167042
+human melanoma,human_melanoma_01.png,0.0,0.0,0.02748649998102337
+human melanoma,human_melanoma_10.png,0.0015997600359946007,0.00319440978287996,0.02954449999378994
+human melanoma,human_melanoma_11.png,0.0,0.0,0.029459799989126623
+human melanoma,human_melanoma_12.png,0.0,0.0,0.029503699974156916
+human muscle,human_muscle_3.png,0.0,0.0,0.02882330003194511
+human muscle,human_muscle_10.png,0.0,0.0,0.027927700022701174
+human muscle,human_muscle_8.png,0.0,0.0,0.02782610000576824
+human muscle,human_muscle_5.png,0.0,0.0,0.0277679999708198
+human muscle,human_muscle_2.png,0.0,0.0,0.028142399969510734
+human muscle,human_muscle_7.png,0.0,0.0,0.02919189998647198
+human oesophagus,human_oesophagus_22.png,0.0,0.0,0.02839069999754429
+human oesophagus,human_oesophagus_16.png,0.0,0.0,0.02921720000449568
+human oesophagus,human_oesophagus_12.png,0.0,0.0,0.02680970000801608
+human oesophagus,human_oesophagus_13.png,0.0,0.0,0.026893700007349253
+human oesophagus,human_oesophagus_40.png,0.0,0.0,0.02966340002603829
+human oesophagus,human_oesophagus_24.png,0.0,0.0,0.027648699993733317
+human oesophagus,human_oesophagus_11.png,0.0,0.0,0.030164499999955297
+human oesophagus,human_oesophagus_23.png,0.0,0.0,0.027869699988514185
+human oesophagus,human_oesophagus_10.png,0.0,0.0,0.02811220003059134
+human oesophagus,human_oesophagus_26.png,0.0,0.0,0.028309199959039688
+human oesophagus,human_oesophagus_48.png,0.0,0.0,0.029425900022033602
+human oesophagus,human_oesophagus_47.png,0.0,0.0,0.028413899999577552
+human oesophagus,human_oesophagus_17.png,0.0,0.0,0.0288245000410825
+human oesophagus,human_oesophagus_02.png,0.0,0.0,0.029729100002441555
+human oesophagus,human_oesophagus_35.png,0.0,0.0,0.02991670003393665
+human oesophagus,human_oesophagus_04.png,0.0,0.0,0.029902899987064302
+human oesophagus,human_oesophagus_31.png,0.0,0.0,0.02748230000725016
+human oesophagus,human_oesophagus_32.png,0.0,0.0,0.02823340002214536
+human oesophagus,human_oesophagus_43.png,0.0,0.0,0.028035599971190095
+human oesophagus,human_oesophagus_21.png,0.0,0.0,0.027904100017622113
+human oesophagus,human_oesophagus_09.png,0.0,0.0,0.028974800021387637
+human oesophagus,human_oesophagus_42.png,0.0,0.0,0.029062699992209673
+human oesophagus,human_oesophagus_14.png,0.0,0.0,0.03219629998784512
+human oesophagus,human_oesophagus_46.png,0.0,0.0,0.02797560003818944
+human oesophagus,human_oesophagus_45.png,0.0,0.0,0.02858740004012361
+human oesophagus,human_oesophagus_29.png,0.0,0.0,0.028865200001746416
+human oesophagus,human_oesophagus_06.png,0.0,0.0,0.029770999972242862
+human oesophagus,human_oesophagus_01.png,0.0,0.0,0.028629600012209266
+human oesophagus,human_oesophagus_37.png,0.0,0.0,0.03115950000938028
+human oesophagus,human_oesophagus_03.png,0.0,0.0,0.029622699948959053
+human oesophagus,human_oesophagus_34.png,0.0,0.0,0.028069400053936988
+human oesophagus,human_oesophagus_05.png,0.0,0.0,0.02759349998086691
+human oesophagus,human_oesophagus_18.png,0.0,0.0,0.029089300020132214
+human pancreas,human_pancreas_06.png,0.0006858710562414266,0.0013708019191226869,0.02816819999134168
+human pancreas,human_pancreas_44.png,0.0,0.0,0.026697600027546287
+human pancreas,human_pancreas_30.png,0.0,0.0,0.027028599986806512
+human pancreas,human_pancreas_03.png,0.0,0.0,0.02816659997915849
+human pancreas,human_pancreas_12.png,0.0,0.0,0.027711500006262213
+human pancreas,human_pancreas_09.png,0.0,0.0,0.028158399974927306
+human pancreas,human_pancreas_41.png,0.0,0.0,0.029306900047231466
+human pancreas,human_pancreas_26.png,0.0,0.0,0.028530600015074015
+human pancreas,human_pancreas_31.png,0.0,0.0,0.028833199990913272
+human pancreas,human_pancreas_22.png,0.0,0.0,0.02934780000941828
+human pancreas,human_pancreas_32.png,0.0,0.0,0.029333500016946346
+human pancreas,human_pancreas_17.png,0.0,0.0,0.029142699961084872
+human pancreas,human_pancreas_08.png,0.0,0.0,0.02942790003726259
+human pancreas,human_pancreas_02.png,0.0,0.0,0.02792819996830076
+human pancreas,human_pancreas_01.png,0.0,0.0,0.02706739999121055
+human pancreas,human_pancreas_29.png,0.0,0.0,0.029106799978762865
+human pancreas,human_pancreas_28.png,0.0,0.0,0.02836970001226291
+human pancreas,human_pancreas_16.png,0.0,0.0,0.029780699987895787
+human pancreas,human_pancreas_33.png,0.0,0.0,0.026761799992527813
+human pancreas,human_pancreas_21.png,0.0,0.0,0.02748839999549091
+human pancreas,human_pancreas_25.png,0.0,0.0,0.030865400040056556
+human pancreas,human_pancreas_43.png,0.0,0.0,0.02757430000929162
+human pancreas,human_pancreas_13.png,0.0008365034157222809,0.0016716085252034786,0.02774150000186637
+human pancreas,human_pancreas_40.png,0.0,0.0,0.02807649999158457
+human pancreas,human_pancreas_18.png,0.0,0.0,0.02865420002490282
+human pancreas,human_pancreas_23.png,0.0,0.0,0.029771000030450523
+human pancreas,human_pancreas_38.png,0.0,0.0,0.027939799998421222
+human pancreas,human_pancreas_42.png,0.0,0.0,0.027845499978866428
+human pancreas,human_pancreas_35.png,0.0007669749605233476,0.0015327743215219547,0.029385200003162026
+human pancreas,human_pancreas_15.png,0.0,0.0,0.028805799956899136
+human pancreas,human_pancreas_14.png,0.0,0.0,0.028142099967226386
+human peritoneum,human_peritoneum_11.png,0.0,0.0,0.028976799978408962
+human peritoneum,human_peritoneum_2.png,0.0,0.0,0.02892240002984181
+human peritoneum,human_peritoneum_5.png,0.0,0.0,0.029991500021424145
+human peritoneum,human_peritoneum_3.png,0.0,0.0,0.027793200046289712
+human peritoneum,human_peritoneum_9.png,0.0,0.0,0.02644049999071285
+human peritoneum,human_peritoneum_4.png,0.0,0.0,0.027559699956327677
+human peritoneum,human_peritoneum_10.png,0.0,0.0,0.02833570004440844
+human peritoneum,human_peritoneum_8.png,0.0,0.0,0.02878159994725138
+human placenta,human_placenta_34.png,0.0,0.0,0.028236999991349876
+human placenta,human_placenta_05.png,0.0,0.0,0.02961560001131147
+human placenta,human_placenta_11.png,0.0,0.0,0.026866999978665262
+human placenta,human_placenta_19.png,0.0,0.0,0.02730150002753362
+human placenta,human_placenta_07.png,0.0,0.0,0.028938099974766374
+human placenta,human_placenta_24.png,0.0,0.0,0.029102699947543442
+human placenta,human_placenta_14.png,0.0,0.0,0.027996100019663572
+human placenta,human_placenta_04.png,0.0,0.0,0.026604399958159775
+human placenta,human_placenta_15.png,0.0,0.0,0.028030799992848188
+human placenta,human_placenta_13.png,0.0,0.0,0.0285757000092417
+human placenta,human_placenta_21.png,0.0,0.0,0.03008270001737401
+human placenta,human_placenta_22.png,0.0,0.0,0.027182599995285273
+human placenta,human_placenta_38.png,0.0,0.0,0.026300499972421676
+human placenta,human_placenta_06.png,0.0,0.0,0.02851070003816858
+human placenta,human_placenta_33.png,0.0,0.0,0.028223600005730987
+human placenta,human_placenta_32.png,0.0,0.0,0.027129199996124953
+human placenta,human_placenta_03.png,0.0,0.0,0.02711040002759546
+human placenta,human_placenta_08.png,0.0,0.0,0.026969300000928342
+human placenta,human_placenta_37.png,0.0,0.0,0.027964699955191463
+human placenta,human_placenta_18.png,0.0,0.0,0.0276941999909468
+human placenta,human_placenta_10.png,0.0,0.0,0.029192899994086474
+human placenta,human_placenta_26.png,0.0,0.0,0.028251799987629056
+human placenta,human_placenta_39.png,0.0,0.0,0.028739100031089038
+human placenta,human_placenta_28.png,0.0,0.0,0.029239299998153
+human placenta,human_placenta_25.png,0.0,0.0,0.02995940000982955
+human placenta,human_placenta_40.png,0.0,0.0,0.02908829995431006
+human placenta,human_placenta_29.png,0.0,0.0,0.028667999955359846
+human placenta,human_placenta_36.png,0.0,0.0,0.030213199963327497
+human pylorus,human_pylorus_11.png,0.0,0.0,0.02839520003180951
+human pylorus,human_pylorus_9.png,0.0,0.0,0.030085200036410242
+human pylorus,human_pylorus_3.png,0.0,0.0,0.028389899991452694
+human pylorus,human_pylorus_8.png,0.0,0.0,0.02887490001739934
+human pylorus,human_pylorus_12.png,0.0,0.0,0.029827199992723763
+human pylorus,human_pylorus_5.png,0.0,0.0,0.028872299997601658
+human pylorus,human_pylorus_10.png,0.0,0.0,0.028573399991728365
+human pylorus,human_pylorus_2.png,0.0,0.0,0.028104199969675392
+human rectum,human_rectum_4.png,0.0,0.0,0.02847949997521937
+human rectum,human_rectum_1.png,0.0,0.0,0.02779769996413961
+human rectum,human_rectum_10.png,0.0,0.0,0.030616600008215755
+human rectum,human_rectum_5.png,0.0,0.0,0.03590050002094358
+human rectum,human_rectum_7.png,0.0,0.0,0.04617310001049191
+human rectum,human_rectum_8.png,0.0,0.0,0.027780900010839105
+human rectum,human_rectum_11.png,0.0,0.0,0.02869730000384152
+human rectum,human_rectum_3.png,0.0,0.0,0.028477499959990382
+human salivory gland,human_salivory_24.png,0.0,0.0,0.027624899987131357
+human salivory gland,human_salivory_32.png,0.0,0.0,0.0276941999909468
+human salivory gland,human_salivory_16.png,0.0,0.0,0.028521300002466887
+human salivory gland,human_salivory_44.png,0.0,0.0,0.029116899997461587
+human salivory gland,human_salivory_37.png,0.0,0.0,0.0304619999951683
+human salivory gland,human_salivory_21.png,0.0,0.0,0.02885269996477291
+human salivory gland,human_salivory_18.png,0.0,0.0,0.030030999972950667
+human salivory gland,human_salivory_39.png,0.0,0.0,0.029012500017415732
+human salivory gland,human_salivory_27.png,0.0,0.0,0.030995900044217706
+human salivory gland,human_salivory_38.png,0.0,0.0,0.027645799971651286
+human salivory gland,human_salivory_15.png,0.0,0.0,0.028259199985768646
+human salivory gland,human_salivory_05.png,0.0,0.0,0.02896830003010109
+human salivory gland,human_salivory_07.png,0.0,0.0,0.02746620000107214
+human salivory gland,human_salivory_42.png,0.0,0.0,0.027658100007101893
+human salivory gland,human_salivory_11.png,0.0,0.0,0.028383800003211945
+human salivory gland,human_salivory_13.png,0.0,0.0,0.04778480000095442
+human salivory gland,human_salivory_36.png,0.0,0.0,0.031071099976543337
+human salivory gland,human_salivory_20.png,0.0,0.0,0.02541270002257079
+human salivory gland,human_salivory_03.png,0.0,0.0,0.026527900015935302
+human salivory gland,human_salivory_40.png,0.0,0.0,0.02660089998971671
+human salivory gland,human_salivory_41.png,0.0,0.0,0.02847949997521937
+human salivory gland,human_salivory_31.png,0.0,0.0,0.02792229998158291
+human salivory gland,human_salivory_06.png,0.0,0.0,0.02883520000614226
+human salivory gland,human_salivory_10.png,0.0,0.0,0.028078600007575005
+human salivory gland,human_salivory_12.png,0.0,0.0,0.030100499978289008
+human salivory gland,human_salivory_04.png,0.0,0.0,0.030117399990558624
+human salivory gland,human_salivory_17.png,0.0,0.0,0.028591500013135374
+human salivory gland,human_salivory_02.png,0.0,0.0,0.028397499991115183
+human salivory gland,human_salivory_25.png,0.0,0.0,0.027600199973676354
+human salivory gland,human_salivory_30.png,0.0,0.0,0.02805860002990812
+human salivory gland,human_salivory_28.png,0.0,0.0,0.028330799948889762
+human spleen,human_spleen_12.png,0.0,0.0,0.02817110001342371
+human spleen,human_spleen_18.png,0.08535338130012739,0.15728219540419905,0.028444299998227507
+human spleen,human_spleen_14.png,0.12478000703977472,0.22187451103113753,0.030240299995057285
+human spleen,human_spleen_17.png,0.09902597402597403,0.18020679468242246,0.0298664000001736
+human spleen,human_spleen_25.png,0.0,0.0,0.030729199992492795
+human spleen,human_spleen_08.png,0.0,0.0,0.027450499997939914
+human spleen,human_spleen_26.png,0.0,0.0,0.028554500022437423
+human spleen,human_spleen_02.png,0.0,0.0,0.02778160001616925
+human spleen,human_spleen_21.png,0.1459544002049429,0.25472985692771083,0.027294700033962727
+human spleen,human_spleen_09.png,0.0,0.0,0.029149799956940114
+human spleen,human_spleen_15.png,0.09371387571252043,0.1713681755229973,0.0281474000075832
+human spleen,human_spleen_03.png,0.0,0.0,0.02877859998261556
+human spleen,human_spleen_27.png,0.0,0.0,0.028272500028833747
+human spleen,human_spleen_29.png,0.0,0.0,0.02913419995456934
+human spleen,human_spleen_34.png,0.0,0.0,0.0302378999767825
+human spleen,human_spleen_06.png,0.0,0.0,0.029518499970436096
+human spleen,human_spleen_07.png,0.0,0.0,0.02952410001307726
+human spleen,human_spleen_22.png,0.07513598026909779,0.1397701902791717,0.0272603000048548
+human spleen,human_spleen_01.png,0.0,0.0,0.027873200015164912
+human spleen,human_spleen_13.png,0.11374362168507295,0.20425458690929427,0.027537600020878017
+human spleen,human_spleen_16.png,0.1303695406367892,0.23066711539899784,0.027983899984974414
+human spleen,human_spleen_28.png,0.0,0.0,0.028341100027319044
+human spleen,human_spleen_04.png,0.0,0.0,0.029585899959784
+human spleen,human_spleen_19.png,0.08487482894630927,0.15646934868743229,0.028974499960895628
+human testis,human_testis_10.png,0.0,0.0,0.026879900018684566
+human testis,human_testis_2.png,0.0,0.0,0.027462200028821826
+human testis,human_testis_6.png,0.0,0.0,0.027626600000075996
+human testis,human_testis_11.png,0.0,0.0,0.029252299980726093
+human testis,human_testis_3.png,0.0,0.0,0.02878429996781051
+human testis,human_testis_5.png,0.0,0.0,0.028764899994712323
+human testis,human_testis_12.png,0.0,0.0,0.02899500000057742
+human testis,human_testis_9.png,0.0,0.0,0.028444199997466058
+human tongue,human_tongue_04.png,0.0,0.0,0.027960099978372455
+human tongue,human_tongue_16.png,0.0,0.0,0.027383400010876358
+human tongue,human_tongue_31.png,0.0,0.0,0.027445899962913245
+human tongue,human_tongue_29.png,0.0,0.0,0.029252199979964644
+human tongue,human_tongue_36.png,0.0,0.0,0.02848860004451126
+human tongue,human_tongue_21.png,0.0,0.0,0.02913120004814118
+human tongue,human_tongue_03.png,0.0,0.0,0.028562100022099912
+human tongue,human_tongue_01.png,0.0,0.0,0.029125700006261468
+human tongue,human_tongue_32.png,0.0,0.0,0.029205599974375218
+human tongue,human_tongue_22.png,0.0,0.0,0.02883179998025298
+human tongue,human_tongue_19.png,0.0,0.0,0.027089299983344972
+human tongue,human_tongue_09.png,0.0,0.0,0.026324299979023635
+human tongue,human_tongue_23.png,0.0,0.0,0.027270800026599318
+human tongue,human_tongue_38.png,0.0,0.0,0.02835339994635433
+human tongue,human_tongue_28.png,0.001026316083042358,0.0020505276765515473,0.029788199986796826
+human tongue,human_tongue_02.png,0.0,0.0,0.0285372999496758
+human tongue,human_tongue_10.png,0.0,0.0,0.02937559998827055
+human tongue,human_tongue_06.png,0.0,0.0,0.029001999995671213
+human tongue,human_tongue_08.png,0.0,0.0,0.02858919999562204
+human tongue,human_tongue_11.png,0.0,0.0,0.029167199973016977
+human tongue,human_tongue_12.png,0.0,0.0,0.03027950000250712
+human tongue,human_tongue_35.png,0.0,0.0,0.027755999995861202
+human tongue,human_tongue_37.png,0.0,0.0,0.028082100034225732
+human tongue,human_tongue_24.png,0.0,0.0,0.026638299983460456
+human tongue,human_tongue_18.png,0.0,0.0,0.028267199988476932
+human tongue,human_tongue_30.png,0.0,0.0,0.02762429998256266
+human tongue,human_tongue_14.png,0.0,0.0,0.029012300015892833
+human tongue,human_tongue_15.png,0.0,0.0,0.02818040002603084
+human tonsile,human_tonsile_4.png,0.0,0.0,0.029079900006763637
+human tonsile,human_tonsile_3.png,0.0,0.0,0.029329399985726923
+human tonsile,human_tonsile_6.png,0.0,0.0,0.029032599995844066
+human tonsile,human_tonsile_5.png,0.0,0.0,0.02933549997396767
+human tonsile,human_tonsile_11.png,0.0,0.0,0.028710799990221858
+human tonsile,human_tonsile_2.png,0.0,0.0,0.028263699961826205
+human tonsile,human_tonsile_10.png,0.0,0.0,0.030809100018814206
+human tonsile,human_tonsile_12.png,0.0,0.0,0.02895080001326278
+human umbilical cord,human_umbilical_cord_05.png,0.0,0.0,0.028845100023318082
+human umbilical cord,human_umbilical_cord_04.png,0.0,0.0,0.02954489999683574
+human umbilical cord,human_umbilical_cord_08.png,0.0,0.0,0.0294632000150159
+human umbilical cord,human_umbilical_cord_12.png,0.0,0.0,0.029398399987258017
+human umbilical cord,human_umbilical_cord_07.png,0.0,0.0,0.029136199969798326
+human umbilical cord,human_umbilical_cord_11.png,0.0,0.0,0.031865100027062
+human umbilical cord,human_umbilical_cord_09.png,0.014863258026159334,0.029291154071470416,0.028140400012489408
+human umbilical cord,human_umbilical_cord_10.png,0.0,0.0,0.027440299978479743
+mouse fat (white and brown)_subscapula,mouse_subscapula_10.png,0.0,0.0,0.02720220002811402
+mouse fat (white and brown)_subscapula,mouse_subscapula_28.png,0.0,0.0,0.02828240004600957
+mouse fat (white and brown)_subscapula,mouse_subscapula_09.png,0.0,0.0,0.02736360003473237
+mouse fat (white and brown)_subscapula,mouse_subscapula_13.png,0.0,0.0,0.029001899994909763
+mouse fat (white and brown)_subscapula,mouse_subscapula_05.png,0.0,0.0,0.030752700055018067
+mouse fat (white and brown)_subscapula,mouse_subscapula_07.png,0.0,0.0,0.027374700002837926
+mouse fat (white and brown)_subscapula,mouse_subscapula_42.png,0.0,0.0,0.029516900016460568
+mouse fat (white and brown)_subscapula,mouse_subscapula_24.png,0.0,0.0,0.027880100009497255
+mouse fat (white and brown)_subscapula,mouse_subscapula_23.png,0.0,0.0,0.02730590000282973
+mouse fat (white and brown)_subscapula,mouse_subscapula_25.png,0.0,0.0,0.027400400023907423
+mouse fat (white and brown)_subscapula,mouse_subscapula_39.png,0.0,0.0,0.029768900014460087
+mouse fat (white and brown)_subscapula,mouse_subscapula_37.png,0.0,0.0,0.029773699992801994
+mouse fat (white and brown)_subscapula,mouse_subscapula_29.png,0.0,0.0,0.028034300019498914
+mouse fat (white and brown)_subscapula,mouse_subscapula_16.png,0.0,0.0,0.026682899973820895
+mouse fat (white and brown)_subscapula,mouse_subscapula_02.png,0.0,0.0,0.027886099996976554
+mouse fat (white and brown)_subscapula,mouse_subscapula_03.png,0.0,0.0,0.027756099996622652
+mouse fat (white and brown)_subscapula,mouse_subscapula_08.png,0.0,0.0,0.02690300001995638
+mouse fat (white and brown)_subscapula,mouse_subscapula_01.png,0.0,0.0,0.02642589999595657
+mouse fat (white and brown)_subscapula,mouse_subscapula_04.png,0.0,0.0,0.026179500040598214
+mouse fat (white and brown)_subscapula,mouse_subscapula_18.png,0.0,0.0,0.027493500034324825
+mouse fat (white and brown)_subscapula,mouse_subscapula_41.png,0.0,0.0,0.028896500007249415
+mouse fat (white and brown)_subscapula,mouse_subscapula_21.png,0.0,0.0,0.027867999975569546
+mouse fat (white and brown)_subscapula,mouse_subscapula_27.png,0.0,0.0,0.02788359997794032
+mouse fat (white and brown)_subscapula,mouse_subscapula_19.png,0.0,0.0,0.02753880003001541
+mouse fat (white and brown)_subscapula,mouse_subscapula_11.png,0.0,0.0,0.02648960001533851
+mouse fat (white and brown)_subscapula,mouse_subscapula_40.png,0.0,0.0,0.02822449995437637
+mouse fat (white and brown)_subscapula,mouse_subscapula_06.png,0.0,0.0,0.02753389999270439
+mouse fat (white and brown)_subscapula,mouse_subscapula_15.png,0.0,0.0,0.027842000010423362
+mouse fat (white and brown)_subscapula,mouse_subscapula_33.png,0.0,0.0,0.026412100007291883
+mouse femur,mouse_femur_05.png,0.0,0.0,0.028318400029093027
+mouse femur,mouse_femur_06.png,0.0,0.0,0.028268299996852875
+mouse femur,mouse_femur_02.png,0.0,0.0,0.028613200003746897
+mouse femur,mouse_femur_01.png,0.0,0.0,0.030056299990974367
+mouse heart,mouse_heart_20.png,0.0,0.0,0.02769130002707243
+mouse heart,mouse_heart_16.png,0.0,0.0,0.027424300031270832
+mouse heart,mouse_heart_14.png,0.0,0.0,0.02734470000723377
+mouse heart,mouse_heart_02.png,0.0,0.0,0.026673499960452318
+mouse heart,mouse_heart_18.png,0.0,0.0,0.027736600022763014
+mouse heart,mouse_heart_24.png,0.0,0.0,0.028783600020688027
+mouse heart,mouse_heart_19.png,0.0,0.0,0.02782139996998012
+mouse heart,mouse_heart_26.png,0.0,0.0,0.029564799973741174
+mouse heart,mouse_heart_22.png,0.0,0.0,0.028442699986044317
+mouse heart,mouse_heart_11.png,0.0,0.0,0.029017699998803437
+mouse heart,mouse_heart_25.png,0.0,0.0,0.029498099989723414
+mouse heart,mouse_heart_12.png,0.0,0.0,0.027813200023956597
+mouse heart,mouse_heart_28.png,0.0,0.0,0.02859230001922697
+mouse heart,mouse_heart_01.png,0.0,0.0,0.027588600001763552
+mouse heart,mouse_heart_03.png,0.0,0.0,0.027879000001121312
+mouse heart,mouse_heart_17.png,0.0,0.0,0.028399800008628517
+mouse heart,mouse_heart_04.png,0.0,0.0,0.029401300009340048
+mouse heart,mouse_heart_06.png,0.0,0.0,0.02979199995752424
+mouse heart,mouse_heart_23.png,0.0,0.0,0.026604200014844537
+mouse heart,mouse_heart_07.png,0.0,0.0,0.027859000023454428
+mouse kidney,mouse_kidney_02.png,0.0,0.0,0.026508199982345104
+mouse kidney,mouse_kidney_40.png,0.0,0.0,0.027990899980068207
+mouse kidney,mouse_kidney_15.png,0.0,0.0,0.02894750004634261
+mouse kidney,mouse_kidney_27.png,0.0,0.0,0.02639200002886355
+mouse kidney,mouse_kidney_20.png,0.0,0.0,0.026373600005172193
+mouse kidney,mouse_kidney_39.png,0.0,0.0,0.02752959995996207
+mouse kidney,mouse_kidney_16.png,0.0,0.0,0.028037499985657632
+mouse kidney,mouse_kidney_32.png,0.0,0.0,0.028273799980524927
+mouse kidney,mouse_kidney_13.png,0.0,0.0,0.029282899980898947
+mouse kidney,mouse_kidney_25.png,0.0,0.0,0.029529199993703514
+mouse kidney,mouse_kidney_03.png,0.0,0.0,0.02865120000205934
+mouse kidney,mouse_kidney_06.png,0.0,0.0,0.02746620000107214
+mouse kidney,mouse_kidney_14.png,0.0,0.0,0.028419600042980164
+mouse kidney,mouse_kidney_04.png,0.0,0.0,0.02818719996139407
+mouse kidney,mouse_kidney_17.png,0.0,0.0,0.02839639998273924
+mouse kidney,mouse_kidney_31.png,0.0,0.0,0.028310200024861842
+mouse kidney,mouse_kidney_22.png,0.0,0.0,0.027846299984958023
+mouse kidney,mouse_kidney_29.png,0.0,0.0,0.029425400018226355
+mouse kidney,mouse_kidney_36.png,0.0,0.0,0.0302633999963291
+mouse kidney,mouse_kidney_37.png,0.0,0.0,0.029886099975556135
+mouse kidney,mouse_kidney_38.png,0.0,0.0,0.02705690002767369
+mouse kidney,mouse_kidney_34.png,0.0,0.0,0.028021999984048307
+mouse kidney,mouse_kidney_35.png,0.0,0.0,0.02793290000408888
+mouse kidney,mouse_kidney_10.png,0.0,0.0,0.0289045000099577
+mouse kidney,mouse_kidney_09.png,0.0,0.0,0.027781999961007386
+mouse kidney,mouse_kidney_18.png,0.0,0.0,0.028118099959101528
+mouse kidney,mouse_kidney_23.png,0.0,0.0,0.02830160001758486
+mouse kidney,mouse_kidney_07.png,0.0,0.0,0.02637249999679625
+mouse liver,mouse_liver_25.png,0.0,0.0,0.029160599980968982
+mouse liver,mouse_liver_07.png,0.0,0.0,0.027809399995021522
+mouse liver,mouse_liver_21.png,0.0,0.0,0.02801290003117174
+mouse liver,mouse_liver_26.png,0.0,0.0,0.0269566000206396
+mouse liver,mouse_liver_20.png,0.0,0.0,0.027844500029459596
+mouse liver,mouse_liver_03.png,0.0,0.0,0.027363500033970922
+mouse liver,mouse_liver_32.png,0.0,0.0,0.028601499972864985
+mouse liver,mouse_liver_34.png,0.0,0.0,0.02951510000275448
+mouse liver,mouse_liver_18.png,0.0,0.0,0.028834400000050664
+mouse liver,mouse_liver_30.png,0.0,0.0,0.027326000039465725
+mouse liver,mouse_liver_29.png,0.0,0.0,0.026789700030349195
+mouse liver,mouse_liver_13.png,0.0,0.0,0.026472800003830343
+mouse liver,mouse_liver_08.png,0.0,0.0,0.026530099974479526
+mouse liver,mouse_liver_24.png,0.0,0.0,0.028998500027228147
+mouse liver,mouse_liver_22.png,0.0,0.0,0.03016539994860068
+mouse liver,mouse_liver_04.png,0.0,0.0,0.029380700027104467
+mouse liver,mouse_liver_36.png,0.0,0.0,0.02740369999082759
+mouse liver,mouse_liver_11.png,0.0,0.0,0.026976199995260686
+mouse liver,mouse_liver_01.png,0.0,0.0,0.027474600006826222
+mouse liver,mouse_liver_23.png,0.0,0.0,0.02963949996046722
+mouse liver,mouse_liver_15.png,0.0,0.0,0.029255200002808124
+mouse liver,mouse_liver_14.png,0.0,0.0,0.028776200022548437
+mouse liver,mouse_liver_35.png,0.0,0.0,0.027750799956265837
+mouse liver,mouse_liver_05.png,0.0,0.0,0.029084199981298298
+mouse liver,mouse_liver_09.png,0.0,0.0,0.028777999978046864
+mouse muscle_tibia,mouse_muscle_tibia_15.png,0.0,0.0,0.029588399978820235
+mouse muscle_tibia,mouse_muscle_tibia_28.png,0.0,0.0,0.02970479999203235
+mouse muscle_tibia,mouse_muscle_tibia_20.png,0.0,0.0,0.027770599990617484
+mouse muscle_tibia,mouse_muscle_tibia_07.png,0.0,0.0,0.027873900020495057
+mouse muscle_tibia,mouse_muscle_tibia_10.png,0.0,0.0,0.028951299958862364
+mouse muscle_tibia,mouse_muscle_tibia_22.png,0.0,0.0,0.028444700001273304
+mouse muscle_tibia,mouse_muscle_tibia_13.png,0.0,0.0,0.02775209996616468
+mouse muscle_tibia,mouse_muscle_tibia_06.png,0.0,0.0,0.029582599992863834
+mouse muscle_tibia,mouse_muscle_tibia_11.png,0.0,0.0,0.028743400005623698
+mouse muscle_tibia,mouse_muscle_tibia_05.png,0.0,0.0,0.027801699994597584
+mouse muscle_tibia,mouse_muscle_tibia_14.png,0.0,0.0,0.02799480000976473
+mouse muscle_tibia,mouse_muscle_tibia_17.png,0.0,0.0,0.02834750001784414
+mouse muscle_tibia,mouse_muscle_tibia_21.png,0.0,0.0,0.02713840000797063
+mouse muscle_tibia,mouse_muscle_tibia_02.png,0.0,0.0,0.02723950002109632
+mouse muscle_tibia,mouse_muscle_tibia_25.png,0.0,0.0,0.028764400049112737
+mouse muscle_tibia,mouse_muscle_tibia_01.png,0.0,0.0,0.027680200000759214
+mouse muscle_tibia,mouse_muscle_tibia_27.png,0.0,0.0,0.027970800001639873
+mouse muscle_tibia,mouse_muscle_tibia_19.png,0.0,0.0,0.027315300016198307
+mouse muscle_tibia,mouse_muscle_tibia_16.png,0.0,0.0,0.028408600017428398
+mouse muscle_tibia,mouse_muscle_tibia_24.png,0.0,0.0,0.02905579999787733
+mouse spleen,mouse_spleen_07.png,0.0,0.0,0.02847810002276674
+mouse spleen,mouse_spleen_06.png,0.0,0.0,0.027481600001920015
+mouse spleen,mouse_spleen_03.png,0.0,0.0,0.029124599997885525
+mouse spleen,mouse_spleen_01.png,0.0,0.0,0.027379500039387494
+mouse spleen,mouse_spleen_02.png,0.0,0.0,0.027505400008521974
+mouse thymus,mouse_thymus_06.png,0.0,0.0,0.028130699996836483
+mouse thymus,mouse_thymus_02.png,0.0,0.0,0.03011980000883341
+mouse thymus,mouse_thymus_01.png,0.0,0.0,0.02822610002476722
+mouse thymus,mouse_thymus_04.png,0.0,0.0,0.028191099991090596
