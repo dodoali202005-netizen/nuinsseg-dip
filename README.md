@@ -16,8 +16,8 @@ machine learning or deep learning models.
 - Phase 2: Exploratory image analysis and baselines completed.
 - Phase 3: Algorithm implementation, development experiments,
   pipeline optimization and integration completed.
-- Final requirements audit and Colab verification pending.
-- Ablation studies and held-out test evaluation pending.
+- Google Colab CPU verification completed.
+- Phase 4: Ablation, robustness, held-out evaluation and failure analysis completed.
 
 ## Project Objectives
 
@@ -52,8 +52,8 @@ https://zenodo.org/records/10518968
 Paper DOI:
 https://doi.org/10.1038/s41597-024-03117-2
 
-The dataset license is declared in the existing dataset
-documentation. Independent license verification remains pending.
+The CC BY 4.0 dataset license was independently verified
+through the official Zenodo API.
 
 The raw dataset is not included in the repository.
 
@@ -187,7 +187,7 @@ Morphological measurements:
 - Bounding boxes
 
 Connected components are not necessarily individual nuclei.
-Instance-level counting accuracy requires further evaluation.
+Counting performance was evaluated against held-out instance annotations.
 
 ## Development Results
 
@@ -230,7 +230,7 @@ Log transformation
 This configuration is an experimental reference and is not
 identical to optimized Pipeline C.
 
-Final model selection and held-out test evaluation remain pending.
+Pipeline C was frozen before held-out test evaluation.
 
 ## Development Verification
 
@@ -246,19 +246,59 @@ IoU and Dice results exactly.
 Total evaluation wall time: 109.39 seconds.
 
 These measurements were obtained on the local Windows machine.
-Google Colab CPU runtime verification remains pending.
+Google Colab CPU runtime verification passed.
 
 ## Experiment Summary
 
-- 234 recorded experiment configurations, including verification runs.
-- 108,342 image evaluations, including repeated evaluations.
+- 311 recorded experiment log entries.
+- Extensive development experiments and held-out evaluation.
 - 48 restoration configurations.
-- 77 passing automated tests at the last test execution.
+- 185 passing automated tests at the last local test execution.
 - 27 documented hand-worked examples.
 - 20 generated visualization figures.
 - Three verified integrated pipelines.
 
-These counts describe the current development checkpoint.
+These results include the final evaluation checkpoint.
+
+
+## Final Held-Out Test Results
+
+| Metric | Result |
+|---|---:|
+| Test images | 202 |
+| Mean IoU | 0.410177 |
+| IoU standard deviation | 0.162268 |
+| Mean Dice | 0.561410 |
+| Count MAE | 23.262376 |
+| Count RMSE | 34.662803 |
+| Windows evaluation time | 13.04 s |
+| Colab CPU evaluation time | 16.92 s |
+
+The Colab CPU evaluation passed the 600-second
+runtime requirement.
+
+Windows and Colab accuracy metrics matched to six
+decimal places. Canonical configuration hashes matched.
+
+## Final Evaluation and Documentation
+
+- [Phase 4 results](PHASE_4.md)
+- [Dataset license](docs/dataset_license.md)
+- [Team contributions](CONTRIBUTIONS.md)
+- [Failure analysis](docs/failure_analysis.md)
+- [Reproducibility guide](docs/reproducibility.md)
+
+### Final Evaluation Commands
+
+```bash
+python -m src.run_ablation_studies
+python -m src.run_noise_robustness
+python -m src.evaluate
+```
+
+The evaluation command regenerates test outputs.
+Preserve the existing manual failure analysis before rerunning it.
+
 
 ## Repository Structure
 
@@ -303,7 +343,7 @@ python -m pytest tests -v
 
 Last recorded result:
 
-    77 passed
+    185 passed
 
 ## Running the Pipelines
 
@@ -379,9 +419,7 @@ script includes the integrated optimized A/B/C comparison.
 All parameter selection and optimization are performed using
 the development set.
 
-The 202 held-out test images remain reserved for final evaluation.
-
-No held-out test scores are reported at this checkpoint.
+The final Pipeline C configuration was frozen before evaluating the 202 held-out test images. No post-test parameter tuning was performed.
 
 ## Limitations
 
