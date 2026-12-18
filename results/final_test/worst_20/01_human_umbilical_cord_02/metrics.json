@@ -1,0 +1,21 @@
+{
+    "rank": 1,
+    "organ": "human umbilical cord",
+    "image": "human_umbilical_cord_02.png",
+    "iou": 0.032283196182499876,
+    "dice": 0.06254716981132076,
+    "precision": 0.032283196182499876,
+    "recall": 1.0,
+    "true_count": 2,
+    "predicted_count": 50,
+    "absolute_count_error": 48,
+    "signed_count_error": 48,
+    "true_positive_pixels": 663,
+    "false_positive_pixels": 19874,
+    "false_negative_pixels": 0,
+    "runtime_ms": 41.14849993493408,
+    "automatic_error_pattern": "over_segmentation",
+    "manual_failure_category": "",
+    "visual_observation": "",
+    "proposed_improvement": ""
+}

@@ -1,0 +1,21 @@
+{
+    "rank": 7,
+    "organ": "human oesophagus",
+    "image": "human_oesophagus_41.png",
+    "iou": 0.0956188488818885,
+    "dice": 0.174547652186653,
+    "precision": 0.9813632619439868,
+    "recall": 0.095792795690279,
+    "true_count": 44,
+    "predicted_count": 30,
+    "absolute_count_error": 14,
+    "signed_count_error": -14,
+    "true_positive_pixels": 9531,
+    "false_positive_pixels": 181,
+    "false_negative_pixels": 89965,
+    "runtime_ms": 43.1032000342384,
+    "automatic_error_pattern": "under_segmentation",
+    "manual_failure_category": "",
+    "visual_observation": "",
+    "proposed_improvement": ""
+}

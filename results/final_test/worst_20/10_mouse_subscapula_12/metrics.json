@@ -1,0 +1,21 @@
+{
+    "rank": 10,
+    "organ": "mouse fat (white and brown)_subscapula",
+    "image": "mouse_subscapula_12.png",
+    "iou": 0.10893476854302687,
+    "dice": 0.19646740571792287,
+    "precision": 0.10923675828712988,
+    "recall": 0.9752501316482359,
+    "true_count": 4,
+    "predicted_count": 15,
+    "absolute_count_error": 11,
+    "signed_count_error": 11,
+    "true_positive_pixels": 1852,
+    "false_positive_pixels": 15102,
+    "false_negative_pixels": 47,
+    "runtime_ms": 42.28509997483343,
+    "automatic_error_pattern": "over_segmentation",
+    "manual_failure_category": "",
+    "visual_observation": "",
+    "proposed_improvement": ""
+}

@@ -1,0 +1,21 @@
+{
+    "rank": 16,
+    "organ": "mouse muscle_tibia",
+    "image": "mouse_muscle_tibia_04.png",
+    "iou": 0.13459864182483022,
+    "dice": 0.2372621240024555,
+    "precision": 0.13523442967109867,
+    "recall": 0.96625,
+    "true_count": 4,
+    "predicted_count": 21,
+    "absolute_count_error": 17,
+    "signed_count_error": 17,
+    "true_positive_pixels": 1546,
+    "false_positive_pixels": 9886,
+    "false_negative_pixels": 54,
+    "runtime_ms": 51.945599960163236,
+    "automatic_error_pattern": "over_segmentation",
+    "manual_failure_category": "",
+    "visual_observation": "",
+    "proposed_improvement": ""
+}

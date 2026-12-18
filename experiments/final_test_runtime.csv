@@ -1,0 +1,1617 @@
+organ,image,stage,runtime_ms
+human bladder,human_bladder_01.png,enhancement,3.4845999907702208
+human bladder,human_bladder_01.png,filtering,27.05109992530197
+human bladder,human_bladder_01.png,sharpening,4.723899997770786
+human bladder,human_bladder_01.png,thresholding,0.46900007873773575
+human bladder,human_bladder_01.png,morphology,0.6238999776542187
+human bladder,human_bladder_01.png,hole_filling,5.2059999434277415
+human bladder,human_bladder_01.png,small_object_removal,3.1681000255048275
+human bladder,human_bladder_01.png,measurements,2.1244999952614307
+human bladder,human_bladder_08.png,enhancement,3.9347000420093536
+human bladder,human_bladder_08.png,filtering,28.350999928079545
+human bladder,human_bladder_08.png,sharpening,4.913999931886792
+human bladder,human_bladder_08.png,thresholding,0.4561999812722206
+human bladder,human_bladder_08.png,morphology,0.6036000559106469
+human bladder,human_bladder_08.png,hole_filling,4.986200015991926
+human bladder,human_bladder_08.png,small_object_removal,2.7283000526949763
+human bladder,human_bladder_08.png,measurements,1.8198000034317374
+human bladder,human_bladder_07.png,enhancement,3.6509999772533774
+human bladder,human_bladder_07.png,filtering,26.11760003492236
+human bladder,human_bladder_07.png,sharpening,4.216600093059242
+human bladder,human_bladder_07.png,thresholding,0.43450004886835814
+human bladder,human_bladder_07.png,morphology,0.619000056758523
+human bladder,human_bladder_07.png,hole_filling,4.835499916225672
+human bladder,human_bladder_07.png,small_object_removal,3.6246998934075236
+human bladder,human_bladder_07.png,measurements,1.847199979238212
+human bladder,human_bladder_10.png,enhancement,3.6686999956145883
+human bladder,human_bladder_10.png,filtering,27.72550005465746
+human bladder,human_bladder_10.png,sharpening,4.868800053372979
+human bladder,human_bladder_10.png,thresholding,0.46739995013922453
+human bladder,human_bladder_10.png,morphology,0.5822000093758106
+human bladder,human_bladder_10.png,hole_filling,5.397400003857911
+human bladder,human_bladder_10.png,small_object_removal,3.016000031493604
+human bladder,human_bladder_10.png,measurements,2.055999939329922
+human brain,human_brain_3.png,enhancement,3.3906999742612243
+human brain,human_brain_3.png,filtering,26.55950002372265
+human brain,human_brain_3.png,sharpening,4.352400079369545
+human brain,human_brain_3.png,thresholding,0.4330000374466181
+human brain,human_brain_3.png,morphology,0.5327000981196761
+human brain,human_brain_3.png,hole_filling,5.281299934722483
+human brain,human_brain_3.png,small_object_removal,2.971000038087368
+human brain,human_brain_3.png,measurements,2.461399999447167
+human brain,human_brain_9.png,enhancement,4.13959997240454
+human brain,human_brain_9.png,filtering,31.150199938565493
+human brain,human_brain_9.png,sharpening,5.006100051105022
+human brain,human_brain_9.png,thresholding,0.7303999736905098
+human brain,human_brain_9.png,morphology,0.5701000336557627
+human brain,human_brain_9.png,hole_filling,5.074199987575412
+human brain,human_brain_9.png,small_object_removal,2.930699964053929
+human brain,human_brain_9.png,measurements,1.9814999541267753
+human brain,human_brain_11.png,enhancement,4.196300054900348
+human brain,human_brain_11.png,filtering,24.50559998396784
+human brain,human_brain_11.png,sharpening,4.57079999614507
+human brain,human_brain_11.png,thresholding,0.43299992103129625
+human brain,human_brain_11.png,morphology,0.7161999819800258
+human brain,human_brain_11.png,hole_filling,5.384600022807717
+human brain,human_brain_11.png,small_object_removal,2.976599964313209
+human brain,human_brain_11.png,measurements,1.6388000221922994
+human brain,human_brain_2.png,enhancement,4.050399991683662
+human brain,human_brain_2.png,filtering,24.453700054436922
+human brain,human_brain_2.png,sharpening,4.415700095705688
+human brain,human_brain_2.png,thresholding,0.4456000169739127
+human brain,human_brain_2.png,morphology,0.5619000876322389
+human brain,human_brain_2.png,hole_filling,6.577499909326434
+human brain,human_brain_2.png,small_object_removal,2.9577999375760555
+human brain,human_brain_2.png,measurements,2.4036000249907374
+human cardia,human_cardia_8.png,enhancement,4.149100044742227
+human cardia,human_cardia_8.png,filtering,27.292899903841317
+human cardia,human_cardia_8.png,sharpening,4.211700055748224
+human cardia,human_cardia_8.png,thresholding,0.4311000229790807
+human cardia,human_cardia_8.png,morphology,0.5489001050591469
+human cardia,human_cardia_8.png,hole_filling,5.7963000144809484
+human cardia,human_cardia_8.png,small_object_removal,2.97949998639524
+human cardia,human_cardia_8.png,measurements,1.5773000195622444
+human cardia,human_cardia_6.png,enhancement,4.4610999757424
+human cardia,human_cardia_6.png,filtering,27.099200058728456
+human cardia,human_cardia_6.png,sharpening,4.950099973939359
+human cardia,human_cardia_6.png,thresholding,0.7414999417960644
+human cardia,human_cardia_6.png,morphology,0.5812000017613173
+human cardia,human_cardia_6.png,hole_filling,5.400399910286069
+human cardia,human_cardia_6.png,small_object_removal,2.7176999719813466
+human cardia,human_cardia_6.png,measurements,1.8646999960765243
+human cardia,human_cardia_9.png,enhancement,4.97349991928786
+human cardia,human_cardia_9.png,filtering,27.49270002823323
+human cardia,human_cardia_9.png,sharpening,4.977800068445504
+human cardia,human_cardia_9.png,thresholding,0.43130002450197935
+human cardia,human_cardia_9.png,morphology,0.45350007712841034
+human cardia,human_cardia_9.png,hole_filling,4.7824999783188105
+human cardia,human_cardia_9.png,small_object_removal,2.7537000132724643
+human cardia,human_cardia_9.png,measurements,2.200599992647767
+human cardia,human_cardia_3.png,enhancement,3.671499900519848
+human cardia,human_cardia_3.png,filtering,24.720999994315207
+human cardia,human_cardia_3.png,sharpening,4.41509997472167
+human cardia,human_cardia_3.png,thresholding,0.4183999262750149
+human cardia,human_cardia_3.png,morphology,0.44079998042434454
+human cardia,human_cardia_3.png,hole_filling,4.870300064794719
+human cardia,human_cardia_3.png,small_object_removal,2.9085000278428197
+human cardia,human_cardia_3.png,measurements,2.8176000341773033
+human cerebellum,human_cerebellum_4.png,enhancement,3.474300028756261
+human cerebellum,human_cerebellum_4.png,filtering,27.999900048598647
+human cerebellum,human_cerebellum_4.png,sharpening,4.063099971972406
+human cerebellum,human_cerebellum_4.png,thresholding,0.49869995564222336
+human cerebellum,human_cerebellum_4.png,morphology,0.5480000982061028
+human cerebellum,human_cerebellum_4.png,hole_filling,5.288899992592633
+human cerebellum,human_cerebellum_4.png,small_object_removal,2.8683000709861517
+human cerebellum,human_cerebellum_4.png,measurements,1.958100008778274
+human cerebellum,human_cerebellum_12.png,enhancement,3.489400027319789
+human cerebellum,human_cerebellum_12.png,filtering,26.19180001784116
+human cerebellum,human_cerebellum_12.png,sharpening,4.044199944473803
+human cerebellum,human_cerebellum_12.png,thresholding,0.3792999777942896
+human cerebellum,human_cerebellum_12.png,morphology,0.4613000201061368
+human cerebellum,human_cerebellum_12.png,hole_filling,5.131299956701696
+human cerebellum,human_cerebellum_12.png,small_object_removal,3.2116000074893236
+human cerebellum,human_cerebellum_12.png,measurements,2.547999960370362
+human cerebellum,human_cerebellum_8.png,enhancement,3.4899000311270356
+human cerebellum,human_cerebellum_8.png,filtering,25.310899945907295
+human cerebellum,human_cerebellum_8.png,sharpening,4.095199983566999
+human cerebellum,human_cerebellum_8.png,thresholding,0.4558999789878726
+human cerebellum,human_cerebellum_8.png,morphology,0.6694999756291509
+human cerebellum,human_cerebellum_8.png,hole_filling,5.16479997895658
+human cerebellum,human_cerebellum_8.png,small_object_removal,2.9001999646425247
+human cerebellum,human_cerebellum_8.png,measurements,2.4061999283730984
+human cerebellum,human_cerebellum_11.png,enhancement,4.070099908858538
+human cerebellum,human_cerebellum_11.png,filtering,25.871200021356344
+human cerebellum,human_cerebellum_11.png,sharpening,4.203899996355176
+human cerebellum,human_cerebellum_11.png,thresholding,0.3806001041084528
+human cerebellum,human_cerebellum_11.png,morphology,0.722800032235682
+human cerebellum,human_cerebellum_11.png,hole_filling,4.5776000479236245
+human cerebellum,human_cerebellum_11.png,small_object_removal,2.744099940173328
+human cerebellum,human_cerebellum_11.png,measurements,2.1078999852761626
+human epiglottis,human_epiglottis_8.png,enhancement,3.743199980817735
+human epiglottis,human_epiglottis_8.png,filtering,25.356399943120778
+human epiglottis,human_epiglottis_8.png,sharpening,4.3394999811425805
+human epiglottis,human_epiglottis_8.png,thresholding,0.42860000394284725
+human epiglottis,human_epiglottis_8.png,morphology,0.7062000222504139
+human epiglottis,human_epiglottis_8.png,hole_filling,5.087100085802376
+human epiglottis,human_epiglottis_8.png,small_object_removal,3.06529994122684
+human epiglottis,human_epiglottis_8.png,measurements,2.1340999519452453
+human epiglottis,human_epiglottis_5.png,enhancement,3.763900022022426
+human epiglottis,human_epiglottis_5.png,filtering,25.53270000498742
+human epiglottis,human_epiglottis_5.png,sharpening,4.303500056266785
+human epiglottis,human_epiglottis_5.png,thresholding,0.39380008820444345
+human epiglottis,human_epiglottis_5.png,morphology,0.4680999554693699
+human epiglottis,human_epiglottis_5.png,hole_filling,5.397400003857911
+human epiglottis,human_epiglottis_5.png,small_object_removal,2.692400012165308
+human epiglottis,human_epiglottis_5.png,measurements,1.8631001003086567
+human epiglottis,human_epiglottis_4.png,enhancement,3.5367999225854874
+human epiglottis,human_epiglottis_4.png,filtering,24.264800013042986
+human epiglottis,human_epiglottis_4.png,sharpening,4.937999998219311
+human epiglottis,human_epiglottis_4.png,thresholding,0.784000032581389
+human epiglottis,human_epiglottis_4.png,morphology,0.7281000725924969
+human epiglottis,human_epiglottis_4.png,hole_filling,5.60060003772378
+human epiglottis,human_epiglottis_4.png,small_object_removal,2.7840000111609697
+human epiglottis,human_epiglottis_4.png,measurements,2.1897999104112387
+human jejunum,human_jejunum_04.png,enhancement,4.594000056385994
+human jejunum,human_jejunum_04.png,filtering,25.11480008251965
+human jejunum,human_jejunum_04.png,sharpening,4.943000036291778
+human jejunum,human_jejunum_04.png,thresholding,0.3853999078273773
+human jejunum,human_jejunum_04.png,morphology,1.0900999186560512
+human jejunum,human_jejunum_04.png,hole_filling,6.258000037632883
+human jejunum,human_jejunum_04.png,small_object_removal,2.8328000335022807
+human jejunum,human_jejunum_04.png,measurements,1.6487999819219112
+human jejunum,human_jejunum_10.png,enhancement,3.8530000019818544
+human jejunum,human_jejunum_10.png,filtering,24.80650006327778
+human jejunum,human_jejunum_10.png,sharpening,4.629000090062618
+human jejunum,human_jejunum_10.png,thresholding,0.3629999700933695
+human jejunum,human_jejunum_10.png,morphology,0.4626999143511057
+human jejunum,human_jejunum_10.png,hole_filling,5.211699986830354
+human jejunum,human_jejunum_10.png,small_object_removal,2.979899989441037
+human jejunum,human_jejunum_10.png,measurements,2.372599905356765
+human jejunum,human_jejunum_05.png,enhancement,4.865899914875627
+human jejunum,human_jejunum_05.png,filtering,24.608800071291625
+human jejunum,human_jejunum_05.png,sharpening,5.829300032928586
+human jejunum,human_jejunum_05.png,thresholding,0.4230999620631337
+human jejunum,human_jejunum_05.png,morphology,0.6218000780791044
+human jejunum,human_jejunum_05.png,hole_filling,5.824799998663366
+human jejunum,human_jejunum_05.png,small_object_removal,2.751499996520579
+human jejunum,human_jejunum_05.png,measurements,1.621500006876886
+human kidney,human_kidney_08.png,enhancement,4.060800070874393
+human kidney,human_kidney_08.png,filtering,25.643300032243133
+human kidney,human_kidney_08.png,sharpening,5.673700012266636
+human kidney,human_kidney_08.png,thresholding,0.34879997838288546
+human kidney,human_kidney_08.png,morphology,0.4296000115573406
+human kidney,human_kidney_08.png,hole_filling,4.682200029492378
+human kidney,human_kidney_08.png,small_object_removal,2.9319000896066427
+human kidney,human_kidney_08.png,measurements,2.4666000390425324
+human kidney,human_kidney_04.png,enhancement,3.4471999388188124
+human kidney,human_kidney_04.png,filtering,26.955300010740757
+human kidney,human_kidney_04.png,sharpening,4.677299992181361
+human kidney,human_kidney_04.png,thresholding,0.42100006248801947
+human kidney,human_kidney_04.png,morphology,0.47770002856850624
+human kidney,human_kidney_04.png,hole_filling,5.131199955940247
+human kidney,human_kidney_04.png,small_object_removal,2.752100001089275
+human kidney,human_kidney_04.png,measurements,1.9755000248551369
+human kidney,human_kidney_10.png,enhancement,3.7490000249817967
+human kidney,human_kidney_10.png,filtering,27.991499984636903
+human kidney,human_kidney_10.png,sharpening,4.427800071425736
+human kidney,human_kidney_10.png,thresholding,0.34300005063414574
+human kidney,human_kidney_10.png,morphology,0.5032001063227654
+human kidney,human_kidney_10.png,hole_filling,5.134599981829524
+human kidney,human_kidney_10.png,small_object_removal,2.9187999898567796
+human kidney,human_kidney_10.png,measurements,2.195799956098199
+human liver,human_liver_04.png,enhancement,3.975300001911819
+human liver,human_liver_04.png,filtering,28.26439996715635
+human liver,human_liver_04.png,sharpening,4.3132000137120485
+human liver,human_liver_04.png,thresholding,0.3499999875202775
+human liver,human_liver_04.png,morphology,0.48940000124275684
+human liver,human_liver_04.png,hole_filling,5.155900027602911
+human liver,human_liver_04.png,small_object_removal,2.753900014795363
+human liver,human_liver_04.png,measurements,1.7243999755010009
+human liver,human_liver_35.png,enhancement,4.5955999521538615
+human liver,human_liver_35.png,filtering,25.882399990223348
+human liver,human_liver_35.png,sharpening,4.396199947223067
+human liver,human_liver_35.png,thresholding,0.5341999931260943
+human liver,human_liver_35.png,morphology,0.49450004007667303
+human liver,human_liver_35.png,hole_filling,5.063699907623231
+human liver,human_liver_35.png,small_object_removal,2.91719997767359
+human liver,human_liver_35.png,measurements,1.7878999933600426
+human liver,human_liver_31.png,enhancement,3.878599964082241
+human liver,human_liver_31.png,filtering,27.690100017935038
+human liver,human_liver_31.png,sharpening,4.765600082464516
+human liver,human_liver_31.png,thresholding,0.3701000241562724
+human liver,human_liver_31.png,morphology,0.367300002835691
+human liver,human_liver_31.png,hole_filling,5.311300046741962
+human liver,human_liver_31.png,small_object_removal,2.817499917000532
+human liver,human_liver_31.png,measurements,1.7260999884456396
+human liver,human_liver_01.png,enhancement,4.127199994400144
+human liver,human_liver_01.png,filtering,28.588599991053343
+human liver,human_liver_01.png,sharpening,4.904799978248775
+human liver,human_liver_01.png,thresholding,0.42669998947530985
+human liver,human_liver_01.png,morphology,0.3963999915868044
+human liver,human_liver_01.png,hole_filling,5.086200078949332
+human liver,human_liver_01.png,small_object_removal,2.8547000838443637
+human liver,human_liver_01.png,measurements,2.0564000587910414
+human liver,human_liver_29.png,enhancement,3.763500018976629
+human liver,human_liver_29.png,filtering,26.91749995574355
+human liver,human_liver_29.png,sharpening,4.074100055731833
+human liver,human_liver_29.png,thresholding,0.3488000947982073
+human liver,human_liver_29.png,morphology,0.380899989977479
+human liver,human_liver_29.png,hole_filling,4.975000047124922
+human liver,human_liver_29.png,small_object_removal,2.6577000971883535
+human liver,human_liver_29.png,measurements,1.5333000337705016
+human liver,human_liver_17.png,enhancement,3.788999980315566
+human liver,human_liver_17.png,filtering,27.342299930751324
+human liver,human_liver_17.png,sharpening,4.33080003131181
+human liver,human_liver_17.png,thresholding,0.3459000727161765
+human liver,human_liver_17.png,morphology,0.3466999623924494
+human liver,human_liver_17.png,hole_filling,5.073699983768165
+human liver,human_liver_17.png,small_object_removal,2.6383999502286315
+human liver,human_liver_17.png,measurements,1.527199987322092
+human liver,human_liver_06.png,enhancement,3.3779999939724803
+human liver,human_liver_06.png,filtering,26.02859993930906
+human liver,human_liver_06.png,sharpening,4.157099989242852
+human liver,human_liver_06.png,thresholding,0.33210008405148983
+human liver,human_liver_06.png,morphology,0.3291000612080097
+human liver,human_liver_06.png,hole_filling,5.221299943514168
+human liver,human_liver_06.png,small_object_removal,2.908900030888617
+human liver,human_liver_06.png,measurements,1.6648999880999327
+human liver,human_liver_12.png,enhancement,4.227900062687695
+human liver,human_liver_12.png,filtering,26.33240004070103
+human liver,human_liver_12.png,sharpening,5.32469991594553
+human liver,human_liver_12.png,thresholding,0.41720003355294466
+human liver,human_liver_12.png,morphology,0.3405000315979123
+human liver,human_liver_12.png,hole_filling,5.110600031912327
+human liver,human_liver_12.png,small_object_removal,2.764899982139468
+human liver,human_liver_12.png,measurements,1.706999959424138
+human liver,human_liver_38.png,enhancement,3.818599972873926
+human liver,human_liver_38.png,filtering,27.30009995866567
+human liver,human_liver_38.png,sharpening,4.3394999811425805
+human liver,human_liver_38.png,thresholding,0.43510005343705416
+human liver,human_liver_38.png,morphology,0.34929998219013214
+human liver,human_liver_38.png,hole_filling,5.472599994391203
+human liver,human_liver_38.png,small_object_removal,2.7583999326452613
+human liver,human_liver_38.png,measurements,1.8933999817818403
+human liver,human_liver_25.png,enhancement,3.7478000158444047
+human liver,human_liver_25.png,filtering,27.30740001425147
+human liver,human_liver_25.png,sharpening,4.408599925227463
+human liver,human_liver_25.png,thresholding,0.3521000035107136
+human liver,human_liver_25.png,morphology,0.4362999461591244
+human liver,human_liver_25.png,hole_filling,4.995600087568164
+human liver,human_liver_25.png,small_object_removal,2.6848999550566077
+human liver,human_liver_25.png,measurements,1.6770000802353024
+human liver,human_liver_18.png,enhancement,3.6557000130414963
+human liver,human_liver_18.png,filtering,28.001099941320717
+human liver,human_liver_18.png,sharpening,4.78989991825074
+human liver,human_liver_18.png,thresholding,0.3700000233948231
+human liver,human_liver_18.png,morphology,0.34170004073530436
+human liver,human_liver_18.png,hole_filling,5.130699952133
+human liver,human_liver_18.png,small_object_removal,2.6679999427869916
+human liver,human_liver_18.png,measurements,2.224800060503185
+human liver,human_liver_26.png,enhancement,4.159300005994737
+human liver,human_liver_26.png,filtering,27.630800032056868
+human liver,human_liver_26.png,sharpening,4.62239992339164
+human liver,human_liver_26.png,thresholding,0.39119995199143887
+human liver,human_liver_26.png,morphology,0.5182999884709716
+human liver,human_liver_26.png,hole_filling,4.980799974873662
+human liver,human_liver_26.png,small_object_removal,2.7299999492242932
+human liver,human_liver_26.png,measurements,1.7237999709323049
+human lung,human_lung_1.png,enhancement,3.505400032736361
+human lung,human_lung_1.png,filtering,28.139399946667254
+human lung,human_lung_1.png,sharpening,4.548799945041537
+human lung,human_lung_1.png,thresholding,0.3844000166282058
+human lung,human_lung_1.png,morphology,0.597700010985136
+human lung,human_lung_1.png,hole_filling,4.769899998791516
+human lung,human_lung_1.png,small_object_removal,3.3433999633416533
+human lung,human_lung_1.png,measurements,2.823399961926043
+human lung,human_lung_4.png,enhancement,3.636699984781444
+human lung,human_lung_4.png,filtering,28.83799991104752
+human lung,human_lung_4.png,sharpening,4.531800048425794
+human lung,human_lung_4.png,thresholding,0.3560000332072377
+human lung,human_lung_4.png,morphology,0.390100060030818
+human lung,human_lung_4.png,hole_filling,4.619800020009279
+human lung,human_lung_4.png,small_object_removal,3.7658000364899635
+human lung,human_lung_4.png,measurements,4.041800042614341
+human lung,human_lung_3.png,enhancement,3.8789999671280384
+human lung,human_lung_3.png,filtering,28.505199938081205
+human lung,human_lung_3.png,sharpening,4.468400031328201
+human lung,human_lung_3.png,thresholding,0.390400062315166
+human lung,human_lung_3.png,morphology,0.36180007737129927
+human lung,human_lung_3.png,hole_filling,5.052399937994778
+human lung,human_lung_3.png,small_object_removal,4.2978000128641725
+human lung,human_lung_3.png,measurements,2.367099979892373
+human melanoma,human_melanoma_07.png,enhancement,3.9659999310970306
+human melanoma,human_melanoma_07.png,filtering,29.158600023947656
+human melanoma,human_melanoma_07.png,sharpening,4.4701999286189675
+human melanoma,human_melanoma_07.png,thresholding,0.3728000447154045
+human melanoma,human_melanoma_07.png,morphology,0.5126999458298087
+human melanoma,human_melanoma_07.png,hole_filling,5.40629995521158
+human melanoma,human_melanoma_07.png,small_object_removal,3.480799961835146
+human melanoma,human_melanoma_07.png,measurements,2.568800002336502
+human melanoma,human_melanoma_02.png,enhancement,3.921399940736592
+human melanoma,human_melanoma_02.png,filtering,28.093299944885075
+human melanoma,human_melanoma_02.png,sharpening,5.029299994930625
+human melanoma,human_melanoma_02.png,thresholding,0.3803999861702323
+human melanoma,human_melanoma_02.png,morphology,0.4456000169739127
+human melanoma,human_melanoma_02.png,hole_filling,8.888800046406686
+human melanoma,human_melanoma_02.png,small_object_removal,3.175700083374977
+human melanoma,human_melanoma_02.png,measurements,2.2341000149026513
+human melanoma,human_melanoma_04.png,enhancement,3.3566999481990933
+human melanoma,human_melanoma_04.png,filtering,23.839400033466518
+human melanoma,human_melanoma_04.png,sharpening,4.663700005039573
+human melanoma,human_melanoma_04.png,thresholding,0.46490004751831293
+human melanoma,human_melanoma_04.png,morphology,0.41989993769675493
+human melanoma,human_melanoma_04.png,hole_filling,4.6085999347269535
+human melanoma,human_melanoma_04.png,small_object_removal,2.7647000970318913
+human melanoma,human_melanoma_04.png,measurements,1.9810000667348504
+human melanoma,human_melanoma_08.png,enhancement,3.60769999679178
+human melanoma,human_melanoma_08.png,filtering,24.158400017768145
+human melanoma,human_melanoma_08.png,sharpening,5.5457999696955085
+human melanoma,human_melanoma_08.png,thresholding,0.587599934078753
+human melanoma,human_melanoma_08.png,morphology,0.36120007280260324
+human melanoma,human_melanoma_08.png,hole_filling,4.499600036069751
+human melanoma,human_melanoma_08.png,small_object_removal,2.8828999493271112
+human melanoma,human_melanoma_08.png,measurements,2.157400012947619
+human muscle,human_muscle_9.png,enhancement,3.5705999471247196
+human muscle,human_muscle_9.png,filtering,25.445800041779876
+human muscle,human_muscle_9.png,sharpening,6.1784000135958195
+human muscle,human_muscle_9.png,thresholding,0.4715999821200967
+human muscle,human_muscle_9.png,morphology,0.46490004751831293
+human muscle,human_muscle_9.png,hole_filling,5.588600062765181
+human muscle,human_muscle_9.png,small_object_removal,2.9830000130459666
+human muscle,human_muscle_9.png,measurements,1.644000061787665
+human muscle,human_muscle_1.png,enhancement,3.7065999349579215
+human muscle,human_muscle_1.png,filtering,28.27380003873259
+human muscle,human_muscle_1.png,sharpening,4.236100008711219
+human muscle,human_muscle_1.png,thresholding,0.3522000042721629
+human muscle,human_muscle_1.png,morphology,0.37750008050352335
+human muscle,human_muscle_1.png,hole_filling,4.876899998635054
+human muscle,human_muscle_1.png,small_object_removal,2.9534000204876065
+human muscle,human_muscle_1.png,measurements,1.9293000223115087
+human muscle,human_muscle_6.png,enhancement,3.459000028669834
+human muscle,human_muscle_6.png,filtering,26.53880009893328
+human muscle,human_muscle_6.png,sharpening,4.647499998100102
+human muscle,human_muscle_6.png,thresholding,0.40010001976042986
+human muscle,human_muscle_6.png,morphology,0.4205000586807728
+human muscle,human_muscle_6.png,hole_filling,5.342900054529309
+human muscle,human_muscle_6.png,small_object_removal,2.8894999995827675
+human muscle,human_muscle_6.png,measurements,1.8433999503031373
+human oesophagus,human_oesophagus_07.png,enhancement,3.8083000108599663
+human oesophagus,human_oesophagus_07.png,filtering,29.67940003145486
+human oesophagus,human_oesophagus_07.png,sharpening,4.999099997803569
+human oesophagus,human_oesophagus_07.png,thresholding,0.46330003533512354
+human oesophagus,human_oesophagus_07.png,morphology,0.49860007129609585
+human oesophagus,human_oesophagus_07.png,hole_filling,4.708799999207258
+human oesophagus,human_oesophagus_07.png,small_object_removal,2.8655999340116978
+human oesophagus,human_oesophagus_07.png,measurements,2.0272000692784786
+human oesophagus,human_oesophagus_15.png,enhancement,3.5823999205604196
+human oesophagus,human_oesophagus_15.png,filtering,27.167099993675947
+human oesophagus,human_oesophagus_15.png,sharpening,4.431299981661141
+human oesophagus,human_oesophagus_15.png,thresholding,0.4417999880388379
+human oesophagus,human_oesophagus_15.png,morphology,0.37400005385279655
+human oesophagus,human_oesophagus_15.png,hole_filling,5.196599988266826
+human oesophagus,human_oesophagus_15.png,small_object_removal,2.7414000360295177
+human oesophagus,human_oesophagus_15.png,measurements,1.6954999882727861
+human oesophagus,human_oesophagus_08.png,enhancement,3.482299973256886
+human oesophagus,human_oesophagus_08.png,filtering,27.50169998034835
+human oesophagus,human_oesophagus_08.png,sharpening,4.089499940164387
+human oesophagus,human_oesophagus_08.png,thresholding,0.3983000060543418
+human oesophagus,human_oesophagus_08.png,morphology,0.38490002043545246
+human oesophagus,human_oesophagus_08.png,hole_filling,4.952299990691245
+human oesophagus,human_oesophagus_08.png,small_object_removal,2.6564999716356397
+human oesophagus,human_oesophagus_08.png,measurements,1.5112999826669693
+human oesophagus,human_oesophagus_44.png,enhancement,5.084900069050491
+human oesophagus,human_oesophagus_44.png,filtering,30.575299984775484
+human oesophagus,human_oesophagus_44.png,sharpening,4.343700013123453
+human oesophagus,human_oesophagus_44.png,thresholding,0.38590002804994583
+human oesophagus,human_oesophagus_44.png,morphology,0.29580004047602415
+human oesophagus,human_oesophagus_44.png,hole_filling,4.908300004899502
+human oesophagus,human_oesophagus_44.png,small_object_removal,2.801500027999282
+human oesophagus,human_oesophagus_44.png,measurements,1.513600000180304
+human oesophagus,human_oesophagus_33.png,enhancement,3.446800052188337
+human oesophagus,human_oesophagus_33.png,filtering,28.27670006081462
+human oesophagus,human_oesophagus_33.png,sharpening,4.305399954319
+human oesophagus,human_oesophagus_33.png,thresholding,0.41889993008226156
+human oesophagus,human_oesophagus_33.png,morphology,0.6459999131038785
+human oesophagus,human_oesophagus_33.png,hole_filling,5.03460003528744
+human oesophagus,human_oesophagus_33.png,small_object_removal,2.762699965387583
+human oesophagus,human_oesophagus_33.png,measurements,1.6648999880999327
+human oesophagus,human_oesophagus_27.png,enhancement,3.4002000465989113
+human oesophagus,human_oesophagus_27.png,filtering,24.52919993083924
+human oesophagus,human_oesophagus_27.png,sharpening,4.373900010250509
+human oesophagus,human_oesophagus_27.png,thresholding,0.33459998667240143
+human oesophagus,human_oesophagus_27.png,morphology,0.32140000257641077
+human oesophagus,human_oesophagus_27.png,hole_filling,5.0203000428155065
+human oesophagus,human_oesophagus_27.png,small_object_removal,2.617600024677813
+human oesophagus,human_oesophagus_27.png,measurements,1.4028999721631408
+human oesophagus,human_oesophagus_41.png,enhancement,3.4889000235125422
+human oesophagus,human_oesophagus_41.png,filtering,25.26440005749464
+human oesophagus,human_oesophagus_41.png,sharpening,4.100300022400916
+human oesophagus,human_oesophagus_41.png,thresholding,0.4013999132439494
+human oesophagus,human_oesophagus_41.png,morphology,0.5569999339058995
+human oesophagus,human_oesophagus_41.png,hole_filling,5.071099963970482
+human oesophagus,human_oesophagus_41.png,small_object_removal,2.6138999965041876
+human oesophagus,human_oesophagus_41.png,measurements,1.5192999271675944
+human oesophagus,human_oesophagus_25.png,enhancement,3.674000035971403
+human oesophagus,human_oesophagus_25.png,filtering,25.97079996485263
+human oesophagus,human_oesophagus_25.png,sharpening,4.032699973322451
+human oesophagus,human_oesophagus_25.png,thresholding,0.3410999197512865
+human oesophagus,human_oesophagus_25.png,morphology,0.3823000006377697
+human oesophagus,human_oesophagus_25.png,hole_filling,5.041000084020197
+human oesophagus,human_oesophagus_25.png,small_object_removal,2.735899994149804
+human oesophagus,human_oesophagus_25.png,measurements,1.4269000384956598
+human oesophagus,human_oesophagus_36.png,enhancement,3.8300000596791506
+human oesophagus,human_oesophagus_36.png,filtering,26.929100044071674
+human oesophagus,human_oesophagus_36.png,sharpening,4.298000014387071
+human oesophagus,human_oesophagus_36.png,thresholding,0.3999000182375312
+human oesophagus,human_oesophagus_36.png,morphology,0.3304999554529786
+human oesophagus,human_oesophagus_36.png,hole_filling,5.17080002464354
+human oesophagus,human_oesophagus_36.png,small_object_removal,2.864300040528178
+human oesophagus,human_oesophagus_36.png,measurements,1.7259999876841903
+human oesophagus,human_oesophagus_39.png,enhancement,3.8090000161901116
+human oesophagus,human_oesophagus_39.png,filtering,26.6602000920102
+human oesophagus,human_oesophagus_39.png,sharpening,4.843300092034042
+human oesophagus,human_oesophagus_39.png,thresholding,0.4467000253498554
+human oesophagus,human_oesophagus_39.png,morphology,0.3336999798193574
+human oesophagus,human_oesophagus_39.png,hole_filling,7.729799952358007
+human oesophagus,human_oesophagus_39.png,small_object_removal,3.897499991580844
+human oesophagus,human_oesophagus_39.png,measurements,1.8230000277981162
+human oesophagus,human_oesophagus_20.png,enhancement,3.507200046442449
+human oesophagus,human_oesophagus_20.png,filtering,28.493799967691302
+human oesophagus,human_oesophagus_20.png,sharpening,4.63149999268353
+human oesophagus,human_oesophagus_20.png,thresholding,0.5082000279799104
+human oesophagus,human_oesophagus_20.png,morphology,0.5250000394880772
+human oesophagus,human_oesophagus_20.png,hole_filling,4.720799974165857
+human oesophagus,human_oesophagus_20.png,small_object_removal,3.0571999959647655
+human oesophagus,human_oesophagus_20.png,measurements,6.734899943694472
+human oesophagus,human_oesophagus_30.png,enhancement,3.8163000717759132
+human oesophagus,human_oesophagus_30.png,filtering,27.189300046302378
+human oesophagus,human_oesophagus_30.png,sharpening,4.730399930849671
+human oesophagus,human_oesophagus_30.png,thresholding,0.4058999475091696
+human oesophagus,human_oesophagus_30.png,morphology,0.42799999937415123
+human oesophagus,human_oesophagus_30.png,hole_filling,4.85359993763268
+human oesophagus,human_oesophagus_30.png,small_object_removal,2.523499890230596
+human oesophagus,human_oesophagus_30.png,measurements,1.6312000807374716
+human oesophagus,human_oesophagus_28.png,enhancement,3.3413999481126666
+human oesophagus,human_oesophagus_28.png,filtering,26.320899953134358
+human oesophagus,human_oesophagus_28.png,sharpening,5.045800004154444
+human oesophagus,human_oesophagus_28.png,thresholding,0.32389990519732237
+human oesophagus,human_oesophagus_28.png,morphology,0.3505999920889735
+human oesophagus,human_oesophagus_28.png,hole_filling,4.581599961966276
+human oesophagus,human_oesophagus_28.png,small_object_removal,2.5044999783858657
+human oesophagus,human_oesophagus_28.png,measurements,1.5295000048354268
+human oesophagus,human_oesophagus_38.png,enhancement,3.5177000099793077
+human oesophagus,human_oesophagus_38.png,filtering,27.269799960777164
+human oesophagus,human_oesophagus_38.png,sharpening,4.786800011061132
+human oesophagus,human_oesophagus_38.png,thresholding,0.39599998854100704
+human oesophagus,human_oesophagus_38.png,morphology,0.41470001451671124
+human oesophagus,human_oesophagus_38.png,hole_filling,4.8340000212192535
+human oesophagus,human_oesophagus_38.png,small_object_removal,2.9636999825015664
+human oesophagus,human_oesophagus_38.png,measurements,1.5915000112727284
+human pancreas,human_pancreas_04.png,enhancement,3.3817000221461058
+human pancreas,human_pancreas_04.png,filtering,26.810600073076785
+human pancreas,human_pancreas_04.png,sharpening,4.167499952018261
+human pancreas,human_pancreas_04.png,thresholding,0.3793999785557389
+human pancreas,human_pancreas_04.png,morphology,0.35420001950114965
+human pancreas,human_pancreas_04.png,hole_filling,5.064500030130148
+human pancreas,human_pancreas_04.png,small_object_removal,2.790199941955507
+human pancreas,human_pancreas_04.png,measurements,1.6900000628083944
+human pancreas,human_pancreas_24.png,enhancement,4.085499909706414
+human pancreas,human_pancreas_24.png,filtering,29.421500046737492
+human pancreas,human_pancreas_24.png,sharpening,3.9113000966608524
+human pancreas,human_pancreas_24.png,thresholding,0.3131000557914376
+human pancreas,human_pancreas_24.png,morphology,0.3106000367552042
+human pancreas,human_pancreas_24.png,hole_filling,4.50570008251816
+human pancreas,human_pancreas_24.png,small_object_removal,2.611899981275201
+human pancreas,human_pancreas_24.png,measurements,1.8382999114692211
+human pancreas,human_pancreas_20.png,enhancement,3.6780000664293766
+human pancreas,human_pancreas_20.png,filtering,27.16800000052899
+human pancreas,human_pancreas_20.png,sharpening,4.900500061921775
+human pancreas,human_pancreas_20.png,thresholding,0.3640999784693122
+human pancreas,human_pancreas_20.png,morphology,0.3336999798193574
+human pancreas,human_pancreas_20.png,hole_filling,4.814499989151955
+human pancreas,human_pancreas_20.png,small_object_removal,3.1126000685617328
+human pancreas,human_pancreas_20.png,measurements,2.0469999872148037
+human pancreas,human_pancreas_36.png,enhancement,3.5312999971210957
+human pancreas,human_pancreas_36.png,filtering,27.10040006786585
+human pancreas,human_pancreas_36.png,sharpening,4.755299887619913
+human pancreas,human_pancreas_36.png,thresholding,0.45359996147453785
+human pancreas,human_pancreas_36.png,morphology,0.3599999472498894
+human pancreas,human_pancreas_36.png,hole_filling,5.099799949675798
+human pancreas,human_pancreas_36.png,small_object_removal,2.805899945087731
+human pancreas,human_pancreas_36.png,measurements,1.8847000319510698
+human pancreas,human_pancreas_11.png,enhancement,3.7466000067070127
+human pancreas,human_pancreas_11.png,filtering,27.74759999010712
+human pancreas,human_pancreas_11.png,sharpening,5.546499975025654
+human pancreas,human_pancreas_11.png,thresholding,0.41089998558163643
+human pancreas,human_pancreas_11.png,morphology,0.3347999881953001
+human pancreas,human_pancreas_11.png,hole_filling,5.132299964316189
+human pancreas,human_pancreas_11.png,small_object_removal,2.954200026579201
+human pancreas,human_pancreas_11.png,measurements,2.6096999645233154
+human pancreas,human_pancreas_05.png,enhancement,4.277400090359151
+human pancreas,human_pancreas_05.png,filtering,30.58950009290129
+human pancreas,human_pancreas_05.png,sharpening,4.135400056838989
+human pancreas,human_pancreas_05.png,thresholding,0.363800092600286
+human pancreas,human_pancreas_05.png,morphology,0.33169996459037066
+human pancreas,human_pancreas_05.png,hole_filling,4.890599986538291
+human pancreas,human_pancreas_05.png,small_object_removal,3.3254000591114163
+human pancreas,human_pancreas_05.png,measurements,3.076600027270615
+human pancreas,human_pancreas_19.png,enhancement,4.06850001309067
+human pancreas,human_pancreas_19.png,filtering,25.36339999642223
+human pancreas,human_pancreas_19.png,sharpening,4.254200030118227
+human pancreas,human_pancreas_19.png,thresholding,0.34119992051273584
+human pancreas,human_pancreas_19.png,morphology,0.3445999464020133
+human pancreas,human_pancreas_19.png,hole_filling,4.759299918077886
+human pancreas,human_pancreas_19.png,small_object_removal,2.7202999917790294
+human pancreas,human_pancreas_19.png,measurements,2.4278999771922827
+human pancreas,human_pancreas_34.png,enhancement,3.459800034761429
+human pancreas,human_pancreas_34.png,filtering,26.473699952475727
+human pancreas,human_pancreas_34.png,sharpening,4.305899958126247
+human pancreas,human_pancreas_34.png,thresholding,0.34829997457563877
+human pancreas,human_pancreas_34.png,morphology,0.33900002017617226
+human pancreas,human_pancreas_34.png,hole_filling,4.716799943707883
+human pancreas,human_pancreas_34.png,small_object_removal,2.592099946923554
+human pancreas,human_pancreas_34.png,measurements,2.863100031390786
+human pancreas,human_pancreas_07.png,enhancement,3.0190000543370843
+human pancreas,human_pancreas_07.png,filtering,23.618899984285235
+human pancreas,human_pancreas_07.png,sharpening,3.7167000118643045
+human pancreas,human_pancreas_07.png,thresholding,0.34989998675882816
+human pancreas,human_pancreas_07.png,morphology,0.37480005994439125
+human pancreas,human_pancreas_07.png,hole_filling,4.772200016304851
+human pancreas,human_pancreas_07.png,small_object_removal,2.670500078238547
+human pancreas,human_pancreas_07.png,measurements,2.1461000433191657
+human pancreas,human_pancreas_39.png,enhancement,3.152300021611154
+human pancreas,human_pancreas_39.png,filtering,22.69530005287379
+human pancreas,human_pancreas_39.png,sharpening,4.173399996943772
+human pancreas,human_pancreas_39.png,thresholding,0.34829997457563877
+human pancreas,human_pancreas_39.png,morphology,0.3339999821037054
+human pancreas,human_pancreas_39.png,hole_filling,4.926300025545061
+human pancreas,human_pancreas_39.png,small_object_removal,2.628499991260469
+human pancreas,human_pancreas_39.png,measurements,2.0870999433100224
+human pancreas,human_pancreas_27.png,enhancement,3.1970000127330422
+human pancreas,human_pancreas_27.png,filtering,24.485500063747168
+human pancreas,human_pancreas_27.png,sharpening,4.231599974445999
+human pancreas,human_pancreas_27.png,thresholding,0.3667999990284443
+human pancreas,human_pancreas_27.png,morphology,0.3521000035107136
+human pancreas,human_pancreas_27.png,hole_filling,5.015500006265938
+human pancreas,human_pancreas_27.png,small_object_removal,3.4283000277355313
+human pancreas,human_pancreas_27.png,measurements,2.420300035737455
+human pancreas,human_pancreas_37.png,enhancement,3.1974000157788396
+human pancreas,human_pancreas_37.png,filtering,23.727499996311963
+human pancreas,human_pancreas_37.png,sharpening,3.7752999924123287
+human pancreas,human_pancreas_37.png,thresholding,0.3706000279635191
+human pancreas,human_pancreas_37.png,morphology,0.3280999371781945
+human pancreas,human_pancreas_37.png,hole_filling,5.19599998369813
+human pancreas,human_pancreas_37.png,small_object_removal,2.5686000008136034
+human pancreas,human_pancreas_37.png,measurements,1.6524000093340874
+human pancreas,human_pancreas_10.png,enhancement,4.225400043651462
+human pancreas,human_pancreas_10.png,filtering,23.081100080162287
+human pancreas,human_pancreas_10.png,sharpening,4.09960001707077
+human pancreas,human_pancreas_10.png,thresholding,0.44189998880028725
+human pancreas,human_pancreas_10.png,morphology,0.3621000796556473
+human pancreas,human_pancreas_10.png,hole_filling,5.328399944119155
+human pancreas,human_pancreas_10.png,small_object_removal,2.6374999433755875
+human pancreas,human_pancreas_10.png,measurements,1.932299928739667
+human peritoneum,human_peritoneum_12.png,enhancement,3.171800053678453
+human peritoneum,human_peritoneum_12.png,filtering,22.741000051610172
+human peritoneum,human_peritoneum_12.png,sharpening,5.091699887998402
+human peritoneum,human_peritoneum_12.png,thresholding,0.3651999868452549
+human peritoneum,human_peritoneum_12.png,morphology,0.3295999485999346
+human peritoneum,human_peritoneum_12.png,hole_filling,5.189800052903593
+human peritoneum,human_peritoneum_12.png,small_object_removal,2.679400029592216
+human peritoneum,human_peritoneum_12.png,measurements,1.8897999543696642
+human peritoneum,human_peritoneum_6.png,enhancement,3.27590003143996
+human peritoneum,human_peritoneum_6.png,filtering,24.32629989925772
+human peritoneum,human_peritoneum_6.png,sharpening,5.0995999481529
+human peritoneum,human_peritoneum_6.png,thresholding,0.3790999762713909
+human peritoneum,human_peritoneum_6.png,morphology,0.3532000118866563
+human peritoneum,human_peritoneum_6.png,hole_filling,4.765099962241948
+human peritoneum,human_peritoneum_6.png,small_object_removal,2.7616999577730894
+human peritoneum,human_peritoneum_6.png,measurements,2.363500068895519
+human peritoneum,human_peritoneum_1.png,enhancement,2.9865000396966934
+human peritoneum,human_peritoneum_1.png,filtering,22.585300030186772
+human peritoneum,human_peritoneum_1.png,sharpening,4.319899948313832
+human peritoneum,human_peritoneum_1.png,thresholding,0.3448999486863613
+human peritoneum,human_peritoneum_1.png,morphology,0.3355999942868948
+human peritoneum,human_peritoneum_1.png,hole_filling,4.7082999954000115
+human peritoneum,human_peritoneum_1.png,small_object_removal,2.765099983662367
+human peritoneum,human_peritoneum_1.png,measurements,2.1099000005051494
+human peritoneum,human_peritoneum_7.png,enhancement,3.487300011329353
+human peritoneum,human_peritoneum_7.png,filtering,22.073199972510338
+human peritoneum,human_peritoneum_7.png,sharpening,3.6696000024676323
+human peritoneum,human_peritoneum_7.png,thresholding,0.3774999640882015
+human peritoneum,human_peritoneum_7.png,morphology,0.42479997500777245
+human peritoneum,human_peritoneum_7.png,hole_filling,5.491300020366907
+human peritoneum,human_peritoneum_7.png,small_object_removal,2.793600084260106
+human peritoneum,human_peritoneum_7.png,measurements,2.387200016528368
+human placenta,human_placenta_12.png,enhancement,3.5607999889180064
+human placenta,human_placenta_12.png,filtering,23.92930001951754
+human placenta,human_placenta_12.png,sharpening,3.7542999489232898
+human placenta,human_placenta_12.png,thresholding,0.3501999890431762
+human placenta,human_placenta_12.png,morphology,0.3461000742390752
+human placenta,human_placenta_12.png,hole_filling,4.992399946786463
+human placenta,human_placenta_12.png,small_object_removal,3.042199998162687
+human placenta,human_placenta_12.png,measurements,2.2302999859675765
+human placenta,human_placenta_23.png,enhancement,3.1765999738126993
+human placenta,human_placenta_23.png,filtering,23.932499927468598
+human placenta,human_placenta_23.png,sharpening,3.8081000093370676
+human placenta,human_placenta_23.png,thresholding,0.3421999281272292
+human placenta,human_placenta_23.png,morphology,0.3293999470770359
+human placenta,human_placenta_23.png,hole_filling,4.729700041934848
+human placenta,human_placenta_23.png,small_object_removal,3.2057000789791346
+human placenta,human_placenta_23.png,measurements,2.78550002258271
+human placenta,human_placenta_20.png,enhancement,3.096299944445491
+human placenta,human_placenta_20.png,filtering,21.518099936656654
+human placenta,human_placenta_20.png,sharpening,3.9929000195115805
+human placenta,human_placenta_20.png,thresholding,0.42539997957646847
+human placenta,human_placenta_20.png,morphology,0.3510999958962202
+human placenta,human_placenta_20.png,hole_filling,4.86270000692457
+human placenta,human_placenta_20.png,small_object_removal,2.5422999169677496
+human placenta,human_placenta_20.png,measurements,1.767599955201149
+human placenta,human_placenta_09.png,enhancement,3.1234000343829393
+human placenta,human_placenta_09.png,filtering,23.441200028173625
+human placenta,human_placenta_09.png,sharpening,5.341800046153367
+human placenta,human_placenta_09.png,thresholding,0.3918999573215842
+human placenta,human_placenta_09.png,morphology,0.332099967636168
+human placenta,human_placenta_09.png,hole_filling,4.838100052438676
+human placenta,human_placenta_09.png,small_object_removal,2.5322999572381377
+human placenta,human_placenta_09.png,measurements,1.8199000041931868
+human placenta,human_placenta_01.png,enhancement,3.00180003978312
+human placenta,human_placenta_01.png,filtering,21.19910006877035
+human placenta,human_placenta_01.png,sharpening,4.877700004726648
+human placenta,human_placenta_01.png,thresholding,0.3621999640017748
+human placenta,human_placenta_01.png,morphology,0.3432999365031719
+human placenta,human_placenta_01.png,hole_filling,4.850100027397275
+human placenta,human_placenta_01.png,small_object_removal,2.599800005555153
+human placenta,human_placenta_01.png,measurements,1.754899974912405
+human placenta,human_placenta_27.png,enhancement,3.464199951849878
+human placenta,human_placenta_27.png,filtering,21.002399967983365
+human placenta,human_placenta_27.png,sharpening,4.22379991505295
+human placenta,human_placenta_27.png,thresholding,0.43919996824115515
+human placenta,human_placenta_27.png,morphology,0.3752000629901886
+human placenta,human_placenta_27.png,hole_filling,8.043900015763938
+human placenta,human_placenta_27.png,small_object_removal,2.5648000882938504
+human placenta,human_placenta_27.png,measurements,2.0770999835804105
+human placenta,human_placenta_17.png,enhancement,2.9691000236198306
+human placenta,human_placenta_17.png,filtering,20.41939995251596
+human placenta,human_placenta_17.png,sharpening,4.557900014333427
+human placenta,human_placenta_17.png,thresholding,0.3874999238178134
+human placenta,human_placenta_17.png,morphology,0.38400001358240843
+human placenta,human_placenta_17.png,hole_filling,5.004200036637485
+human placenta,human_placenta_17.png,small_object_removal,2.5156999472528696
+human placenta,human_placenta_17.png,measurements,1.719699939712882
+human placenta,human_placenta_02.png,enhancement,3.1248999293893576
+human placenta,human_placenta_02.png,filtering,23.734200047329068
+human placenta,human_placenta_02.png,sharpening,3.7764000007882714
+human placenta,human_placenta_02.png,thresholding,0.3394000232219696
+human placenta,human_placenta_02.png,morphology,0.34120003692805767
+human placenta,human_placenta_02.png,hole_filling,5.0629000179469585
+human placenta,human_placenta_02.png,small_object_removal,3.1092000426724553
+human placenta,human_placenta_02.png,measurements,2.1134999115020037
+human placenta,human_placenta_31.png,enhancement,3.0578000005334616
+human placenta,human_placenta_31.png,filtering,23.363100015558302
+human placenta,human_placenta_31.png,sharpening,4.18699998408556
+human placenta,human_placenta_31.png,thresholding,0.34259993117302656
+human placenta,human_placenta_31.png,morphology,0.32840005587786436
+human placenta,human_placenta_31.png,hole_filling,5.0632000202313066
+human placenta,human_placenta_31.png,small_object_removal,2.5192999746650457
+human placenta,human_placenta_31.png,measurements,1.9081999780610204
+human placenta,human_placenta_35.png,enhancement,3.1778999837115407
+human placenta,human_placenta_35.png,filtering,22.68799999728799
+human placenta,human_placenta_35.png,sharpening,4.765099962241948
+human placenta,human_placenta_35.png,thresholding,0.3667999990284443
+human placenta,human_placenta_35.png,morphology,0.3629999700933695
+human placenta,human_placenta_35.png,hole_filling,4.874999984167516
+human placenta,human_placenta_35.png,small_object_removal,2.4964999174699187
+human placenta,human_placenta_35.png,measurements,1.9351000664755702
+human placenta,human_placenta_30.png,enhancement,3.0107999918982387
+human placenta,human_placenta_30.png,filtering,21.319399937056005
+human placenta,human_placenta_30.png,sharpening,4.703099955804646
+human placenta,human_placenta_30.png,thresholding,0.4835999570786953
+human placenta,human_placenta_30.png,morphology,0.5098000401630998
+human placenta,human_placenta_30.png,hole_filling,5.09380002040416
+human placenta,human_placenta_30.png,small_object_removal,2.625899971462786
+human placenta,human_placenta_30.png,measurements,1.7712999833747745
+human placenta,human_placenta_16.png,enhancement,3.184799919836223
+human placenta,human_placenta_16.png,filtering,23.55599997099489
+human placenta,human_placenta_16.png,sharpening,4.8967000329867005
+human placenta,human_placenta_16.png,thresholding,0.3575000446289778
+human placenta,human_placenta_16.png,morphology,0.3350999904796481
+human placenta,human_placenta_16.png,hole_filling,4.965999978594482
+human placenta,human_placenta_16.png,small_object_removal,2.5686000008136034
+human placenta,human_placenta_16.png,measurements,1.5853999648243189
+human pylorus,human_pylorus_1.png,enhancement,3.089600009843707
+human pylorus,human_pylorus_1.png,filtering,25.209799990989268
+human pylorus,human_pylorus_1.png,sharpening,4.493899992667139
+human pylorus,human_pylorus_1.png,thresholding,0.34739996772259474
+human pylorus,human_pylorus_1.png,morphology,0.34439994487911463
+human pylorus,human_pylorus_1.png,hole_filling,5.280200042761862
+human pylorus,human_pylorus_1.png,small_object_removal,2.582099987193942
+human pylorus,human_pylorus_1.png,measurements,1.6550000291317701
+human pylorus,human_pylorus_6.png,enhancement,3.2013000454753637
+human pylorus,human_pylorus_6.png,filtering,22.27149996906519
+human pylorus,human_pylorus_6.png,sharpening,5.3749000653624535
+human pylorus,human_pylorus_6.png,thresholding,0.39959989953786135
+human pylorus,human_pylorus_6.png,morphology,0.3961999900639057
+human pylorus,human_pylorus_6.png,hole_filling,5.3536000195890665
+human pylorus,human_pylorus_6.png,small_object_removal,2.8967000544071198
+human pylorus,human_pylorus_6.png,measurements,1.7985999584197998
+human pylorus,human_pylorus_7.png,enhancement,3.3011999912559986
+human pylorus,human_pylorus_7.png,filtering,23.316500009968877
+human pylorus,human_pylorus_7.png,sharpening,4.517000052146614
+human pylorus,human_pylorus_7.png,thresholding,0.43789995834231377
+human pylorus,human_pylorus_7.png,morphology,0.47960004303604364
+human pylorus,human_pylorus_7.png,hole_filling,5.74409996625036
+human pylorus,human_pylorus_7.png,small_object_removal,2.863300032913685
+human pylorus,human_pylorus_7.png,measurements,1.7657000571489334
+human pylorus,human_pylorus_4.png,enhancement,4.287300049327314
+human pylorus,human_pylorus_4.png,filtering,22.98849995713681
+human pylorus,human_pylorus_4.png,sharpening,3.8097999058663845
+human pylorus,human_pylorus_4.png,thresholding,0.3369000041857362
+human pylorus,human_pylorus_4.png,morphology,0.32709992956370115
+human pylorus,human_pylorus_4.png,hole_filling,6.590100005269051
+human pylorus,human_pylorus_4.png,small_object_removal,2.8403999749571085
+human pylorus,human_pylorus_4.png,measurements,1.7914000200107694
+human rectum,human_rectum_2.png,enhancement,5.911399959586561
+human rectum,human_rectum_2.png,filtering,26.76969999447465
+human rectum,human_rectum_2.png,sharpening,3.823600010946393
+human rectum,human_rectum_2.png,thresholding,0.39469997864216566
+human rectum,human_rectum_2.png,morphology,0.3899000585079193
+human rectum,human_rectum_2.png,hole_filling,6.618999992497265
+human rectum,human_rectum_2.png,small_object_removal,2.671099966391921
+human rectum,human_rectum_2.png,measurements,1.818799995817244
+human rectum,human_rectum_9.png,enhancement,3.338900045491755
+human rectum,human_rectum_9.png,filtering,20.996399922296405
+human rectum,human_rectum_9.png,sharpening,3.8125000428408384
+human rectum,human_rectum_9.png,thresholding,0.38540002424269915
+human rectum,human_rectum_9.png,morphology,0.4447000101208687
+human rectum,human_rectum_9.png,hole_filling,4.947800072841346
+human rectum,human_rectum_9.png,small_object_removal,3.7199000362306833
+human rectum,human_rectum_9.png,measurements,2.4123999755829573
+human rectum,human_rectum_12.png,enhancement,3.292800043709576
+human rectum,human_rectum_12.png,filtering,24.07460007816553
+human rectum,human_rectum_12.png,sharpening,4.304900066927075
+human rectum,human_rectum_12.png,thresholding,0.42040005791932344
+human rectum,human_rectum_12.png,morphology,0.3867000341415405
+human rectum,human_rectum_12.png,hole_filling,5.067500052973628
+human rectum,human_rectum_12.png,small_object_removal,2.6638000272214413
+human rectum,human_rectum_12.png,measurements,2.1753000328317285
+human rectum,human_rectum_6.png,enhancement,3.2677999697625637
+human rectum,human_rectum_6.png,filtering,23.62140000332147
+human rectum,human_rectum_6.png,sharpening,4.071899922564626
+human rectum,human_rectum_6.png,thresholding,0.3589000552892685
+human rectum,human_rectum_6.png,morphology,0.3461999585852027
+human rectum,human_rectum_6.png,hole_filling,5.0496000330895185
+human rectum,human_rectum_6.png,small_object_removal,2.4666000390425324
+human rectum,human_rectum_6.png,measurements,1.6463000793009996
+human salivory gland,human_salivory_08.png,enhancement,3.079800051636994
+human salivory gland,human_salivory_08.png,filtering,21.782600088045
+human salivory gland,human_salivory_08.png,sharpening,3.952000057324767
+human salivory gland,human_salivory_08.png,thresholding,0.5283000646159053
+human salivory gland,human_salivory_08.png,morphology,0.6158000323921442
+human salivory gland,human_salivory_08.png,hole_filling,4.979199962690473
+human salivory gland,human_salivory_08.png,small_object_removal,2.5728000327944756
+human salivory gland,human_salivory_08.png,measurements,1.9879000028595328
+human salivory gland,human_salivory_35.png,enhancement,3.2712999964132905
+human salivory gland,human_salivory_35.png,filtering,24.952800013124943
+human salivory gland,human_salivory_35.png,sharpening,4.2282999493181705
+human salivory gland,human_salivory_35.png,thresholding,0.35260000731796026
+human salivory gland,human_salivory_35.png,morphology,0.32950006425380707
+human salivory gland,human_salivory_35.png,hole_filling,5.289499997161329
+human salivory gland,human_salivory_35.png,small_object_removal,2.507299999706447
+human salivory gland,human_salivory_35.png,measurements,1.767899957485497
+human salivory gland,human_salivory_26.png,enhancement,3.112599952146411
+human salivory gland,human_salivory_26.png,filtering,22.981500020250678
+human salivory gland,human_salivory_26.png,sharpening,5.433900048956275
+human salivory gland,human_salivory_26.png,thresholding,0.3602000651881099
+human salivory gland,human_salivory_26.png,morphology,0.35260000731796026
+human salivory gland,human_salivory_26.png,hole_filling,5.281400051899254
+human salivory gland,human_salivory_26.png,small_object_removal,2.5083000073209405
+human salivory gland,human_salivory_26.png,measurements,1.7313000280410051
+human salivory gland,human_salivory_22.png,enhancement,2.9678000137209892
+human salivory gland,human_salivory_22.png,filtering,20.275200018659234
+human salivory gland,human_salivory_22.png,sharpening,4.091899958439171
+human salivory gland,human_salivory_22.png,thresholding,0.37589995190501213
+human salivory gland,human_salivory_22.png,morphology,0.350200105458498
+human salivory gland,human_salivory_22.png,hole_filling,5.485199973918498
+human salivory gland,human_salivory_22.png,small_object_removal,2.535999985411763
+human salivory gland,human_salivory_22.png,measurements,1.8382999114692211
+human salivory gland,human_salivory_09.png,enhancement,3.764700028114021
+human salivory gland,human_salivory_09.png,filtering,21.726900013163686
+human salivory gland,human_salivory_09.png,sharpening,4.318300052545965
+human salivory gland,human_salivory_09.png,thresholding,0.35889993887394667
+human salivory gland,human_salivory_09.png,morphology,0.46420004218816757
+human salivory gland,human_salivory_09.png,hole_filling,5.278900032863021
+human salivory gland,human_salivory_09.png,small_object_removal,3.3327999990433455
+human salivory gland,human_salivory_09.png,measurements,1.9809999503195286
+human salivory gland,human_salivory_01.png,enhancement,3.2921000383794308
+human salivory gland,human_salivory_01.png,filtering,24.55170010216534
+human salivory gland,human_salivory_01.png,sharpening,3.9394000777974725
+human salivory gland,human_salivory_01.png,thresholding,0.33790001180022955
+human salivory gland,human_salivory_01.png,morphology,0.3280999371781945
+human salivory gland,human_salivory_01.png,hole_filling,4.997500102035701
+human salivory gland,human_salivory_01.png,small_object_removal,3.4085999941453338
+human salivory gland,human_salivory_01.png,measurements,3.2743000192567706
+human salivory gland,human_salivory_34.png,enhancement,3.2881000079214573
+human salivory gland,human_salivory_34.png,filtering,22.638199967332184
+human salivory gland,human_salivory_34.png,sharpening,3.8609999464824796
+human salivory gland,human_salivory_34.png,thresholding,0.3451999509707093
+human salivory gland,human_salivory_34.png,morphology,0.33379998058080673
+human salivory gland,human_salivory_34.png,hole_filling,4.7215999802574515
+human salivory gland,human_salivory_34.png,small_object_removal,2.6020000223070383
+human salivory gland,human_salivory_34.png,measurements,2.1883000154048204
+human salivory gland,human_salivory_19.png,enhancement,3.294200054369867
+human salivory gland,human_salivory_19.png,filtering,23.21100002154708
+human salivory gland,human_salivory_19.png,sharpening,4.421700024977326
+human salivory gland,human_salivory_19.png,thresholding,0.3510999958962202
+human salivory gland,human_salivory_19.png,morphology,0.3312000771984458
+human salivory gland,human_salivory_19.png,hole_filling,5.325799924321473
+human salivory gland,human_salivory_19.png,small_object_removal,2.6994000654667616
+human salivory gland,human_salivory_19.png,measurements,1.9642999395728111
+human salivory gland,human_salivory_14.png,enhancement,3.1590000726282597
+human salivory gland,human_salivory_14.png,filtering,24.931500083766878
+human salivory gland,human_salivory_14.png,sharpening,4.517700057476759
+human salivory gland,human_salivory_14.png,thresholding,0.3480000887066126
+human salivory gland,human_salivory_14.png,morphology,0.6038000574335456
+human salivory gland,human_salivory_14.png,hole_filling,5.169000010937452
+human salivory gland,human_salivory_14.png,small_object_removal,2.5089000118896365
+human salivory gland,human_salivory_14.png,measurements,2.0175999961793423
+human salivory gland,human_salivory_29.png,enhancement,2.967100008390844
+human salivory gland,human_salivory_29.png,filtering,22.30239997152239
+human salivory gland,human_salivory_29.png,sharpening,3.8014999590814114
+human salivory gland,human_salivory_29.png,thresholding,0.33760000951588154
+human salivory gland,human_salivory_29.png,morphology,0.34090003464370966
+human salivory gland,human_salivory_29.png,hole_filling,5.223400075919926
+human salivory gland,human_salivory_29.png,small_object_removal,2.960100071504712
+human salivory gland,human_salivory_29.png,measurements,2.029899973422289
+human salivory gland,human_salivory_33.png,enhancement,3.2688999781385064
+human salivory gland,human_salivory_33.png,filtering,21.302200038917363
+human salivory gland,human_salivory_33.png,sharpening,5.48789999447763
+human salivory gland,human_salivory_33.png,thresholding,0.3684000112116337
+human salivory gland,human_salivory_33.png,morphology,0.4285000031813979
+human salivory gland,human_salivory_33.png,hole_filling,5.338399903848767
+human salivory gland,human_salivory_33.png,small_object_removal,2.6838999474421144
+human salivory gland,human_salivory_33.png,measurements,2.024700050242245
+human salivory gland,human_salivory_43.png,enhancement,3.090200014412403
+human salivory gland,human_salivory_43.png,filtering,22.380099981091917
+human salivory gland,human_salivory_43.png,sharpening,5.159499938599765
+human salivory gland,human_salivory_43.png,thresholding,0.35969994496554136
+human salivory gland,human_salivory_43.png,morphology,0.42019993998110294
+human salivory gland,human_salivory_43.png,hole_filling,5.371600040234625
+human salivory gland,human_salivory_43.png,small_object_removal,2.88909999653697
+human salivory gland,human_salivory_43.png,measurements,1.9493000581860542
+human salivory gland,human_salivory_23.png,enhancement,3.3279999624937773
+human salivory gland,human_salivory_23.png,filtering,20.854600006714463
+human salivory gland,human_salivory_23.png,sharpening,4.306000075303018
+human salivory gland,human_salivory_23.png,thresholding,0.3755000652745366
+human salivory gland,human_salivory_23.png,morphology,0.3562000347301364
+human salivory gland,human_salivory_23.png,hole_filling,5.705900024622679
+human salivory gland,human_salivory_23.png,small_object_removal,2.6627000188454986
+human salivory gland,human_salivory_23.png,measurements,1.8576000584289432
+human spleen,human_spleen_10.png,enhancement,4.319400060921907
+human spleen,human_spleen_10.png,filtering,21.276700077578425
+human spleen,human_spleen_10.png,sharpening,3.689400036819279
+human spleen,human_spleen_10.png,thresholding,0.32599992118775845
+human spleen,human_spleen_10.png,morphology,0.32130000181496143
+human spleen,human_spleen_10.png,hole_filling,5.338600021786988
+human spleen,human_spleen_10.png,small_object_removal,2.522599999792874
+human spleen,human_spleen_10.png,measurements,1.9013999262824655
+human spleen,human_spleen_05.png,enhancement,3.0239999759942293
+human spleen,human_spleen_05.png,filtering,22.780100000090897
+human spleen,human_spleen_05.png,sharpening,3.9958000415936112
+human spleen,human_spleen_05.png,thresholding,0.3373000072315335
+human spleen,human_spleen_05.png,morphology,0.33660000190138817
+human spleen,human_spleen_05.png,hole_filling,4.755700007081032
+human spleen,human_spleen_05.png,small_object_removal,2.6816000463441014
+human spleen,human_spleen_05.png,measurements,2.3426999105140567
+human spleen,human_spleen_30.png,enhancement,3.1592000741511583
+human spleen,human_spleen_30.png,filtering,22.9116000700742
+human spleen,human_spleen_30.png,sharpening,3.728299983777106
+human spleen,human_spleen_30.png,thresholding,0.3364000003784895
+human spleen,human_spleen_30.png,morphology,0.33459998667240143
+human spleen,human_spleen_30.png,hole_filling,4.485400044359267
+human spleen,human_spleen_30.png,small_object_removal,2.6697999564930797
+human spleen,human_spleen_30.png,measurements,2.6413999730721116
+human spleen,human_spleen_11.png,enhancement,3.103499999269843
+human spleen,human_spleen_11.png,filtering,23.13240000512451
+human spleen,human_spleen_11.png,sharpening,4.022899898700416
+human spleen,human_spleen_11.png,thresholding,0.3931999672204256
+human spleen,human_spleen_11.png,morphology,0.3901999443769455
+human spleen,human_spleen_11.png,hole_filling,4.678700002841651
+human spleen,human_spleen_11.png,small_object_removal,2.8999000787734985
+human spleen,human_spleen_11.png,measurements,2.2815000265836716
+human spleen,human_spleen_33.png,enhancement,3.2424000091850758
+human spleen,human_spleen_33.png,filtering,21.81379997637123
+human spleen,human_spleen_33.png,sharpening,4.636100027710199
+human spleen,human_spleen_33.png,thresholding,0.3478999715298414
+human spleen,human_spleen_33.png,morphology,0.3339999821037054
+human spleen,human_spleen_33.png,hole_filling,4.798099980689585
+human spleen,human_spleen_33.png,small_object_removal,2.663400024175644
+human spleen,human_spleen_33.png,measurements,2.419700031168759
+human spleen,human_spleen_32.png,enhancement,3.17349995020777
+human spleen,human_spleen_32.png,filtering,22.601700038649142
+human spleen,human_spleen_32.png,sharpening,5.108300014398992
+human spleen,human_spleen_32.png,thresholding,0.372599926777184
+human spleen,human_spleen_32.png,morphology,0.49889995716512203
+human spleen,human_spleen_32.png,hole_filling,4.804600030183792
+human spleen,human_spleen_32.png,small_object_removal,3.335900022648275
+human spleen,human_spleen_32.png,measurements,2.4175000144168735
+human spleen,human_spleen_24.png,enhancement,3.8030000869184732
+human spleen,human_spleen_24.png,filtering,21.094600087963045
+human spleen,human_spleen_24.png,sharpening,5.038400064222515
+human spleen,human_spleen_24.png,thresholding,0.39130006916821003
+human spleen,human_spleen_24.png,morphology,0.3600999480113387
+human spleen,human_spleen_24.png,hole_filling,5.7085000444203615
+human spleen,human_spleen_24.png,small_object_removal,2.5450000539422035
+human spleen,human_spleen_24.png,measurements,2.2773999953642488
+human spleen,human_spleen_23.png,enhancement,3.6238000029698014
+human spleen,human_spleen_23.png,filtering,21.879600011743605
+human spleen,human_spleen_23.png,sharpening,4.762799944728613
+human spleen,human_spleen_23.png,thresholding,0.34929998219013214
+human spleen,human_spleen_23.png,morphology,0.371999922208488
+human spleen,human_spleen_23.png,hole_filling,6.437500007450581
+human spleen,human_spleen_23.png,small_object_removal,2.7537000132724643
+human spleen,human_spleen_23.png,measurements,1.9831000827252865
+human spleen,human_spleen_31.png,enhancement,4.71610005479306
+human spleen,human_spleen_31.png,filtering,23.998099961318076
+human spleen,human_spleen_31.png,sharpening,3.5412999568507075
+human spleen,human_spleen_31.png,thresholding,0.39739999920129776
+human spleen,human_spleen_31.png,morphology,0.7518000202253461
+human spleen,human_spleen_31.png,hole_filling,5.01830002758652
+human spleen,human_spleen_31.png,small_object_removal,3.1544999219477177
+human spleen,human_spleen_31.png,measurements,2.4835000513121486
+human spleen,human_spleen_20.png,enhancement,3.0806000577285886
+human spleen,human_spleen_20.png,filtering,22.15620002243668
+human spleen,human_spleen_20.png,sharpening,3.576299990527332
+human spleen,human_spleen_20.png,thresholding,0.34039991442114115
+human spleen,human_spleen_20.png,morphology,0.3307999577373266
+human spleen,human_spleen_20.png,hole_filling,4.733799956738949
+human spleen,human_spleen_20.png,small_object_removal,2.55129998549819
+human spleen,human_spleen_20.png,measurements,2.550099976360798
+human testis,human_testis_8.png,enhancement,3.311399952508509
+human testis,human_testis_8.png,filtering,22.691900026984513
+human testis,human_testis_8.png,sharpening,4.486000048927963
+human testis,human_testis_8.png,thresholding,0.34419994335621595
+human testis,human_testis_8.png,morphology,0.3277999348938465
+human testis,human_testis_8.png,hole_filling,5.14120003208518
+human testis,human_testis_8.png,small_object_removal,2.610799972899258
+human testis,human_testis_8.png,measurements,1.5993999550119042
+human testis,human_testis_1.png,enhancement,3.2439999049529433
+human testis,human_testis_1.png,filtering,23.00030004698783
+human testis,human_testis_1.png,sharpening,4.415800096467137
+human testis,human_testis_1.png,thresholding,0.3806999884545803
+human testis,human_testis_1.png,morphology,0.332699972204864
+human testis,human_testis_1.png,hole_filling,4.89219999872148
+human testis,human_testis_1.png,small_object_removal,2.6686000637710094
+human testis,human_testis_1.png,measurements,2.0132000790908933
+human testis,human_testis_4.png,enhancement,3.2417000038549304
+human testis,human_testis_4.png,filtering,21.65949996560812
+human testis,human_testis_4.png,sharpening,4.195000045001507
+human testis,human_testis_4.png,thresholding,0.3529000096023083
+human testis,human_testis_4.png,morphology,0.3747999435290694
+human testis,human_testis_4.png,hole_filling,5.287000094540417
+human testis,human_testis_4.png,small_object_removal,2.7428000466898084
+human testis,human_testis_4.png,measurements,1.6164000844582915
+human testis,human_testis_7.png,enhancement,3.1442000763490796
+human testis,human_testis_7.png,filtering,23.24169990606606
+human testis,human_testis_7.png,sharpening,6.105600041337311
+human testis,human_testis_7.png,thresholding,0.36100007127970457
+human testis,human_testis_7.png,morphology,0.44840003829449415
+human testis,human_testis_7.png,hole_filling,5.186900030821562
+human testis,human_testis_7.png,small_object_removal,2.688799984753132
+human testis,human_testis_7.png,measurements,1.5480999136343598
+human tongue,human_tongue_33.png,enhancement,4.781799972988665
+human tongue,human_tongue_33.png,filtering,27.55599992815405
+human tongue,human_tongue_33.png,sharpening,5.031700013205409
+human tongue,human_tongue_33.png,thresholding,0.4133000038564205
+human tongue,human_tongue_33.png,morphology,0.37599995266646147
+human tongue,human_tongue_33.png,hole_filling,5.079299909994006
+human tongue,human_tongue_33.png,small_object_removal,2.687899977900088
+human tongue,human_tongue_33.png,measurements,1.90069992095232
+human tongue,human_tongue_25.png,enhancement,3.5760001046583056
+human tongue,human_tongue_25.png,filtering,24.05520004685968
+human tongue,human_tongue_25.png,sharpening,4.528300021775067
+human tongue,human_tongue_25.png,thresholding,0.4553999751806259
+human tongue,human_tongue_25.png,morphology,0.5547000328078866
+human tongue,human_tongue_25.png,hole_filling,4.767800099216402
+human tongue,human_tongue_25.png,small_object_removal,2.7796999784186482
+human tongue,human_tongue_25.png,measurements,2.2242000559344888
+human tongue,human_tongue_17.png,enhancement,3.370900056324899
+human tongue,human_tongue_17.png,filtering,23.626600042916834
+human tongue,human_tongue_17.png,sharpening,4.1247999761253595
+human tongue,human_tongue_17.png,thresholding,0.3426999319344759
+human tongue,human_tongue_17.png,morphology,0.3739999374374747
+human tongue,human_tongue_17.png,hole_filling,4.7911000438034534
+human tongue,human_tongue_17.png,small_object_removal,2.737700007855892
+human tongue,human_tongue_17.png,measurements,2.108899992890656
+human tongue,human_tongue_39.png,enhancement,3.095699939876795
+human tongue,human_tongue_39.png,filtering,21.504799951799214
+human tongue,human_tongue_39.png,sharpening,5.121499998494983
+human tongue,human_tongue_39.png,thresholding,0.3559999167919159
+human tongue,human_tongue_39.png,morphology,0.36880001425743103
+human tongue,human_tongue_39.png,hole_filling,5.010299966670573
+human tongue,human_tongue_39.png,small_object_removal,2.587599912658334
+human tongue,human_tongue_39.png,measurements,1.671500038355589
+human tongue,human_tongue_07.png,enhancement,3.698499989695847
+human tongue,human_tongue_07.png,filtering,22.141600027680397
+human tongue,human_tongue_07.png,sharpening,4.438899923115969
+human tongue,human_tongue_07.png,thresholding,0.38320000749081373
+human tongue,human_tongue_07.png,morphology,0.5595000693574548
+human tongue,human_tongue_07.png,hole_filling,4.896399914287031
+human tongue,human_tongue_07.png,small_object_removal,2.527100034058094
+human tongue,human_tongue_07.png,measurements,2.1551999961957335
+human tongue,human_tongue_13.png,enhancement,3.9991000667214394
+human tongue,human_tongue_13.png,filtering,23.13680003862828
+human tongue,human_tongue_13.png,sharpening,3.934499924071133
+human tongue,human_tongue_13.png,thresholding,0.3386000171303749
+human tongue,human_tongue_13.png,morphology,0.3750000614672899
+human tongue,human_tongue_13.png,hole_filling,5.569299915805459
+human tongue,human_tongue_13.png,small_object_removal,2.646900014951825
+human tongue,human_tongue_13.png,measurements,1.936199958436191
+human tongue,human_tongue_40.png,enhancement,3.3080000430345535
+human tongue,human_tongue_40.png,filtering,23.549199919216335
+human tongue,human_tongue_40.png,sharpening,4.177900031208992
+human tongue,human_tongue_40.png,thresholding,0.34259993117302656
+human tongue,human_tongue_40.png,morphology,0.42449997272342443
+human tongue,human_tongue_40.png,hole_filling,5.012699984945357
+human tongue,human_tongue_40.png,small_object_removal,3.6238000029698014
+human tongue,human_tongue_40.png,measurements,2.213599975220859
+human tongue,human_tongue_05.png,enhancement,3.020399948582053
+human tongue,human_tongue_05.png,filtering,22.86260004620999
+human tongue,human_tongue_05.png,sharpening,3.789000096730888
+human tongue,human_tongue_05.png,thresholding,0.3373000072315335
+human tongue,human_tongue_05.png,morphology,0.37240004166960716
+human tongue,human_tongue_05.png,hole_filling,4.758400027640164
+human tongue,human_tongue_05.png,small_object_removal,2.7326999697834253
+human tongue,human_tongue_05.png,measurements,2.2845000494271517
+human tongue,human_tongue_34.png,enhancement,3.1084000365808606
+human tongue,human_tongue_34.png,filtering,22.783900029025972
+human tongue,human_tongue_34.png,sharpening,4.524899995885789
+human tongue,human_tongue_34.png,thresholding,0.3714000340551138
+human tongue,human_tongue_34.png,morphology,0.3664999967440963
+human tongue,human_tongue_34.png,hole_filling,4.98989992775023
+human tongue,human_tongue_34.png,small_object_removal,2.5273000355809927
+human tongue,human_tongue_34.png,measurements,1.6691000200808048
+human tongue,human_tongue_27.png,enhancement,3.2615000382065773
+human tongue,human_tongue_27.png,filtering,22.876899922266603
+human tongue,human_tongue_27.png,sharpening,3.6606999346986413
+human tongue,human_tongue_27.png,thresholding,0.3472999669611454
+human tongue,human_tongue_27.png,morphology,0.3776999656111002
+human tongue,human_tongue_27.png,hole_filling,5.004400038160384
+human tongue,human_tongue_27.png,small_object_removal,2.5849000085145235
+human tongue,human_tongue_27.png,measurements,1.8891000654548407
+human tongue,human_tongue_26.png,enhancement,3.1970000127330422
+human tongue,human_tongue_26.png,filtering,22.10549998562783
+human tongue,human_tongue_26.png,sharpening,5.236300057731569
+human tongue,human_tongue_26.png,thresholding,0.36340008955448866
+human tongue,human_tongue_26.png,morphology,0.3712000325322151
+human tongue,human_tongue_26.png,hole_filling,5.328599945642054
+human tongue,human_tongue_26.png,small_object_removal,2.621200052089989
+human tongue,human_tongue_26.png,measurements,1.5001000137999654
+human tongue,human_tongue_20.png,enhancement,3.3030000049620867
+human tongue,human_tongue_20.png,filtering,22.330099949613214
+human tongue,human_tongue_20.png,sharpening,7.595700095407665
+human tongue,human_tongue_20.png,thresholding,0.4419999895617366
+human tongue,human_tongue_20.png,morphology,0.4287000047042966
+human tongue,human_tongue_20.png,hole_filling,6.663499982096255
+human tongue,human_tongue_20.png,small_object_removal,3.48019995726645
+human tongue,human_tongue_20.png,measurements,1.9021000480279326
+human tonsile,human_tonsile_1.png,enhancement,3.2737000146880746
+human tonsile,human_tonsile_1.png,filtering,22.194799967110157
+human tonsile,human_tonsile_1.png,sharpening,4.247299977578223
+human tonsile,human_tonsile_1.png,thresholding,0.4317000275477767
+human tonsile,human_tonsile_1.png,morphology,0.3983998904004693
+human tonsile,human_tonsile_1.png,hole_filling,4.582000081427395
+human tonsile,human_tonsile_1.png,small_object_removal,2.7287000557407737
+human tonsile,human_tonsile_1.png,measurements,2.375899930484593
+human tonsile,human_tonsile_8.png,enhancement,3.158199950121343
+human tonsile,human_tonsile_8.png,filtering,21.827799966558814
+human tonsile,human_tonsile_8.png,sharpening,5.244200001470745
+human tonsile,human_tonsile_8.png,thresholding,0.4097000928595662
+human tonsile,human_tonsile_8.png,morphology,0.4037999315187335
+human tonsile,human_tonsile_8.png,hole_filling,4.563900060020387
+human tonsile,human_tonsile_8.png,small_object_removal,2.6038000360131264
+human tonsile,human_tonsile_8.png,measurements,2.388899913057685
+human tonsile,human_tonsile_7.png,enhancement,3.575699985958636
+human tonsile,human_tonsile_7.png,filtering,22.34399993903935
+human tonsile,human_tonsile_7.png,sharpening,3.6337999626994133
+human tonsile,human_tonsile_7.png,thresholding,0.3727999283000827
+human tonsile,human_tonsile_7.png,morphology,0.38599991239607334
+human tonsile,human_tonsile_7.png,hole_filling,5.132900085300207
+human tonsile,human_tonsile_7.png,small_object_removal,3.197500016540289
+human tonsile,human_tonsile_7.png,measurements,2.3308000527322292
+human tonsile,human_tonsile_9.png,enhancement,3.7735000951215625
+human tonsile,human_tonsile_9.png,filtering,22.61350001208484
+human tonsile,human_tonsile_9.png,sharpening,3.9486000314354897
+human tonsile,human_tonsile_9.png,thresholding,0.4322000313550234
+human tonsile,human_tonsile_9.png,morphology,0.4341000458225608
+human tonsile,human_tonsile_9.png,hole_filling,4.6313999919220805
+human tonsile,human_tonsile_9.png,small_object_removal,2.9462999664247036
+human tonsile,human_tonsile_9.png,measurements,3.0085999751463532
+human umbilical cord,human_umbilical_cord_01.png,enhancement,3.265500068664551
+human umbilical cord,human_umbilical_cord_01.png,filtering,22.359800059348345
+human umbilical cord,human_umbilical_cord_01.png,sharpening,4.132699919864535
+human umbilical cord,human_umbilical_cord_01.png,thresholding,0.3657999914139509
+human umbilical cord,human_umbilical_cord_01.png,morphology,0.5354000022634864
+human umbilical cord,human_umbilical_cord_01.png,hole_filling,7.006400031968951
+human umbilical cord,human_umbilical_cord_01.png,small_object_removal,2.4790000170469284
+human umbilical cord,human_umbilical_cord_01.png,measurements,1.9129000138491392
+human umbilical cord,human_umbilical_cord_02.png,enhancement,3.1894000712782145
+human umbilical cord,human_umbilical_cord_02.png,filtering,23.128799977712333
+human umbilical cord,human_umbilical_cord_02.png,sharpening,4.3400999857112765
+human umbilical cord,human_umbilical_cord_02.png,thresholding,0.4579999949783087
+human umbilical cord,human_umbilical_cord_02.png,morphology,0.5599999567493796
+human umbilical cord,human_umbilical_cord_02.png,hole_filling,5.0570000894367695
+human umbilical cord,human_umbilical_cord_02.png,small_object_removal,2.525900024920702
+human umbilical cord,human_umbilical_cord_02.png,measurements,1.7541000852361321
+human umbilical cord,human_umbilical_cord_06.png,enhancement,9.875899995677173
+human umbilical cord,human_umbilical_cord_06.png,filtering,24.002999998629093
+human umbilical cord,human_umbilical_cord_06.png,sharpening,3.451299970038235
+human umbilical cord,human_umbilical_cord_06.png,thresholding,0.39739999920129776
+human umbilical cord,human_umbilical_cord_06.png,morphology,0.39299996569752693
+human umbilical cord,human_umbilical_cord_06.png,hole_filling,4.979400080628693
+human umbilical cord,human_umbilical_cord_06.png,small_object_removal,2.372400020249188
+human umbilical cord,human_umbilical_cord_06.png,measurements,1.703999936580658
+mouse fat (white and brown)_subscapula,mouse_subscapula_14.png,enhancement,2.84620001912117
+mouse fat (white and brown)_subscapula,mouse_subscapula_14.png,filtering,20.92899999115616
+mouse fat (white and brown)_subscapula,mouse_subscapula_14.png,sharpening,3.6415000213310122
+mouse fat (white and brown)_subscapula,mouse_subscapula_14.png,thresholding,0.4502000520005822
+mouse fat (white and brown)_subscapula,mouse_subscapula_14.png,morphology,0.33790001180022955
+mouse fat (white and brown)_subscapula,mouse_subscapula_14.png,hole_filling,4.763800068758428
+mouse fat (white and brown)_subscapula,mouse_subscapula_14.png,small_object_removal,2.2838000440970063
+mouse fat (white and brown)_subscapula,mouse_subscapula_14.png,measurements,1.344699994660914
+mouse fat (white and brown)_subscapula,mouse_subscapula_31.png,enhancement,3.0907999025657773
+mouse fat (white and brown)_subscapula,mouse_subscapula_31.png,filtering,21.064499975182116
+mouse fat (white and brown)_subscapula,mouse_subscapula_31.png,sharpening,3.9340000366792083
+mouse fat (white and brown)_subscapula,mouse_subscapula_31.png,thresholding,0.40879996959120035
+mouse fat (white and brown)_subscapula,mouse_subscapula_31.png,morphology,0.38600002881139517
+mouse fat (white and brown)_subscapula,mouse_subscapula_31.png,hole_filling,5.582400015555322
+mouse fat (white and brown)_subscapula,mouse_subscapula_31.png,small_object_removal,3.006499959155917
+mouse fat (white and brown)_subscapula,mouse_subscapula_31.png,measurements,1.7982999561354518
+mouse fat (white and brown)_subscapula,mouse_subscapula_12.png,enhancement,4.448499996215105
+mouse fat (white and brown)_subscapula,mouse_subscapula_12.png,filtering,22.487199981696904
+mouse fat (white and brown)_subscapula,mouse_subscapula_12.png,sharpening,3.7086999509483576
+mouse fat (white and brown)_subscapula,mouse_subscapula_12.png,thresholding,0.3146999515593052
+mouse fat (white and brown)_subscapula,mouse_subscapula_12.png,morphology,0.3667999990284443
+mouse fat (white and brown)_subscapula,mouse_subscapula_12.png,hole_filling,5.257399985566735
+mouse fat (white and brown)_subscapula,mouse_subscapula_12.png,small_object_removal,3.760700114071369
+mouse fat (white and brown)_subscapula,mouse_subscapula_12.png,measurements,1.8358000088483095
+mouse fat (white and brown)_subscapula,mouse_subscapula_30.png,enhancement,3.8059999933466315
+mouse fat (white and brown)_subscapula,mouse_subscapula_30.png,filtering,22.167100105434656
+mouse fat (white and brown)_subscapula,mouse_subscapula_30.png,sharpening,3.9349000435322523
+mouse fat (white and brown)_subscapula,mouse_subscapula_30.png,thresholding,0.4002000205218792
+mouse fat (white and brown)_subscapula,mouse_subscapula_30.png,morphology,0.4096999764442444
+mouse fat (white and brown)_subscapula,mouse_subscapula_30.png,hole_filling,5.1058001117780805
+mouse fat (white and brown)_subscapula,mouse_subscapula_30.png,small_object_removal,3.545300103724003
+mouse fat (white and brown)_subscapula,mouse_subscapula_30.png,measurements,2.576099941506982
+mouse fat (white and brown)_subscapula,mouse_subscapula_17.png,enhancement,3.2609000336378813
+mouse fat (white and brown)_subscapula,mouse_subscapula_17.png,filtering,22.741700056940317
+mouse fat (white and brown)_subscapula,mouse_subscapula_17.png,sharpening,4.342300002463162
+mouse fat (white and brown)_subscapula,mouse_subscapula_17.png,thresholding,0.33920002169907093
+mouse fat (white and brown)_subscapula,mouse_subscapula_17.png,morphology,0.3504999913275242
+mouse fat (white and brown)_subscapula,mouse_subscapula_17.png,hole_filling,5.044299992732704
+mouse fat (white and brown)_subscapula,mouse_subscapula_17.png,small_object_removal,2.6443999959155917
+mouse fat (white and brown)_subscapula,mouse_subscapula_17.png,measurements,2.0528000313788652
+mouse fat (white and brown)_subscapula,mouse_subscapula_32.png,enhancement,3.926499979570508
+mouse fat (white and brown)_subscapula,mouse_subscapula_32.png,filtering,23.991200025193393
+mouse fat (white and brown)_subscapula,mouse_subscapula_32.png,sharpening,3.703600028529763
+mouse fat (white and brown)_subscapula,mouse_subscapula_32.png,thresholding,0.560099957510829
+mouse fat (white and brown)_subscapula,mouse_subscapula_32.png,morphology,0.48310006968677044
+mouse fat (white and brown)_subscapula,mouse_subscapula_32.png,hole_filling,5.225200089626014
+mouse fat (white and brown)_subscapula,mouse_subscapula_32.png,small_object_removal,2.6669999351724982
+mouse fat (white and brown)_subscapula,mouse_subscapula_32.png,measurements,1.5551999676972628
+mouse fat (white and brown)_subscapula,mouse_subscapula_34.png,enhancement,4.071900038979948
+mouse fat (white and brown)_subscapula,mouse_subscapula_34.png,filtering,28.328999993391335
+mouse fat (white and brown)_subscapula,mouse_subscapula_34.png,sharpening,6.442900048568845
+mouse fat (white and brown)_subscapula,mouse_subscapula_34.png,thresholding,0.8722000056877732
+mouse fat (white and brown)_subscapula,mouse_subscapula_34.png,morphology,0.9957000147551298
+mouse fat (white and brown)_subscapula,mouse_subscapula_34.png,hole_filling,8.924600086174905
+mouse fat (white and brown)_subscapula,mouse_subscapula_34.png,small_object_removal,4.221900017000735
+mouse fat (white and brown)_subscapula,mouse_subscapula_34.png,measurements,3.666299977339804
+mouse fat (white and brown)_subscapula,mouse_subscapula_22.png,enhancement,5.687199998646975
+mouse fat (white and brown)_subscapula,mouse_subscapula_22.png,filtering,27.53109997138381
+mouse fat (white and brown)_subscapula,mouse_subscapula_22.png,sharpening,3.400700050406158
+mouse fat (white and brown)_subscapula,mouse_subscapula_22.png,thresholding,0.37260004319250584
+mouse fat (white and brown)_subscapula,mouse_subscapula_22.png,morphology,0.33489998895674944
+mouse fat (white and brown)_subscapula,mouse_subscapula_22.png,hole_filling,4.9616999458521605
+mouse fat (white and brown)_subscapula,mouse_subscapula_22.png,small_object_removal,2.6029000291600823
+mouse fat (white and brown)_subscapula,mouse_subscapula_22.png,measurements,1.6877999296411872
+mouse fat (white and brown)_subscapula,mouse_subscapula_36.png,enhancement,3.0240999767556787
+mouse fat (white and brown)_subscapula,mouse_subscapula_36.png,filtering,20.394799998030066
+mouse fat (white and brown)_subscapula,mouse_subscapula_36.png,sharpening,4.1359999449923635
+mouse fat (white and brown)_subscapula,mouse_subscapula_36.png,thresholding,0.3568000392988324
+mouse fat (white and brown)_subscapula,mouse_subscapula_36.png,morphology,0.31869998201727867
+mouse fat (white and brown)_subscapula,mouse_subscapula_36.png,hole_filling,4.6319999964907765
+mouse fat (white and brown)_subscapula,mouse_subscapula_36.png,small_object_removal,2.23280000500381
+mouse fat (white and brown)_subscapula,mouse_subscapula_36.png,measurements,1.4408999122679234
+mouse fat (white and brown)_subscapula,mouse_subscapula_26.png,enhancement,3.046100027859211
+mouse fat (white and brown)_subscapula,mouse_subscapula_26.png,filtering,22.663200041279197
+mouse fat (white and brown)_subscapula,mouse_subscapula_26.png,sharpening,3.8995000068098307
+mouse fat (white and brown)_subscapula,mouse_subscapula_26.png,thresholding,0.49569993279874325
+mouse fat (white and brown)_subscapula,mouse_subscapula_26.png,morphology,0.3377998946234584
+mouse fat (white and brown)_subscapula,mouse_subscapula_26.png,hole_filling,5.15879993326962
+mouse fat (white and brown)_subscapula,mouse_subscapula_26.png,small_object_removal,2.564299968071282
+mouse fat (white and brown)_subscapula,mouse_subscapula_26.png,measurements,1.8937999848276377
+mouse fat (white and brown)_subscapula,mouse_subscapula_38.png,enhancement,3.041599993593991
+mouse fat (white and brown)_subscapula,mouse_subscapula_38.png,filtering,22.404399933293462
+mouse fat (white and brown)_subscapula,mouse_subscapula_38.png,sharpening,4.935599979944527
+mouse fat (white and brown)_subscapula,mouse_subscapula_38.png,thresholding,0.36999990697950125
+mouse fat (white and brown)_subscapula,mouse_subscapula_38.png,morphology,0.5020999815315008
+mouse fat (white and brown)_subscapula,mouse_subscapula_38.png,hole_filling,4.735299968160689
+mouse fat (white and brown)_subscapula,mouse_subscapula_38.png,small_object_removal,2.6187999173998833
+mouse fat (white and brown)_subscapula,mouse_subscapula_38.png,measurements,1.4742000494152308
+mouse fat (white and brown)_subscapula,mouse_subscapula_35.png,enhancement,3.2878000056371093
+mouse fat (white and brown)_subscapula,mouse_subscapula_35.png,filtering,22.13509997818619
+mouse fat (white and brown)_subscapula,mouse_subscapula_35.png,sharpening,5.1429999293759465
+mouse fat (white and brown)_subscapula,mouse_subscapula_35.png,thresholding,0.4191999323666096
+mouse fat (white and brown)_subscapula,mouse_subscapula_35.png,morphology,0.5036999937146902
+mouse fat (white and brown)_subscapula,mouse_subscapula_35.png,hole_filling,5.103899980895221
+mouse fat (white and brown)_subscapula,mouse_subscapula_35.png,small_object_removal,2.459699986502528
+mouse fat (white and brown)_subscapula,mouse_subscapula_35.png,measurements,1.8794999923557043
+mouse fat (white and brown)_subscapula,mouse_subscapula_20.png,enhancement,4.859299981035292
+mouse fat (white and brown)_subscapula,mouse_subscapula_20.png,filtering,21.693100105039775
+mouse fat (white and brown)_subscapula,mouse_subscapula_20.png,sharpening,3.943599993363023
+mouse fat (white and brown)_subscapula,mouse_subscapula_20.png,thresholding,0.5948999896645546
+mouse fat (white and brown)_subscapula,mouse_subscapula_20.png,morphology,0.484999967738986
+mouse fat (white and brown)_subscapula,mouse_subscapula_20.png,hole_filling,5.6591000175103545
+mouse fat (white and brown)_subscapula,mouse_subscapula_20.png,small_object_removal,2.8313000220805407
+mouse fat (white and brown)_subscapula,mouse_subscapula_20.png,measurements,2.0182000007480383
+mouse femur,mouse_femur_04.png,enhancement,4.132100031711161
+mouse femur,mouse_femur_04.png,filtering,24.343100027181208
+mouse femur,mouse_femur_04.png,sharpening,3.8059999933466315
+mouse femur,mouse_femur_04.png,thresholding,0.3493999829515815
+mouse femur,mouse_femur_04.png,morphology,0.3358999965712428
+mouse femur,mouse_femur_04.png,hole_filling,5.34249993506819
+mouse femur,mouse_femur_04.png,small_object_removal,3.4847999922931194
+mouse femur,mouse_femur_04.png,measurements,2.4941000156104565
+mouse femur,mouse_femur_03.png,enhancement,3.5873999586328864
+mouse femur,mouse_femur_03.png,filtering,22.287199972197413
+mouse femur,mouse_femur_03.png,sharpening,4.017499973997474
+mouse femur,mouse_femur_03.png,thresholding,0.3469000803306699
+mouse femur,mouse_femur_03.png,morphology,0.34659996163100004
+mouse femur,mouse_femur_03.png,hole_filling,5.234499927610159
+mouse femur,mouse_femur_03.png,small_object_removal,3.1609999714419246
+mouse femur,mouse_femur_03.png,measurements,1.8727000569924712
+mouse heart,mouse_heart_08.png,enhancement,3.043700009584427
+mouse heart,mouse_heart_08.png,filtering,24.673499981872737
+mouse heart,mouse_heart_08.png,sharpening,4.2480999836698174
+mouse heart,mouse_heart_08.png,thresholding,0.36619999445974827
+mouse heart,mouse_heart_08.png,morphology,0.3405999159440398
+mouse heart,mouse_heart_08.png,hole_filling,5.212599993683398
+mouse heart,mouse_heart_08.png,small_object_removal,2.751599997282028
+mouse heart,mouse_heart_08.png,measurements,1.9434000132605433
+mouse heart,mouse_heart_05.png,enhancement,3.152799909003079
+mouse heart,mouse_heart_05.png,filtering,23.35919998586178
+mouse heart,mouse_heart_05.png,sharpening,3.6591000389307737
+mouse heart,mouse_heart_05.png,thresholding,0.3510999958962202
+mouse heart,mouse_heart_05.png,morphology,0.3372000064700842
+mouse heart,mouse_heart_05.png,hole_filling,4.940000013448298
+mouse heart,mouse_heart_05.png,small_object_removal,2.4176998995244503
+mouse heart,mouse_heart_05.png,measurements,1.4479000819846988
+mouse heart,mouse_heart_09.png,enhancement,3.110600053332746
+mouse heart,mouse_heart_09.png,filtering,23.558299988508224
+mouse heart,mouse_heart_09.png,sharpening,4.1386999655514956
+mouse heart,mouse_heart_09.png,thresholding,0.3429000498726964
+mouse heart,mouse_heart_09.png,morphology,0.3389000194147229
+mouse heart,mouse_heart_09.png,hole_filling,5.129300057888031
+mouse heart,mouse_heart_09.png,small_object_removal,2.4790000170469284
+mouse heart,mouse_heart_09.png,measurements,1.4822999946773052
+mouse heart,mouse_heart_21.png,enhancement,3.5906999837607145
+mouse heart,mouse_heart_21.png,filtering,23.37840001564473
+mouse heart,mouse_heart_21.png,sharpening,4.038000013679266
+mouse heart,mouse_heart_21.png,thresholding,0.3719000378623605
+mouse heart,mouse_heart_21.png,morphology,0.5073000211268663
+mouse heart,mouse_heart_21.png,hole_filling,6.015000049956143
+mouse heart,mouse_heart_21.png,small_object_removal,2.661600010469556
+mouse heart,mouse_heart_21.png,measurements,1.6078000189736485
+mouse heart,mouse_heart_10.png,enhancement,3.531399997882545
+mouse heart,mouse_heart_10.png,filtering,21.325500099919736
+mouse heart,mouse_heart_10.png,sharpening,4.863800015300512
+mouse heart,mouse_heart_10.png,thresholding,0.49769994802773
+mouse heart,mouse_heart_10.png,morphology,0.4422999918460846
+mouse heart,mouse_heart_10.png,hole_filling,5.1692998968064785
+mouse heart,mouse_heart_10.png,small_object_removal,2.774299937300384
+mouse heart,mouse_heart_10.png,measurements,1.6029999824240804
+mouse heart,mouse_heart_15.png,enhancement,3.720700042322278
+mouse heart,mouse_heart_15.png,filtering,21.809899946674705
+mouse heart,mouse_heart_15.png,sharpening,3.777400008402765
+mouse heart,mouse_heart_15.png,thresholding,0.33650000113993883
+mouse heart,mouse_heart_15.png,morphology,0.33249997068196535
+mouse heart,mouse_heart_15.png,hole_filling,5.262300022877753
+mouse heart,mouse_heart_15.png,small_object_removal,3.2410999992862344
+mouse heart,mouse_heart_15.png,measurements,1.6026999801397324
+mouse heart,mouse_heart_27.png,enhancement,3.0944999307394028
+mouse heart,mouse_heart_27.png,filtering,24.728800053708255
+mouse heart,mouse_heart_27.png,sharpening,4.550900077447295
+mouse heart,mouse_heart_27.png,thresholding,0.3570000408217311
+mouse heart,mouse_heart_27.png,morphology,0.332699972204864
+mouse heart,mouse_heart_27.png,hole_filling,5.159200052730739
+mouse heart,mouse_heart_27.png,small_object_removal,3.0670000705868006
+mouse heart,mouse_heart_27.png,measurements,1.7573999939486384
+mouse heart,mouse_heart_13.png,enhancement,3.391800099052489
+mouse heart,mouse_heart_13.png,filtering,24.06170009635389
+mouse heart,mouse_heart_13.png,sharpening,4.3620000360533595
+mouse heart,mouse_heart_13.png,thresholding,0.3421999281272292
+mouse heart,mouse_heart_13.png,morphology,0.33219996839761734
+mouse heart,mouse_heart_13.png,hole_filling,5.0073000602424145
+mouse heart,mouse_heart_13.png,small_object_removal,2.421500044874847
+mouse heart,mouse_heart_13.png,measurements,1.8340999959036708
+mouse kidney,mouse_kidney_28.png,enhancement,3.714099992066622
+mouse kidney,mouse_kidney_28.png,filtering,24.605399928987026
+mouse kidney,mouse_kidney_28.png,sharpening,4.732700064778328
+mouse kidney,mouse_kidney_28.png,thresholding,0.36669999826699495
+mouse kidney,mouse_kidney_28.png,morphology,0.3271999303251505
+mouse kidney,mouse_kidney_28.png,hole_filling,5.039999959990382
+mouse kidney,mouse_kidney_28.png,small_object_removal,2.490999992005527
+mouse kidney,mouse_kidney_28.png,measurements,1.95419997908175
+mouse kidney,mouse_kidney_30.png,enhancement,3.150500007905066
+mouse kidney,mouse_kidney_30.png,filtering,22.706800024025142
+mouse kidney,mouse_kidney_30.png,sharpening,4.676599986851215
+mouse kidney,mouse_kidney_30.png,thresholding,0.34959998447448015
+mouse kidney,mouse_kidney_30.png,morphology,0.4292000085115433
+mouse kidney,mouse_kidney_30.png,hole_filling,5.295600043609738
+mouse kidney,mouse_kidney_30.png,small_object_removal,2.6274999836459756
+mouse kidney,mouse_kidney_30.png,measurements,1.600799965672195
+mouse kidney,mouse_kidney_19.png,enhancement,3.3048999030143023
+mouse kidney,mouse_kidney_19.png,filtering,24.725800030864775
+mouse kidney,mouse_kidney_19.png,sharpening,3.675099927932024
+mouse kidney,mouse_kidney_19.png,thresholding,0.3496999852359295
+mouse kidney,mouse_kidney_19.png,morphology,0.32460002694278955
+mouse kidney,mouse_kidney_19.png,hole_filling,5.211699986830354
+mouse kidney,mouse_kidney_19.png,small_object_removal,2.6883999817073345
+mouse kidney,mouse_kidney_19.png,measurements,1.9253999926149845
+mouse kidney,mouse_kidney_05.png,enhancement,3.4833999816328287
+mouse kidney,mouse_kidney_05.png,filtering,22.20630005467683
+mouse kidney,mouse_kidney_05.png,sharpening,4.26399998832494
+mouse kidney,mouse_kidney_05.png,thresholding,0.3429000498726964
+mouse kidney,mouse_kidney_05.png,morphology,0.33080007415264845
+mouse kidney,mouse_kidney_05.png,hole_filling,4.99320006929338
+mouse kidney,mouse_kidney_05.png,small_object_removal,2.471099956892431
+mouse kidney,mouse_kidney_05.png,measurements,1.5650000423192978
+mouse kidney,mouse_kidney_33.png,enhancement,3.0822999542579055
+mouse kidney,mouse_kidney_33.png,filtering,22.314900066703558
+mouse kidney,mouse_kidney_33.png,sharpening,4.677099990658462
+mouse kidney,mouse_kidney_33.png,thresholding,0.5172999808564782
+mouse kidney,mouse_kidney_33.png,morphology,0.466100056655705
+mouse kidney,mouse_kidney_33.png,hole_filling,5.162700079381466
+mouse kidney,mouse_kidney_33.png,small_object_removal,3.2912999158725142
+mouse kidney,mouse_kidney_33.png,measurements,1.550900051370263
+mouse kidney,mouse_kidney_01.png,enhancement,3.337399917654693
+mouse kidney,mouse_kidney_01.png,filtering,23.21410004515201
+mouse kidney,mouse_kidney_01.png,sharpening,5.004000035114586
+mouse kidney,mouse_kidney_01.png,thresholding,0.4632999189198017
+mouse kidney,mouse_kidney_01.png,morphology,0.38049998693168163
+mouse kidney,mouse_kidney_01.png,hole_filling,5.867399973794818
+mouse kidney,mouse_kidney_01.png,small_object_removal,2.5388000067323446
+mouse kidney,mouse_kidney_01.png,measurements,1.7005999106913805
+mouse kidney,mouse_kidney_08.png,enhancement,3.7820000434294343
+mouse kidney,mouse_kidney_08.png,filtering,22.317899973131716
+mouse kidney,mouse_kidney_08.png,sharpening,5.7873999467119575
+mouse kidney,mouse_kidney_08.png,thresholding,0.5261999322101474
+mouse kidney,mouse_kidney_08.png,morphology,0.3535998985171318
+mouse kidney,mouse_kidney_08.png,hole_filling,5.470499978400767
+mouse kidney,mouse_kidney_08.png,small_object_removal,2.687899977900088
+mouse kidney,mouse_kidney_08.png,measurements,1.7443000106140971
+mouse kidney,mouse_kidney_12.png,enhancement,3.5599999828264117
+mouse kidney,mouse_kidney_12.png,filtering,22.822999977506697
+mouse kidney,mouse_kidney_12.png,sharpening,4.852700047194958
+mouse kidney,mouse_kidney_12.png,thresholding,0.45240006875246763
+mouse kidney,mouse_kidney_12.png,morphology,0.9237999329343438
+mouse kidney,mouse_kidney_12.png,hole_filling,5.14849997125566
+mouse kidney,mouse_kidney_12.png,small_object_removal,2.507299999706447
+mouse kidney,mouse_kidney_12.png,measurements,1.4646999770775437
+mouse kidney,mouse_kidney_21.png,enhancement,6.472300039604306
+mouse kidney,mouse_kidney_21.png,filtering,23.2817999785766
+mouse kidney,mouse_kidney_21.png,sharpening,5.8302999241277575
+mouse kidney,mouse_kidney_21.png,thresholding,0.4901000065729022
+mouse kidney,mouse_kidney_21.png,morphology,0.44950004667043686
+mouse kidney,mouse_kidney_21.png,hole_filling,5.029899999499321
+mouse kidney,mouse_kidney_21.png,small_object_removal,2.5162999518215656
+mouse kidney,mouse_kidney_21.png,measurements,2.353199990466237
+mouse kidney,mouse_kidney_26.png,enhancement,4.171899985522032
+mouse kidney,mouse_kidney_26.png,filtering,21.950299968011677
+mouse kidney,mouse_kidney_26.png,sharpening,4.026499926112592
+mouse kidney,mouse_kidney_26.png,thresholding,0.41740003507584333
+mouse kidney,mouse_kidney_26.png,morphology,0.5856000352650881
+mouse kidney,mouse_kidney_26.png,hole_filling,5.081100040115416
+mouse kidney,mouse_kidney_26.png,small_object_removal,2.610699972137809
+mouse kidney,mouse_kidney_26.png,measurements,1.7455000197514892
+mouse kidney,mouse_kidney_24.png,enhancement,4.017299972474575
+mouse kidney,mouse_kidney_24.png,filtering,25.996699929237366
+mouse kidney,mouse_kidney_24.png,sharpening,4.076899960637093
+mouse kidney,mouse_kidney_24.png,thresholding,0.6202999502420425
+mouse kidney,mouse_kidney_24.png,morphology,0.8188000647351146
+mouse kidney,mouse_kidney_24.png,hole_filling,5.877999938093126
+mouse kidney,mouse_kidney_24.png,small_object_removal,2.445500111207366
+mouse kidney,mouse_kidney_24.png,measurements,1.4488999731838703
+mouse kidney,mouse_kidney_11.png,enhancement,4.4804000062868
+mouse kidney,mouse_kidney_11.png,filtering,24.77209991775453
+mouse kidney,mouse_kidney_11.png,sharpening,4.918299964629114
+mouse kidney,mouse_kidney_11.png,thresholding,0.7828000234439969
+mouse kidney,mouse_kidney_11.png,morphology,0.4712999798357487
+mouse kidney,mouse_kidney_11.png,hole_filling,6.530700018629432
+mouse kidney,mouse_kidney_11.png,small_object_removal,2.617000020109117
+mouse kidney,mouse_kidney_11.png,measurements,1.5035999240353703
+mouse liver,mouse_liver_06.png,enhancement,4.243800067342818
+mouse liver,mouse_liver_06.png,filtering,23.049599956721067
+mouse liver,mouse_liver_06.png,sharpening,4.264999995939434
+mouse liver,mouse_liver_06.png,thresholding,0.4116999916732311
+mouse liver,mouse_liver_06.png,morphology,0.5313000874593854
+mouse liver,mouse_liver_06.png,hole_filling,5.818700068630278
+mouse liver,mouse_liver_06.png,small_object_removal,3.0215999577194452
+mouse liver,mouse_liver_06.png,measurements,1.8212000140920281
+mouse liver,mouse_liver_27.png,enhancement,3.399999928660691
+mouse liver,mouse_liver_27.png,filtering,24.74279992748052
+mouse liver,mouse_liver_27.png,sharpening,4.262399976141751
+mouse liver,mouse_liver_27.png,thresholding,0.3784999717026949
+mouse liver,mouse_liver_27.png,morphology,0.48289995174854994
+mouse liver,mouse_liver_27.png,hole_filling,5.290700006298721
+mouse liver,mouse_liver_27.png,small_object_removal,3.7136999890208244
+mouse liver,mouse_liver_27.png,measurements,1.9301999127492309
+mouse liver,mouse_liver_19.png,enhancement,2.9600999550893903
+mouse liver,mouse_liver_19.png,filtering,24.629899999126792
+mouse liver,mouse_liver_19.png,sharpening,4.077899968251586
+mouse liver,mouse_liver_19.png,thresholding,0.340400030836463
+mouse liver,mouse_liver_19.png,morphology,0.32789993565529585
+mouse liver,mouse_liver_19.png,hole_filling,5.090299993753433
+mouse liver,mouse_liver_19.png,small_object_removal,3.7941000191494823
+mouse liver,mouse_liver_19.png,measurements,2.938500023446977
+mouse liver,mouse_liver_16.png,enhancement,3.1913999700918794
+mouse liver,mouse_liver_16.png,filtering,25.192299974150956
+mouse liver,mouse_liver_16.png,sharpening,3.902000025846064
+mouse liver,mouse_liver_16.png,thresholding,0.3453000681474805
+mouse liver,mouse_liver_16.png,morphology,0.3557999152690172
+mouse liver,mouse_liver_16.png,hole_filling,5.193599965423346
+mouse liver,mouse_liver_16.png,small_object_removal,2.5560000212863088
+mouse liver,mouse_liver_16.png,measurements,1.9197999499738216
+mouse liver,mouse_liver_28.png,enhancement,3.146399976685643
+mouse liver,mouse_liver_28.png,filtering,24.92680004797876
+mouse liver,mouse_liver_28.png,sharpening,3.7103999638929963
+mouse liver,mouse_liver_28.png,thresholding,0.344799947924912
+mouse liver,mouse_liver_28.png,morphology,0.5219000158831477
+mouse liver,mouse_liver_28.png,hole_filling,5.130499950610101
+mouse liver,mouse_liver_28.png,small_object_removal,2.5954999728128314
+mouse liver,mouse_liver_28.png,measurements,1.7549999756738544
+mouse liver,mouse_liver_12.png,enhancement,3.38860007468611
+mouse liver,mouse_liver_12.png,filtering,23.589099990203977
+mouse liver,mouse_liver_12.png,sharpening,4.059200058691204
+mouse liver,mouse_liver_12.png,thresholding,0.3522000042721629
+mouse liver,mouse_liver_12.png,morphology,0.34509995020926
+mouse liver,mouse_liver_12.png,hole_filling,5.469099967740476
+mouse liver,mouse_liver_12.png,small_object_removal,2.586200018413365
+mouse liver,mouse_liver_12.png,measurements,1.8207000102847815
+mouse liver,mouse_liver_17.png,enhancement,3.578099887818098
+mouse liver,mouse_liver_17.png,filtering,27.77110005263239
+mouse liver,mouse_liver_17.png,sharpening,4.4689999194815755
+mouse liver,mouse_liver_17.png,thresholding,0.3770999610424042
+mouse liver,mouse_liver_17.png,morphology,0.6176000460982323
+mouse liver,mouse_liver_17.png,hole_filling,4.917200072668493
+mouse liver,mouse_liver_17.png,small_object_removal,2.727600047364831
+mouse liver,mouse_liver_17.png,measurements,1.7181000439450145
+mouse liver,mouse_liver_02.png,enhancement,3.6022000713273883
+mouse liver,mouse_liver_02.png,filtering,26.386499986983836
+mouse liver,mouse_liver_02.png,sharpening,4.135900060646236
+mouse liver,mouse_liver_02.png,thresholding,0.41530001908540726
+mouse liver,mouse_liver_02.png,morphology,0.5116000538691878
+mouse liver,mouse_liver_02.png,hole_filling,5.205300054512918
+mouse liver,mouse_liver_02.png,small_object_removal,2.8046000516042113
+mouse liver,mouse_liver_02.png,measurements,1.9753999076783657
+mouse liver,mouse_liver_10.png,enhancement,3.6052000941708684
+mouse liver,mouse_liver_10.png,filtering,25.616600061766803
+mouse liver,mouse_liver_10.png,sharpening,4.069400019943714
+mouse liver,mouse_liver_10.png,thresholding,0.4770000232383609
+mouse liver,mouse_liver_10.png,morphology,0.37480005994439125
+mouse liver,mouse_liver_10.png,hole_filling,5.379799986258149
+mouse liver,mouse_liver_10.png,small_object_removal,2.5307999458163977
+mouse liver,mouse_liver_10.png,measurements,1.6207000007852912
+mouse liver,mouse_liver_33.png,enhancement,4.1655999375507236
+mouse liver,mouse_liver_33.png,filtering,24.101700051687658
+mouse liver,mouse_liver_33.png,sharpening,4.224900039844215
+mouse liver,mouse_liver_33.png,thresholding,0.35200000274926424
+mouse liver,mouse_liver_33.png,morphology,0.3296999493613839
+mouse liver,mouse_liver_33.png,hole_filling,5.236099939793348
+mouse liver,mouse_liver_33.png,small_object_removal,2.520600100979209
+mouse liver,mouse_liver_33.png,measurements,1.5551000833511353
+mouse liver,mouse_liver_31.png,enhancement,3.439699998125434
+mouse liver,mouse_liver_31.png,filtering,23.137800046242774
+mouse liver,mouse_liver_31.png,sharpening,5.877300049178302
+mouse liver,mouse_liver_31.png,thresholding,0.41800003964453936
+mouse liver,mouse_liver_31.png,morphology,0.34170004073530436
+mouse liver,mouse_liver_31.png,hole_filling,6.895600003190339
+mouse liver,mouse_liver_31.png,small_object_removal,2.8035000432282686
+mouse liver,mouse_liver_31.png,measurements,1.7981999553740025
+mouse muscle_tibia,mouse_muscle_tibia_18.png,enhancement,3.262899932451546
+mouse muscle_tibia,mouse_muscle_tibia_18.png,filtering,23.835800006054342
+mouse muscle_tibia,mouse_muscle_tibia_18.png,sharpening,5.086099961772561
+mouse muscle_tibia,mouse_muscle_tibia_18.png,thresholding,0.5038999952375889
+mouse muscle_tibia,mouse_muscle_tibia_18.png,morphology,0.3331999760121107
+mouse muscle_tibia,mouse_muscle_tibia_18.png,hole_filling,5.2689999574795365
+mouse muscle_tibia,mouse_muscle_tibia_18.png,small_object_removal,2.608100068755448
+mouse muscle_tibia,mouse_muscle_tibia_18.png,measurements,2.037900034338236
+mouse muscle_tibia,mouse_muscle_tibia_08.png,enhancement,4.749799962155521
+mouse muscle_tibia,mouse_muscle_tibia_08.png,filtering,24.682800052687526
+mouse muscle_tibia,mouse_muscle_tibia_08.png,sharpening,5.526000051759183
+mouse muscle_tibia,mouse_muscle_tibia_08.png,thresholding,0.3921000752598047
+mouse muscle_tibia,mouse_muscle_tibia_08.png,morphology,0.33629999961704016
+mouse muscle_tibia,mouse_muscle_tibia_08.png,hole_filling,5.227800109423697
+mouse muscle_tibia,mouse_muscle_tibia_08.png,small_object_removal,2.6688999496400356
+mouse muscle_tibia,mouse_muscle_tibia_08.png,measurements,1.7632000381127
+mouse muscle_tibia,mouse_muscle_tibia_03.png,enhancement,4.054800025187433
+mouse muscle_tibia,mouse_muscle_tibia_03.png,filtering,23.965700063854456
+mouse muscle_tibia,mouse_muscle_tibia_03.png,sharpening,4.452100023627281
+mouse muscle_tibia,mouse_muscle_tibia_03.png,thresholding,0.5570999346673489
+mouse muscle_tibia,mouse_muscle_tibia_03.png,morphology,0.40369993075728416
+mouse muscle_tibia,mouse_muscle_tibia_03.png,hole_filling,6.54880004003644
+mouse muscle_tibia,mouse_muscle_tibia_03.png,small_object_removal,2.678500022739172
+mouse muscle_tibia,mouse_muscle_tibia_03.png,measurements,1.5708999708294868
+mouse muscle_tibia,mouse_muscle_tibia_26.png,enhancement,4.5174999395385385
+mouse muscle_tibia,mouse_muscle_tibia_26.png,filtering,25.718100019730628
+mouse muscle_tibia,mouse_muscle_tibia_26.png,sharpening,5.206899950280786
+mouse muscle_tibia,mouse_muscle_tibia_26.png,thresholding,0.38629991468042135
+mouse muscle_tibia,mouse_muscle_tibia_26.png,morphology,0.3541999030858278
+mouse muscle_tibia,mouse_muscle_tibia_26.png,hole_filling,5.009999964386225
+mouse muscle_tibia,mouse_muscle_tibia_26.png,small_object_removal,2.562899957410991
+mouse muscle_tibia,mouse_muscle_tibia_26.png,measurements,1.5438999980688095
+mouse muscle_tibia,mouse_muscle_tibia_04.png,enhancement,7.966000004671514
+mouse muscle_tibia,mouse_muscle_tibia_04.png,filtering,27.771600056439638
+mouse muscle_tibia,mouse_muscle_tibia_04.png,sharpening,5.4623999167233706
+mouse muscle_tibia,mouse_muscle_tibia_04.png,thresholding,0.3773999633267522
+mouse muscle_tibia,mouse_muscle_tibia_04.png,morphology,0.3787999739870429
+mouse muscle_tibia,mouse_muscle_tibia_04.png,hole_filling,5.20650006365031
+mouse muscle_tibia,mouse_muscle_tibia_04.png,small_object_removal,2.940499922260642
+mouse muscle_tibia,mouse_muscle_tibia_04.png,measurements,1.7408999847248197
+mouse muscle_tibia,mouse_muscle_tibia_23.png,enhancement,3.0667000683024526
+mouse muscle_tibia,mouse_muscle_tibia_23.png,filtering,23.117200005799532
+mouse muscle_tibia,mouse_muscle_tibia_23.png,sharpening,4.154499969445169
+mouse muscle_tibia,mouse_muscle_tibia_23.png,thresholding,0.4600000102072954
+mouse muscle_tibia,mouse_muscle_tibia_23.png,morphology,0.42529997881501913
+mouse muscle_tibia,mouse_muscle_tibia_23.png,hole_filling,4.882699926383793
+mouse muscle_tibia,mouse_muscle_tibia_23.png,small_object_removal,2.295499900355935
+mouse muscle_tibia,mouse_muscle_tibia_23.png,measurements,1.5084000770002604
+mouse muscle_tibia,mouse_muscle_tibia_09.png,enhancement,3.8494999753311276
+mouse muscle_tibia,mouse_muscle_tibia_09.png,filtering,21.59589994698763
+mouse muscle_tibia,mouse_muscle_tibia_09.png,sharpening,3.780999919399619
+mouse muscle_tibia,mouse_muscle_tibia_09.png,thresholding,0.532899983227253
+mouse muscle_tibia,mouse_muscle_tibia_09.png,morphology,0.4759000148624182
+mouse muscle_tibia,mouse_muscle_tibia_09.png,hole_filling,6.126499967649579
+mouse muscle_tibia,mouse_muscle_tibia_09.png,small_object_removal,2.8158999048173428
+mouse muscle_tibia,mouse_muscle_tibia_09.png,measurements,1.5798000385984778
+mouse muscle_tibia,mouse_muscle_tibia_12.png,enhancement,3.8373999996110797
+mouse muscle_tibia,mouse_muscle_tibia_12.png,filtering,25.321800028905272
+mouse muscle_tibia,mouse_muscle_tibia_12.png,sharpening,3.9343000389635563
+mouse muscle_tibia,mouse_muscle_tibia_12.png,thresholding,0.38790004327893257
+mouse muscle_tibia,mouse_muscle_tibia_12.png,morphology,0.5472000921145082
+mouse muscle_tibia,mouse_muscle_tibia_12.png,hole_filling,6.0452999314293265
+mouse muscle_tibia,mouse_muscle_tibia_12.png,small_object_removal,2.459299983456731
+mouse muscle_tibia,mouse_muscle_tibia_12.png,measurements,1.624200027436018
+mouse spleen,mouse_spleen_04.png,enhancement,3.9094999665394425
+mouse spleen,mouse_spleen_04.png,filtering,24.152599973604083
+mouse spleen,mouse_spleen_04.png,sharpening,4.042799933813512
+mouse spleen,mouse_spleen_04.png,thresholding,0.4602000117301941
+mouse spleen,mouse_spleen_04.png,morphology,0.43270003516227007
+mouse spleen,mouse_spleen_04.png,hole_filling,5.211399984546006
+mouse spleen,mouse_spleen_04.png,small_object_removal,3.4673999762162566
+mouse spleen,mouse_spleen_04.png,measurements,2.6758998865261674
+mouse spleen,mouse_spleen_05.png,enhancement,3.1017999863252044
+mouse spleen,mouse_spleen_05.png,filtering,23.896300001069903
+mouse spleen,mouse_spleen_05.png,sharpening,3.9317000191658735
+mouse spleen,mouse_spleen_05.png,thresholding,0.4191999323666096
+mouse spleen,mouse_spleen_05.png,morphology,0.42420008685439825
+mouse spleen,mouse_spleen_05.png,hole_filling,5.000699893571436
+mouse spleen,mouse_spleen_05.png,small_object_removal,4.185100086033344
+mouse spleen,mouse_spleen_05.png,measurements,2.5918000610545278
+mouse thymus,mouse_thymus_03.png,enhancement,3.196900011971593
+mouse thymus,mouse_thymus_03.png,filtering,25.76799993403256
+mouse thymus,mouse_thymus_03.png,sharpening,3.5465999972075224
+mouse thymus,mouse_thymus_03.png,thresholding,0.3424999304115772
+mouse thymus,mouse_thymus_03.png,morphology,0.3445999464020133
+mouse thymus,mouse_thymus_03.png,hole_filling,4.928100039251149
+mouse thymus,mouse_thymus_03.png,small_object_removal,2.920099999755621
+mouse thymus,mouse_thymus_03.png,measurements,3.1777999829500914
+mouse thymus,mouse_thymus_05.png,enhancement,3.0069000786170363
+mouse thymus,mouse_thymus_05.png,filtering,22.930000093765557
+mouse thymus,mouse_thymus_05.png,sharpening,3.7306000012904406
+mouse thymus,mouse_thymus_05.png,thresholding,0.340700033120811
+mouse thymus,mouse_thymus_05.png,morphology,0.32849994022399187
+mouse thymus,mouse_thymus_05.png,hole_filling,5.1021999679505825
+mouse thymus,mouse_thymus_05.png,small_object_removal,2.684699953533709
+mouse thymus,mouse_thymus_05.png,measurements,2.640899969264865
