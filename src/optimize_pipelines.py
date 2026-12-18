@@ -184,7 +184,7 @@ def run_candidate(gray, name, config, timings=None):
         "thresholding",
         apply_threshold,
         sharpened,
-        "adaptive_mean",
+        config.get("threshold", "adaptive_mean"),
         block_size=config["block"],
         offset=config["offset"]
     )
@@ -218,14 +218,15 @@ def run_candidate(gray, name, config, timings=None):
 
     stages["morphology"] = mask.copy()
 
-    # Hole filling
+     # Configurable hole filling
 
-    mask = timed_stage(
-        timings,
-        "hole_filling",
-        ndi.binary_fill_holes,
-        mask
-    )
+    if config.get("fill_holes", True):
+        mask = timed_stage(
+            timings,
+            "hole_filling",
+            ndi.binary_fill_holes,
+            mask
+        )
 
     stages["filled"] = mask.copy()
 
