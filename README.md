@@ -576,3 +576,9 @@ by each team member.
 
 ## Supplemental mandatory evaluation
 Run `python -m src.complete_test_evidence` with the original dataset and instance labels available. This exports held-out baseline comparisons and per-image/component measurement tables without overwriting official results. See `docs/final_requirements_audit.md` for verification status.
+
+## Final Deliverables
+
+- [Final Technical Report](report/NuInsSeg_Final_Report.pdf)
+- [Final Presentation](report/NUCLEUS_Final_Presentation.pptx)
+- [Live Research Studio](https://nucleus-vision.streamlit.app)
