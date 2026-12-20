@@ -442,3 +442,7 @@ executing and validating their actual contributions.
 
 Contribution records must reflect work genuinely performed
 by each team member.
+
+
+## Supplemental mandatory evaluation
+Run `python -m src.complete_test_evidence` with the original dataset and instance labels available. This exports held-out baseline comparisons and per-image/component measurement tables without overwriting official results. See `docs/final_requirements_audit.md` for verification status.

@@ -536,15 +536,12 @@ and intermediate processing results.
 All optimization results were calculated on the
 463-image development set.
 
-The held-out test set contains 202 images and remains
-reserved for final evaluation.
+The held-out test set contains 202 images and was evaluated after freezing Pipeline C; see PHASE_4.md.
 
 The current system performs binary segmentation and
 connected-component measurement.
 
-Instance-level segmentation accuracy, final ablation
-studies and Google Colab runtime verification remain
-pending.
+Final ablation studies and Colab runtime verification are complete (see PHASE_4.md). Instance-level segmentation accuracy is not claimed; connected-component counts are evaluated separately.
 
 The project is intended for educational use and is not
 a clinical diagnostic system.
