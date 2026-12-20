@@ -13,6 +13,8 @@ def main():
     parser.add_argument('--root', type=Path, default=Path(__file__).parent/'raw')
     args = parser.parse_args()
     root = args.root.resolve()
+    if root.exists() and any(root.iterdir()):
+        raise FileExistsError(f"Choose an empty download directory: {root}")
     root.mkdir(parents=True, exist_ok=True)
     with urlopen('https://zenodo.org/api/records/10518968', timeout=60) as response:
         record = json.load(response)

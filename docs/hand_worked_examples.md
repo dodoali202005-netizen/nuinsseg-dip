@@ -18,7 +18,7 @@ The objectives are:
 - Document numerical rounding and border handling.
 - Improve reproducibility and explainability.
 
-All 77 automated test cases passed successfully.
+All historical Phase 3 tests passed; see Section 36 for the complete updated suite and traceability matrix.
 
 ---
 
@@ -1061,133 +1061,23 @@ Numerical tolerances:
 
 ---
 
-## 30. Automated Validation Results
+## 30. Historical validation
 
-Command:
+Phase 3 initially reported 77 tests and later 185 tests. Phase 4 added three test-evidence checks and 17 traceability cases. The current suite passed 205 tests on Windows and in the independent archive review.
 
-    python -m pytest tests -v
+## 31. Development experiment summary
 
-Observed result:
+The 463-image development set was used for selection. The historical Phase 3 log contained 286 runs; the current log contains 311 runs. Optimized A/B/C mean IoU values are 0.395284, 0.405629 and 0.418696. The separate stagewise reference (0.444619) is not optimized C.
 
-    77 passed in 1.43 seconds
+## 32. Final selection and evaluation
 
-Extended validation command:
+Pipeline C was frozen before evaluating 202 held-out images. Test mean IoU is 0.410177 and Dice is 0.561410. See PHASE_4.md. No test-set tuning was performed.
 
-    python -m pytest tests/test_numpy_validation.py -v
+## 33. Scope of numerical validation
 
-Observed result:
+The tests establish agreement for the tested inputs and conventions, not exhaustive correctness for every input. Individual ownership requires contributor confirmation.
 
-    65 passed in 0.62 seconds
-
-| Test suite | Passed | Failed |
-|------------|--------|--------|
-| Original tests | 12 | 0 |
-| Extended tests | 65 | 0 |
-| Total | 77 | 0 |
-
-These results verify the tested cases.
-
-They do not constitute exhaustive verification
-of all possible inputs or parameter combinations.
-
----
-
-## 31. Development Experiment Summary
-
-Development images: 463
-
-Experiment configurations evaluated: 143
-
-Total image evaluations: 66,209
-
-Original baseline Mean IoU: approximately 0.3496
-
-Best development configuration:
-
-- Log transformation
-- Ideal low-pass filter, D0 = 60
-- Sobel sharpening, strength = 1.0
-- Otsu thresholding
-- Erosion, 5x5 elliptical kernel
-
-Best development Mean IoU:
-
-    0.4446193479999384
-
-Best development Mean Dice:
-
-    0.5757072834407148
-
-These are development-set results.
-
-The held-out test set is not used for
-parameter selection.
-
----
-
-## 32. Conclusion
-
-The hand-worked examples demonstrate the
-mathematical foundations of the implemented
-classical image processing operations.
-
-The automated tests provide evidence of
-agreement with reference implementations
-under the tested conditions.
-
-All 77 existing and extended test cases
-passed successfully.
-
-Further work includes documenting member
-ownership, verifying work-package coverage,
-generating visual evidence, and finalizing
-the three candidate pipelines.
-## 30. Automated Validation Results
-
-Command:
-
-    python -m pytest tests -q
-
-Observed result:
-
-    185 passed in 1.16 seconds
-
-| Test suite | Passed |
-|---|---:|
-| Original tests | 12 |
-| NumPy validation | 65 |
-| Count metrics | 13 |
-| Spatial-frequency equivalence | 14 |
-| Point and line detection | 10 |
-| Edge linking | 16 |
-| Resolution and gray levels | 27 |
-| Pipeline timing | 22 |
-| Log transformation | 6 |
-| Total | 185 |
-
-All automated tests passed successfully under the tested conditions.
-
-## 31. Development Experiment Summary
-
-- Development images: 463.
-- Held-out test images: 202.
-- Logged experiment runs: 286.
-- Logged image evaluations: 132,418, including repeated runs.
-
-| Method | Mean IoU |
-|---|---:|
-| Fixed threshold baseline | 0.16648 |
-| Otsu baseline | 0.34962 |
-| Optimized Pipeline A | 0.395284 |
-| Optimized Pipeline B | 0.405629 |
-| Optimized Pipeline C | 0.418696 |
-| Separate stagewise reference | 0.444619 |
-
-The separate stagewise reference is not the same as optimized Pipeline C.
-
-Final configuration selection remains reserved for Phase 4.
-
-## 32. Additional Hand-Worked Examples
+## 34. Additional Hand-Worked Examples (Frequency Correlation, Measurements, and Phase 3 Ops)
 
 ### Point Detection
 
@@ -1315,14 +1205,86 @@ Assume predicted count = 5.
 
 The prediction overestimates the number of instances by two.
 
-## 33. Conclusion
+## 35. Frequency-Domain Correlation and Connected-Component Measurements
 
-The repository includes mathematical examples, automated numerical validation, reference-library comparisons, and reproducible development experiments.
+### Frequency-Domain Correlation (`frequency_correlate`)
 
-All 185 automated tests passed.
+Source: `src/frequency.py::frequency_correlate`
 
-The three integrated pipelines are operational.
+Input 5×5 image (`np.arange(25)`):
 
-The held-out test set remains reserved for Phase 4.
+```
+ 0  1  2  3  4
+ 5  6  7  8  9
+10 11 12 13 14
+15 16 17 18 19
+20 21 22 23 24
+```
 
-Individual implementation ownership and genuine team contributions must be documented separately.
+Kernel: 3×3 mean (`1/9`), reflect-101 padding, kernel flipped for correlation via linear FFT convolution (`fft_shape = (padded_h + kh - 1, padded_w + kw - 1)`), valid crop `[kh-1 : kh-1+h, kw-1 : kw-1+w]`.
+
+- Center `[2, 2]`: `(6+7+8+11+12+13+16+17+18) / 9 = 108 / 9 = 12.0`
+- Top-left `[0, 0]` (reflect-101 neighborhood `[[6,5,6],[1,0,1],[6,5,6]]`): `(6+5+6+1+0+1+6+5+6) / 9 = 36 / 9 = 4.0`
+- Bottom-right `[4, 4]` (reflect-101 neighborhood `[[18,19,18],[23,24,23],[18,19,18]]`): `180 / 9 = 20.0`
+
+Reference: `cv2.filter2D(..., cv2.CV_64F, ..., borderType=cv2.BORDER_REFLECT_101)` (`atol=1e-9`).
+
+Validation: `tests/test_frequency_equivalence.py::test_hand_worked_example` and `tests/test_numpy_traceability.py::test_frequency_correlate_vs_opencv`.
+
+### Connected-Component Measurements (`measure`)
+
+Source: `src/morphology.py::measure`
+
+Input 4×4 boolean mask (8-connectivity, `structure=np.ones((3, 3))`):
+
+```
+1 1 0 0
+0 0 1 0
+0 0 0 0
+1 0 0 1
+```
+
+Component 1 connects `(0,0)`, `(0,1)`, and diagonally adjacent `(1,2)` -> `area = 3`, `bbox = [0, 0, 3, 2]` (exclusive max).
+Component 2 is `(3,0)` -> `area = 1`, `bbox = [0, 3, 1, 4]`.
+Component 3 is `(3,3)` -> `area = 1`, `bbox = [3, 3, 4, 4]`.
+Totals: `count = 3`, `area = 5`.
+
+Reference: `cv2.connectedComponentsWithStats(..., connectivity=8)` and `scipy.ndimage.label`.
+
+Validation: `tests/test_numpy_traceability.py::test_measure_matches_opencv_connected_components`.
+
+## 36. Operation Traceability Matrix
+
+| Operation | Source function | Border / convention | Hand-worked example | Executable test(s) | Library reference |
+|---|---|---|---|---|---|
+| Negative | `src/enhancement.py::negative` | Point-wise, `uint8 [0, 255]` | §2 | `test_numpy_validation.py::test_negative`; `test_numpy_traceability.py::test_negative_hand_example` | `cv2.bitwise_not` |
+| Gamma | `src/enhancement.py::gamma` | Point-wise, `rint` to `uint8` | §3 | `test_numpy_validation.py::test_gamma`, `test_gamma_by_hand` | `cv2.LUT` |
+| Contrast stretch | `src/enhancement.py::stretch` | Point-wise, `rint` to `uint8` | §4 | `test_numpy_validation.py::test_contrast_stretch`, `test_constant_stretch`; `test_numpy_traceability.py::test_stretch_hand_example` | `cv2.normalize` (`atol=1` tie tolerance) |
+| Histogram equalization | `src/enhancement.py::equalize` | Global CDF, `uint8 [0, 255]` | §5 | `test_stages.py::test_equalize`; `test_numpy_validation.py::test_equalization_extended`; `test_numpy_traceability.py::test_equalize_hand_example` | `cv2.equalizeHist` |
+| Log transform | `src/run_stage_comparisons.py::log_transform` | Point-wise, `c=255/ln(256)` | §6 | `test_log_transform.py` (6 tests) | `cv2.log` |
+| Mean correlation | `src/enhancement.py::correlate` | Reflect-101, `float64` | §7 | `test_stages.py::test_correlate`; `test_numpy_validation.py::test_mean_filter` | `cv2.filter2D` (`BORDER_REFLECT_101`) |
+| Gaussian correlation | `src/enhancement.py::correlate` | Reflect-101, `float64` | §8 | `test_numpy_validation.py::test_gaussian_filter`; `test_numpy_traceability.py::test_gaussian_3x3_hand_example` | `cv2.GaussianBlur`, `cv2.filter2D` |
+| Laplacian correlation | `src/enhancement.py::correlate` | Reflect-101, `float64` | §9 | `test_numpy_validation.py::test_laplacian`; `test_numpy_traceability.py::test_laplacian_3x3_hand_example` | `cv2.Laplacian` (`ksize=1`, `BORDER_REFLECT_101`) |
+| Sobel gradient | `src/segmentation.py::sobel` | Reflect-101, `float64` | §10 | `test_stages.py::test_sobel`; `test_numpy_validation.py::test_sobel_extended`, `test_sobel_constant_image` | `cv2.Sobel` (`ksize=3`, `BORDER_REFLECT_101`) |
+| Median filter | `src/restoration.py::order_filter` | Reflect-101, `uint8` | §11 | `test_stages.py::test_median`; `test_numpy_validation.py::test_median_filter`; `test_numpy_traceability.py::test_order_filters_hand_examples` | `scipy.ndimage.median_filter` (`mirror`), `cv2.medianBlur` |
+| Min filter | `src/restoration.py::order_filter` | Reflect-101, `uint8` | §12 | `test_numpy_validation.py::test_min_filter`; `test_numpy_traceability.py::test_order_filters_hand_examples` | `scipy.ndimage.minimum_filter` (`mirror`) |
+| Max filter | `src/restoration.py::order_filter` | Reflect-101, `uint8` | §13 | `test_numpy_validation.py::test_max_filter`; `test_numpy_traceability.py::test_order_filters_hand_examples` | `scipy.ndimage.maximum_filter` (`mirror`) |
+| Midpoint filter | `src/restoration.py::order_filter` | Reflect-101, `rint` to `uint8` | §14 | `test_numpy_validation.py::test_midpoint_filter`; `test_numpy_traceability.py::test_order_filters_hand_examples` | `scipy.ndimage` min/max (`mirror`) |
+| Alpha-trimmed mean | `src/restoration.py::order_filter` | Reflect-101, trim 1 low/1 high | §15 | `test_numpy_validation.py::test_alpha_trimmed_filter`; `test_numpy_traceability.py::test_order_filters_hand_examples` | `scipy.ndimage.generic_filter` (`mirror`) |
+| Fourier spectrum | `src/frequency.py::spectrum` | Unpadded periodic DFT, `float64` | §16 | `test_numpy_validation.py::test_spectrum`; `test_numpy_traceability.py::test_spectrum_hand_example` | `scipy.fft.fft2` / `fftshift` |
+| Ideal / Butterworth / Gaussian LPF | `src/frequency.py::lowpass` | Unpadded periodic DFT, `uint8` | §17–§19 | `test_numpy_validation.py::test_frequency_lowpass`, `test_frequency_constant_image`, `test_ideal_lowpass_dc_only`; `test_numpy_traceability.py::test_lowpass_butterworth_and_gaussian_hand_values` | `scipy.fft` + radial masks |
+| Frequency correlation | `src/frequency.py::frequency_correlate` | Reflect-101 linear FFT, `float64` | §35 | `test_frequency_equivalence.py` (14 tests); `test_numpy_traceability.py::test_frequency_correlate_vs_opencv` | `cv2.filter2D` (`BORDER_REFLECT_101`), `correlate` |
+| Otsu threshold | `src/segmentation.py::otsu` | Histogram 0–255, first max tie | §20 | `test_stages.py::test_otsu`; `test_numpy_validation.py::test_otsu_extended`, `test_otsu_by_hand` | `cv2.threshold` (`THRESH_OTSU`) |
+| Binary erosion / dilation | `src/morphology.py::binary_op` | Constant zero padding, `bool` | §21–§22 | `test_stages.py::test_morphology`; `test_numpy_validation.py::test_binary_morphology`, `test_erosion_by_hand`; `test_numpy_traceability.py::test_dilation_and_closing_hand_examples` | `cv2.erode`, `cv2.dilate` (`BORDER_CONSTANT`, 0) |
+| Opening / closing / edge linking | `src/morphology.py::binary_closing`, `connect_broken_objects`; `src/segmentation.py::link_edges` | Constant zero padding, `bool` | §23–§24, §34 | `test_numpy_validation.py::test_opening`, `test_closing`; `test_edge_linking.py` (16 tests); `test_numpy_traceability.py::test_dilation_and_closing_hand_examples` | `cv2.morphologyEx` (`BORDER_CONSTANT`, 0) |
+| Connected-component measurement | `src/morphology.py::measure` | 8-connectivity, excl. bbox max | §35 | `test_complete_test_evidence.py::test_component_measurements`; `test_numpy_traceability.py::test_measure_matches_opencv_connected_components` | `cv2.connectedComponentsWithStats` (8-conn), `ndi.label` |
+| Point & directional line detection | `src/segmentation.py::point_response`, `line_response` | Reflect-101, abs `float64` | §34 | `test_point_line_detection.py` (10 tests) | `cv2.filter2D` (`BORDER_REFLECT_101`) |
+| Spatial resolution & gray quantization | `src/data.py::reduce_spatial_resolution`, `reduce_gray_levels` | `INTER_AREA`/`INTER_LINEAR`; uniform `rint` | §34 | `test_resolution_gray_levels.py` (27 tests); `test_numpy_traceability.py::test_gray_quantization_and_count_doc_examples` | `cv2.resize` |
+| IoU, Dice, MSE, PSNR | `src/metrics.py` | Exact formulas (`float64`) | §25–§28 | `test_metrics.py` (4 tests); `test_numpy_traceability.py::test_metrics_doc_hand_examples` | Closed-form math |
+| Instance count & count error | `src/metrics.py::instance_count`, `count_error` | Unique non-zero integer labels | §34 | `test_count_metrics.py` (13 tests); `test_numpy_traceability.py::test_gray_quantization_and_count_doc_examples` | Closed-form math |
+
+## 37. Final Conclusion
+
+The repository includes hand-worked mathematical examples, an operation traceability matrix for the listed operations, automated numerical validation, reference-library comparisons with matching border policies, and reproducible development and held-out experiments.
+
+Individual implementation ownership and genuine team contributions are audited separately in `CONTRIBUTIONS.md` and `docs/final_technical_verification.md`.

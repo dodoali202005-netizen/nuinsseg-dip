@@ -12,10 +12,10 @@ Source: CSE281 Course Project Specification, sections 3–8. Updated on branch `
 | Ablations and robustness | Saved evidence | `experiments/ablation_summary.csv`; `experiments/noise_robustness_summary.csv` |
 | Frozen test evaluation and failure analysis | Saved evidence | `experiments/final_test_per_image.csv`; `docs/failure_analysis.md`; `results/final_test/` |
 | Held-out baselines and object tables | Completed (commit `d57ef1b`) | `src/complete_test_evidence.py`; `experiments/test_baselines_comparison.csv` (3 methods, 202 images: trivial mean IoU `0.1679`, Otsu+open3 `0.3593`, frozen C `0.4102`), `test_baselines_per_image.csv` (404 rows), `test_image_measurements.csv` (202 images), `test_component_measurements.csv` (10,818 objects) |
-| Dataset download | Implementation added; network verification pending | `data/download_dataset.py` |
-| Results notebook | Added | `notebooks/02_results.ipynb` |
-| NumPy/library equivalence, examples, border handling | Partial verification | `tests/` (188/188 passed) and `docs/hand_worked_examples.md`; exhaustive per-operation mapping still required |
-| Individual authorship and two NumPy operations per member | Unverified | `CONTRIBUTIONS.md`; actual Git history and member confirmation required; historical authors preserved unchanged |
+| Dataset download | Metadata verified; offline downloader tests passed; full download pending | `data/download_dataset.py` |
+| Results notebook | Executed on Windows | `notebooks/02_results.ipynb`; `notebooks/02_results_executed.ipynb` |
+| NumPy/library equivalence, examples, border handling | Partial verification | `tests/` (209/209 passed in archive review) and `docs/hand_worked_examples.md`; mapping covers listed reference operations, not every possible method |
+| Individual authorship and two NumPy operations per member | Unverified | `CONTRIBUTIONS.md`; Git module-level evidence mapped; individual function and experiment confirmation required; historical authors preserved unchanged |
 | Code quality | Verified complete | `docs/code_quality_audit.md`: 163/163 functions documented (0 missing), 40/40 module docstrings, 0 lines > 95 chars, 0 unused top-level imports, 0 hard-coded paths, 0 BGR/RGB errors, 0 warning suppressions, 188/188 tests passed in 44.24s |
 | Runtime and reproducibility | Saved evidence | `PHASE_4.md`; `docs/reproducibility.md`; `experiments/colab_cpu_comparison.csv` |
 | CLI demo | Existing | `src/run_pipeline.py`; final live demonstration pending |
