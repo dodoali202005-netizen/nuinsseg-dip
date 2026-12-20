@@ -1,0 +1,21 @@
+{
+    "rank": 3,
+    "organ": "human brain",
+    "image": "human_brain_2.png",
+    "iou": 0.0510387396932148,
+    "dice": 0.09712056799754569,
+    "precision": 0.0513795501970786,
+    "recall": 0.8849840255591054,
+    "true_count": 2,
+    "predicted_count": 114,
+    "absolute_count_error": 112,
+    "signed_count_error": 112,
+    "true_positive_pixels": 2216,
+    "false_positive_pixels": 40914,
+    "false_negative_pixels": 288,
+    "runtime_ms": 45.95539998263121,
+    "automatic_error_pattern": "over_segmentation",
+    "manual_failure_category": "",
+    "visual_observation": "",
+    "proposed_improvement": ""
+}

@@ -29,16 +29,16 @@ connected-component measurements without machine learning.
 
 ```mermaid
 flowchart TD
-    A[RGB Histopathology Image] --> B[Grayscale Conversion]
-    B --> C[Image Enhancement]
-    C --> D[Filtering and Sharpening]
-    D --> E[Thresholding]
-    E --> F[Morphological Processing]
-    F --> G[Binary Mask]
-    G --> H[Connected Component Analysis]
-    G --> I[Evaluation Against Ground Truth]
-    I --> J[IoU and Dice]
-    H --> K[Count, Area and Bounding Boxes]
+    A["OpenCV decoded BGR image\nuint8, 512x512x3, [0, 255]"] -->|"BGR2GRAY"| B["Grayscale Image\nuint8, 512x512, [0, 255]"]
+    B --> C["Enhancement\nuint8, [0, 255]"]
+    C --> D["Filtering / Sharpening\nuint8, [0, 255] (float64/32 internal)"]
+    D --> E["Thresholding\nbool, {False, True}"]
+    E --> F["Morphology & Refinement\nbool, {False, True}"]
+    F --> G["Binary Mask\nbool (saved uint8 {0, 255})"]
+    G --> H["Connected Components\n8-connectivity"]
+    G --> I["Evaluation vs. GT Mask\nbool, {False, True}"]
+    I --> J["IoU & Dice\nfloat, [0.0, 1.0]"]
+    H --> K["dict: count (int), area (int),\nobjects (list of label/area/bbox)"]
 ```
 
 This diagram represents the general architecture.
@@ -50,20 +50,20 @@ Individual pipelines may omit optional stages.
 
 ```mermaid
 flowchart TD
-    A[Grayscale Image] --> B[Log Transformation]
-    B --> C[Inverse Otsu Thresholding]
-    C --> D[Binary Mask]
-    D --> E[Connected Component Measurements]
+    A["Grayscale Image\nuint8, 512x512, [0, 255]"] --> B["Log Transformation\nuint8, [0, 255]\n(float64 internal)"]
+    B --> C["Inverse Otsu Thresholding\nbool, {False, True}"]
+    C --> D["Binary Mask\nbool, 512x512, {False, True}"]
+    D --> E["Connected-Component Measurements\ndict: count, area, objects"]
 ```
 
 ### Stage Specifications
 
-| Stage | Method | Parameters | Output |
+| Stage | Method | Parameters | Output dtype & range |
 |---|---|---|---|
-| Input | Grayscale conversion | 8-bit | uint8 |
-| Enhancement | Log transformation | c = 255 / ln(256) | uint8 |
-| Segmentation | Inverse Otsu | Automatic threshold | Boolean |
-| Measurement | Connected components | 8-connectivity | Measurements |
+| Input | Grayscale conversion | 8-bit | `uint8`, `[0, 255]` |
+| Enhancement | Log transformation | c = 255 / ln(256) | `uint8`, `[0, 255]` |
+| Segmentation | Inverse Otsu | Automatic threshold | `bool`, `{False, True}` |
+| Measurement | Connected components | 8-connectivity | `dict` (`count: int`, `area: int`, `objects: list`) |
 
 ### Design Rationale
 
@@ -100,26 +100,26 @@ darker candidate nuclei from brighter background regions.
 
 ```mermaid
 flowchart TD
-    A[Grayscale Image] --> B[Log Transformation]
-    B --> C[2D Fourier Transform]
-    C --> D[Ideal Low-pass Filter D0 = 60]
-    D --> E[Inverse Fourier Transform]
-    E --> F[Sobel Sharpening]
-    F --> G[Adaptive Mean Thresholding]
-    G --> H[Binary Mask]
-    H --> I[Connected Component Measurements]
+    A["Grayscale Image\nuint8, 512x512, [0, 255]"] --> B["Log Transformation\nuint8, [0, 255]\n(float64 internal)"]
+    B --> C["2D DFT (fft2 + fftshift)\ncomplex128, 512x512"]
+    C --> D["Ideal Low-pass Filter D0 = 60\ncomplex128, mask in {0.0, 1.0}"]
+    D --> E["Inverse DFT + clip/rint\nuint8, [0, 255]"]
+    E --> F["Sobel Sharpening (alpha = 1.0)\nuint8, [0, 255]\n(float32 internal)"]
+    F --> G["Adaptive Mean Thresholding\nblock=55, C=5\nbool, {False, True}"]
+    G --> H["Binary Mask\nbool, 512x512, {False, True}"]
+    H --> I["Connected-Component Measurements\ndict: count, area, objects"]
 ```
 
 ### Stage Specifications
 
-| Stage | Method | Parameters | Output |
+| Stage | Method | Parameters | Output dtype & range |
 |---|---|---|---|
-| Input | Grayscale conversion | 8-bit | uint8 |
-| Enhancement | Log transformation | c = 255 / ln(256) | uint8 |
-| Filtering | Ideal low-pass | D0 = 60 frequency bins | uint8 |
-| Sharpening | Sobel magnitude | Strength = 1.0 | uint8 |
-| Segmentation | Adaptive mean | Block = 55, C = 5 | Boolean |
-| Measurement | Connected components | 8-connectivity | Measurements |
+| Input | Grayscale conversion | 8-bit | `uint8`, `[0, 255]` |
+| Enhancement | Log transformation | c = 255 / ln(256) | `uint8`, `[0, 255]` |
+| Filtering | Ideal low-pass | D0 = 60 frequency bins | `uint8`, `[0, 255]` (`complex128` DFT) |
+| Sharpening | Sobel magnitude | Strength = 1.0, scale = 0.25 | `uint8`, `[0, 255]` (`float32` internal) |
+| Segmentation | Adaptive mean | Block = 55, C = 5 | `bool`, `{False, True}` |
+| Measurement | Connected components | 8-connectivity | `dict` (`count: int`, `area: int`, `objects: list`) |
 
 ### Design Rationale
 
@@ -161,34 +161,34 @@ from a neighborhood around each pixel.
 
 ```mermaid
 flowchart TD
-    A[Grayscale Image] --> B[Log Transformation]
-    B --> C[Ideal Low-pass Filter D0 = 60]
-    C --> D[Sobel Sharpening Strength = 1]
-    D --> E[Adaptive Mean Block 55 C = 5]
-    E --> F[Initial Binary Mask]
-    F --> G[Opening Ellipse 5x5]
-    G --> H[Closing Ellipse 5x5]
-    H --> I[Hole Filling]
-    I --> J[Remove Components Below 100 Pixels]
-    J --> K[Final Binary Mask]
-    K --> L[Connected Component Analysis]
-    L --> M[Count, Area and Bounding Boxes]
+    A["Grayscale Image\nuint8, 512x512, [0, 255]"] --> B["Log Transformation\nuint8, [0, 255]"]
+    B --> C["Ideal Low-pass Filter D0 = 60\nuint8, [0, 255]"]
+    C --> D["Sobel Sharpening (alpha = 1.0)\nuint8, [0, 255]"]
+    D --> E["Adaptive Mean (block=55, C=5)\nbool, {False, True}"]
+    E --> F["Initial Binary Mask\nbool, {False, True}"]
+    F --> G["Opening Ellipse 5x5\nbool, {False, True}"]
+    G --> H["Closing Ellipse 5x5\nbool, {False, True}"]
+    H --> I["Hole Filling (4-connected)\nbool, {False, True}"]
+    I --> J["Remove Components < 100 px\nbool, {False, True}"]
+    J --> K["Final Binary Mask\nbool (saved uint8 {0, 255})"]
+    K --> L["Connected-Component Analysis\n8-connectivity"]
+    L --> M["dict: count (int), area (int),\nobjects (label/area/bbox)"]
 ```
 
 ### Stage Specifications
 
-| Stage | Method | Parameters | Output |
+| Stage | Method | Parameters | Output dtype & range |
 |---|---|---|---|
-| Input | Grayscale conversion | 8-bit | uint8 |
-| Enhancement | Log transformation | c = 255 / ln(256) | uint8 |
-| Filtering | Ideal low-pass | D0 = 60 | uint8 |
-| Sharpening | Sobel magnitude | Strength = 1.0 | uint8 |
-| Segmentation | Adaptive mean | Block = 55, C = 5 | Boolean |
-| Morphology | Opening | Ellipse 5x5 | Boolean |
-| Morphology | Closing | Ellipse 5x5 | Boolean |
-| Refinement | Hole filling | Default SciPy connectivity | Boolean |
-| Refinement | Small-object removal | Minimum area = 100 | Boolean |
-| Measurement | Connected components | 8-connectivity | Measurements |
+| Input | Grayscale conversion | 8-bit | `uint8`, `[0, 255]` |
+| Enhancement | Log transformation | c = 255 / ln(256) | `uint8`, `[0, 255]` |
+| Filtering | Ideal low-pass | D0 = 60 frequency bins | `uint8`, `[0, 255]` (`complex128` DFT) |
+| Sharpening | Sobel magnitude | Strength = 1.0, scale = 0.25 | `uint8`, `[0, 255]` (`float32` internal) |
+| Segmentation | Adaptive mean | Block = 55, C = 5 | `bool`, `{False, True}` |
+| Morphology | Opening | Ellipse 5x5 | `bool`, `{False, True}` |
+| Morphology | Closing | Ellipse 5x5 | `bool`, `{False, True}` |
+| Refinement | Hole filling | 4-connected SciPy default | `bool`, `{False, True}` |
+| Refinement | Small-object removal | Minimum area = 100 px | `bool`, `{False, True}` |
+| Measurement | Connected components | 8-connectivity | `dict` (`count: int`, `area: int`, `objects: list`) |
 
 ### Design Rationale
 
@@ -536,15 +536,14 @@ and intermediate processing results.
 All optimization results were calculated on the
 463-image development set.
 
-The held-out test set contains 202 images and remains
-reserved for final evaluation.
+The held-out test set contains 202 images and was evaluated after freezing Pipeline C; see PHASE_4.md.
+
+The optimized morphology uses OpenCV default border handling; the separate NumPy morphology reference uses explicit zero padding.
 
 The current system performs binary segmentation and
 connected-component measurement.
 
-Instance-level segmentation accuracy, final ablation
-studies and Google Colab runtime verification remain
-pending.
+Final ablation studies and Colab runtime verification are complete (see PHASE_4.md). Instance-level segmentation accuracy is not claimed; connected-component counts are evaluated separately.
 
 The project is intended for educational use and is not
 a clinical diagnostic system.

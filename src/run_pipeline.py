@@ -12,6 +12,7 @@ from src.pipeline import run, load_config
 
 
 def main():
+    """Parse CLI arguments, run the selected pipeline on one image, and save outputs."""
 
     parser = argparse.ArgumentParser()
 

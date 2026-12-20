@@ -1,6 +1,7 @@
+"""Generate spatial-vs-frequency filtering equivalence figures from dev results."""
+
 from pathlib import Path
 
-import cv2
 import numpy as np
 import pandas as pd
 
@@ -27,6 +28,7 @@ EXP = Path("experiments")
 
 
 def runtime_comparison():
+    """Plot mean spatial vs. frequency filtering runtimes (ms) and save PNG."""
 
     df = pd.read_csv(
         EXP / "spatial_frequency_comparison.csv"
@@ -86,6 +88,7 @@ def runtime_comparison():
 
 
 def output_comparison():
+    """Visualize mean 5x5 spatial vs. frequency outputs, masks, and dev IoU curve."""
 
     path = (
         "data/raw/NuInsSeg/human jejunum/"

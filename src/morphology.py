@@ -5,6 +5,22 @@ from scipy import ndimage as ndi
 
 
 def binary_op(mask, kernel, operation):
+    """Apply binary morphological erosion or dilation with zero padding.
+
+    Pads the boolean input with ``False`` (0) by ``(h//2, w//2)`` on each axis
+    and evaluates sliding windows over the active ``kernel`` elements.
+
+    Args:
+        mask: 2D binary/boolean foreground array.
+        kernel: 2D structuring element converted to boolean.
+        operation: Either ``'erosion'`` or ``'dilation'``.
+
+    Returns:
+        2D boolean mask with the same shape as ``mask``.
+
+    Raises:
+        ValueError: If ``operation`` is neither ``'erosion'`` nor ``'dilation'``.
+    """
     k = np.asarray(kernel, bool)
     h,w = k.shape
     windows = sliding_window_view(np.pad(mask.astype(bool), ((h//2,h//2),(w//2,w//2))), (h,w))
@@ -17,6 +33,16 @@ def binary_op(mask, kernel, operation):
 
 
 def measure(mask):
+    """Label 8-connected foreground components and measure area and bounding boxes.
+
+    Args:
+        mask: 2D binary/boolean foreground mask.
+
+    Returns:
+        Dict with ``'count'`` (int), ``'area'`` (total foreground pixels, int),
+        and ``'objects'`` (list of dicts with ``'label'``, ``'area'``, and
+        ``'bbox'`` as ``[x_min, y_min, x_max_exclusive, y_max_exclusive]``).
+    """
     labels, n = ndi.label(mask, structure=np.ones((3,3)))
     objects = []
     for i, sl in enumerate(ndi.find_objects(labels), 1):

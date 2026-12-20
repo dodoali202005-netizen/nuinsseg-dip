@@ -1,0 +1,21 @@
+{
+    "rank": 18,
+    "organ": "human cerebellum",
+    "image": "human_cerebellum_8.png",
+    "iou": 0.14100071422902943,
+    "dice": 0.2471527186103528,
+    "precision": 0.14137937894129582,
+    "recall": 0.9813587406793703,
+    "true_count": 12,
+    "predicted_count": 130,
+    "absolute_count_error": 118,
+    "signed_count_error": 118,
+    "true_positive_pixels": 7107,
+    "false_positive_pixels": 43162,
+    "false_negative_pixels": 135,
+    "runtime_ms": 44.56650000065565,
+    "automatic_error_pattern": "over_segmentation",
+    "manual_failure_category": "",
+    "visual_observation": "",
+    "proposed_improvement": ""
+}

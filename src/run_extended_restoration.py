@@ -37,6 +37,22 @@ EXP = Path("experiments")
 
 
 def restore(image, method, size=3):
+    """Apply an order-statistic restoration filter with replicate border padding.
+
+    Pads ``image`` with ``mode='edge'`` (replicate) by ``size // 2`` before
+    delegating to ``src.restoration.order_filter``, then crops back to the
+    original shape so the effective border rule is replicate rather than
+    reflect-101.
+
+    Args:
+        image: 2D uint8 grayscale image with values in ``[0, 255]``.
+        method: Order-statistic method (``'median'``, ``'min'``, ``'max'``,
+            ``'midpoint'``, or ``'alpha_trimmed'``).
+        size: Positive odd window side length (``>= 3`` for ``'alpha_trimmed'``).
+
+    Returns:
+        2D uint8 restored grayscale image of the same shape in ``[0, 255]``.
+    """
 
     # Match replicate padding used in previous experiments.
 
@@ -58,6 +74,7 @@ def restore(image, method, size=3):
 
 
 def main():
+    """Evaluate min, max, midpoint, and alpha-trimmed filters and combine CSVs."""
 
     pairs = discover_pairs("data/raw")
 

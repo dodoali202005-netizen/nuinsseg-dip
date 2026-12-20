@@ -1,0 +1,203 @@
+organ,image,predicted_count,foreground_area,true_count,decision_rule
+human bladder,human_bladder_01.png,64,56044,24,8-connected foreground components
+human bladder,human_bladder_08.png,28,25664,27,8-connected foreground components
+human bladder,human_bladder_07.png,47,36315,40,8-connected foreground components
+human bladder,human_bladder_10.png,32,19319,24,8-connected foreground components
+human brain,human_brain_3.png,117,56547,15,8-connected foreground components
+human brain,human_brain_9.png,41,19652,8,8-connected foreground components
+human brain,human_brain_11.png,36,12136,5,8-connected foreground components
+human brain,human_brain_2.png,114,43130,2,8-connected foreground components
+human cardia,human_cardia_8.png,24,19471,19,8-connected foreground components
+human cardia,human_cardia_6.png,58,43685,45,8-connected foreground components
+human cardia,human_cardia_9.png,59,49786,55,8-connected foreground components
+human cardia,human_cardia_3.png,95,84010,120,8-connected foreground components
+human cerebellum,human_cerebellum_4.png,59,20890,7,8-connected foreground components
+human cerebellum,human_cerebellum_12.png,114,36608,5,8-connected foreground components
+human cerebellum,human_cerebellum_8.png,130,50269,12,8-connected foreground components
+human cerebellum,human_cerebellum_11.png,79,72005,90,8-connected foreground components
+human epiglottis,human_epiglottis_8.png,74,34015,37,8-connected foreground components
+human epiglottis,human_epiglottis_5.png,75,27993,2,8-connected foreground components
+human epiglottis,human_epiglottis_4.png,58,43754,12,8-connected foreground components
+human jejunum,human_jejunum_04.png,29,17656,44,8-connected foreground components
+human jejunum,human_jejunum_10.png,92,57351,128,8-connected foreground components
+human jejunum,human_jejunum_05.png,36,18258,53,8-connected foreground components
+human kidney,human_kidney_08.png,89,68172,144,8-connected foreground components
+human kidney,human_kidney_04.png,71,47979,86,8-connected foreground components
+human kidney,human_kidney_10.png,93,56119,121,8-connected foreground components
+human liver,human_liver_04.png,49,29724,38,8-connected foreground components
+human liver,human_liver_35.png,45,25156,37,8-connected foreground components
+human liver,human_liver_31.png,40,18697,28,8-connected foreground components
+human liver,human_liver_01.png,55,21531,41,8-connected foreground components
+human liver,human_liver_29.png,27,14132,14,8-connected foreground components
+human liver,human_liver_17.png,27,12633,29,8-connected foreground components
+human liver,human_liver_06.png,47,21343,38,8-connected foreground components
+human liver,human_liver_12.png,41,18114,24,8-connected foreground components
+human liver,human_liver_38.png,58,38606,65,8-connected foreground components
+human liver,human_liver_25.png,34,26215,27,8-connected foreground components
+human liver,human_liver_18.png,32,14024,28,8-connected foreground components
+human liver,human_liver_26.png,42,23645,38,8-connected foreground components
+human lung,human_lung_1.png,33,47720,35,8-connected foreground components
+human lung,human_lung_4.png,76,68000,25,8-connected foreground components
+human lung,human_lung_3.png,67,73798,47,8-connected foreground components
+human melanoma,human_melanoma_07.png,67,67470,41,8-connected foreground components
+human melanoma,human_melanoma_02.png,70,76425,33,8-connected foreground components
+human melanoma,human_melanoma_04.png,55,57901,45,8-connected foreground components
+human melanoma,human_melanoma_08.png,89,69709,64,8-connected foreground components
+human muscle,human_muscle_9.png,27,14219,4,8-connected foreground components
+human muscle,human_muscle_1.png,42,39560,32,8-connected foreground components
+human muscle,human_muscle_6.png,61,21808,8,8-connected foreground components
+human oesophagus,human_oesophagus_07.png,67,55475,73,8-connected foreground components
+human oesophagus,human_oesophagus_15.png,50,15794,73,8-connected foreground components
+human oesophagus,human_oesophagus_08.png,35,25475,37,8-connected foreground components
+human oesophagus,human_oesophagus_44.png,32,22244,39,8-connected foreground components
+human oesophagus,human_oesophagus_33.png,37,17754,44,8-connected foreground components
+human oesophagus,human_oesophagus_27.png,14,3438,11,8-connected foreground components
+human oesophagus,human_oesophagus_41.png,30,9712,44,8-connected foreground components
+human oesophagus,human_oesophagus_25.png,11,3351,9,8-connected foreground components
+human oesophagus,human_oesophagus_36.png,13,10779,12,8-connected foreground components
+human oesophagus,human_oesophagus_39.png,32,8947,46,8-connected foreground components
+human oesophagus,human_oesophagus_20.png,68,58279,88,8-connected foreground components
+human oesophagus,human_oesophagus_30.png,40,27585,35,8-connected foreground components
+human oesophagus,human_oesophagus_28.png,50,18342,64,8-connected foreground components
+human oesophagus,human_oesophagus_38.png,26,10319,32,8-connected foreground components
+human pancreas,human_pancreas_04.png,36,35502,28,8-connected foreground components
+human pancreas,human_pancreas_24.png,67,61014,62,8-connected foreground components
+human pancreas,human_pancreas_20.png,69,55372,40,8-connected foreground components
+human pancreas,human_pancreas_36.png,59,39726,31,8-connected foreground components
+human pancreas,human_pancreas_11.png,56,49645,58,8-connected foreground components
+human pancreas,human_pancreas_05.png,57,54068,63,8-connected foreground components
+human pancreas,human_pancreas_19.png,72,63827,49,8-connected foreground components
+human pancreas,human_pancreas_34.png,62,58231,60,8-connected foreground components
+human pancreas,human_pancreas_07.png,60,54880,53,8-connected foreground components
+human pancreas,human_pancreas_39.png,66,57635,56,8-connected foreground components
+human pancreas,human_pancreas_27.png,54,53683,47,8-connected foreground components
+human pancreas,human_pancreas_37.png,26,22755,28,8-connected foreground components
+human pancreas,human_pancreas_10.png,57,50113,44,8-connected foreground components
+human peritoneum,human_peritoneum_12.png,60,35770,24,8-connected foreground components
+human peritoneum,human_peritoneum_6.png,63,49952,40,8-connected foreground components
+human peritoneum,human_peritoneum_1.png,67,53251,35,8-connected foreground components
+human peritoneum,human_peritoneum_7.png,71,59348,34,8-connected foreground components
+human placenta,human_placenta_12.png,54,45160,70,8-connected foreground components
+human placenta,human_placenta_23.png,41,41032,50,8-connected foreground components
+human placenta,human_placenta_20.png,42,33363,51,8-connected foreground components
+human placenta,human_placenta_09.png,38,38017,53,8-connected foreground components
+human placenta,human_placenta_01.png,38,42946,58,8-connected foreground components
+human placenta,human_placenta_27.png,55,38553,54,8-connected foreground components
+human placenta,human_placenta_17.png,39,31863,40,8-connected foreground components
+human placenta,human_placenta_02.png,33,31367,37,8-connected foreground components
+human placenta,human_placenta_31.png,40,29814,43,8-connected foreground components
+human placenta,human_placenta_35.png,66,56016,68,8-connected foreground components
+human placenta,human_placenta_30.png,42,40930,47,8-connected foreground components
+human placenta,human_placenta_16.png,36,20432,32,8-connected foreground components
+human pylorus,human_pylorus_1.png,33,25199,34,8-connected foreground components
+human pylorus,human_pylorus_6.png,31,19029,28,8-connected foreground components
+human pylorus,human_pylorus_7.png,41,28255,35,8-connected foreground components
+human pylorus,human_pylorus_4.png,65,27611,36,8-connected foreground components
+human rectum,human_rectum_2.png,60,35291,14,8-connected foreground components
+human rectum,human_rectum_9.png,58,40511,31,8-connected foreground components
+human rectum,human_rectum_12.png,43,20685,21,8-connected foreground components
+human rectum,human_rectum_6.png,21,12525,17,8-connected foreground components
+human salivory gland,human_salivory_08.png,77,52302,79,8-connected foreground components
+human salivory gland,human_salivory_35.png,55,32447,65,8-connected foreground components
+human salivory gland,human_salivory_26.png,33,13300,16,8-connected foreground components
+human salivory gland,human_salivory_22.png,63,44402,63,8-connected foreground components
+human salivory gland,human_salivory_09.png,52,28589,47,8-connected foreground components
+human salivory gland,human_salivory_01.png,60,51397,74,8-connected foreground components
+human salivory gland,human_salivory_34.png,68,52595,84,8-connected foreground components
+human salivory gland,human_salivory_19.png,72,50824,79,8-connected foreground components
+human salivory gland,human_salivory_14.png,77,54573,88,8-connected foreground components
+human salivory gland,human_salivory_29.png,76,46862,82,8-connected foreground components
+human salivory gland,human_salivory_33.png,77,46857,89,8-connected foreground components
+human salivory gland,human_salivory_43.png,66,44914,69,8-connected foreground components
+human salivory gland,human_salivory_23.png,60,42584,80,8-connected foreground components
+human spleen,human_spleen_10.png,73,48596,32,8-connected foreground components
+human spleen,human_spleen_05.png,59,44088,42,8-connected foreground components
+human spleen,human_spleen_30.png,110,84235,211,8-connected foreground components
+human spleen,human_spleen_11.png,87,57424,46,8-connected foreground components
+human spleen,human_spleen_33.png,103,80087,180,8-connected foreground components
+human spleen,human_spleen_32.png,110,79222,207,8-connected foreground components
+human spleen,human_spleen_24.png,55,53059,45,8-connected foreground components
+human spleen,human_spleen_23.png,104,33695,11,8-connected foreground components
+human spleen,human_spleen_31.png,102,72359,174,8-connected foreground components
+human spleen,human_spleen_20.png,72,83881,41,8-connected foreground components
+human testis,human_testis_8.png,19,9231,6,8-connected foreground components
+human testis,human_testis_1.png,59,58306,34,8-connected foreground components
+human testis,human_testis_4.png,31,23747,19,8-connected foreground components
+human testis,human_testis_7.png,27,15973,11,8-connected foreground components
+human tongue,human_tongue_33.png,35,37957,57,8-connected foreground components
+human tongue,human_tongue_25.png,75,64731,78,8-connected foreground components
+human tongue,human_tongue_17.png,63,66103,90,8-connected foreground components
+human tongue,human_tongue_39.png,31,24231,29,8-connected foreground components
+human tongue,human_tongue_07.png,62,47850,31,8-connected foreground components
+human tongue,human_tongue_13.png,24,13437,10,8-connected foreground components
+human tongue,human_tongue_40.png,21,15446,24,8-connected foreground components
+human tongue,human_tongue_05.png,72,52883,56,8-connected foreground components
+human tongue,human_tongue_34.png,25,20374,26,8-connected foreground components
+human tongue,human_tongue_27.png,55,48008,36,8-connected foreground components
+human tongue,human_tongue_26.png,23,13005,17,8-connected foreground components
+human tongue,human_tongue_20.png,39,36353,49,8-connected foreground components
+human tonsile,human_tonsile_1.png,94,87599,126,8-connected foreground components
+human tonsile,human_tonsile_8.png,95,81561,70,8-connected foreground components
+human tonsile,human_tonsile_7.png,96,77108,82,8-connected foreground components
+human tonsile,human_tonsile_9.png,90,89067,101,8-connected foreground components
+human umbilical cord,human_umbilical_cord_01.png,48,20300,4,8-connected foreground components
+human umbilical cord,human_umbilical_cord_02.png,50,20537,2,8-connected foreground components
+human umbilical cord,human_umbilical_cord_06.png,59,23668,7,8-connected foreground components
+mouse fat (white and brown)_subscapula,mouse_subscapula_14.png,34,18540,7,8-connected foreground components
+mouse fat (white and brown)_subscapula,mouse_subscapula_31.png,50,27803,31,8-connected foreground components
+mouse fat (white and brown)_subscapula,mouse_subscapula_12.png,15,16954,4,8-connected foreground components
+mouse fat (white and brown)_subscapula,mouse_subscapula_30.png,93,49425,26,8-connected foreground components
+mouse fat (white and brown)_subscapula,mouse_subscapula_17.png,80,49328,22,8-connected foreground components
+mouse fat (white and brown)_subscapula,mouse_subscapula_32.png,24,11924,3,8-connected foreground components
+mouse fat (white and brown)_subscapula,mouse_subscapula_34.png,90,35525,17,8-connected foreground components
+mouse fat (white and brown)_subscapula,mouse_subscapula_22.png,15,15678,4,8-connected foreground components
+mouse fat (white and brown)_subscapula,mouse_subscapula_36.png,28,21820,12,8-connected foreground components
+mouse fat (white and brown)_subscapula,mouse_subscapula_26.png,33,17328,10,8-connected foreground components
+mouse fat (white and brown)_subscapula,mouse_subscapula_38.png,12,2613,1,8-connected foreground components
+mouse fat (white and brown)_subscapula,mouse_subscapula_35.png,23,11821,4,8-connected foreground components
+mouse fat (white and brown)_subscapula,mouse_subscapula_20.png,64,42470,34,8-connected foreground components
+mouse femur,mouse_femur_04.png,104,76199,165,8-connected foreground components
+mouse femur,mouse_femur_03.png,19,18753,47,8-connected foreground components
+mouse heart,mouse_heart_08.png,24,7752,14,8-connected foreground components
+mouse heart,mouse_heart_05.png,24,10252,24,8-connected foreground components
+mouse heart,mouse_heart_09.png,32,11532,25,8-connected foreground components
+mouse heart,mouse_heart_21.png,43,14928,49,8-connected foreground components
+mouse heart,mouse_heart_10.png,30,10600,21,8-connected foreground components
+mouse heart,mouse_heart_15.png,18,7139,28,8-connected foreground components
+mouse heart,mouse_heart_27.png,18,5554,15,8-connected foreground components
+mouse heart,mouse_heart_13.png,23,10365,17,8-connected foreground components
+mouse kidney,mouse_kidney_28.png,51,21405,48,8-connected foreground components
+mouse kidney,mouse_kidney_30.png,41,16642,40,8-connected foreground components
+mouse kidney,mouse_kidney_19.png,74,37713,67,8-connected foreground components
+mouse kidney,mouse_kidney_05.png,39,18687,36,8-connected foreground components
+mouse kidney,mouse_kidney_33.png,18,6851,31,8-connected foreground components
+mouse kidney,mouse_kidney_01.png,36,12950,42,8-connected foreground components
+mouse kidney,mouse_kidney_08.png,44,18337,42,8-connected foreground components
+mouse kidney,mouse_kidney_12.png,26,7802,27,8-connected foreground components
+mouse kidney,mouse_kidney_21.png,46,24574,54,8-connected foreground components
+mouse kidney,mouse_kidney_26.png,59,23474,55,8-connected foreground components
+mouse kidney,mouse_kidney_24.png,25,9783,40,8-connected foreground components
+mouse kidney,mouse_kidney_11.png,23,7038,29,8-connected foreground components
+mouse liver,mouse_liver_06.png,74,23578,18,8-connected foreground components
+mouse liver,mouse_liver_27.png,76,29969,23,8-connected foreground components
+mouse liver,mouse_liver_19.png,66,23989,25,8-connected foreground components
+mouse liver,mouse_liver_16.png,83,28726,22,8-connected foreground components
+mouse liver,mouse_liver_28.png,55,21961,21,8-connected foreground components
+mouse liver,mouse_liver_12.png,75,22215,22,8-connected foreground components
+mouse liver,mouse_liver_17.png,46,15164,14,8-connected foreground components
+mouse liver,mouse_liver_02.png,56,21735,15,8-connected foreground components
+mouse liver,mouse_liver_10.png,50,17972,15,8-connected foreground components
+mouse liver,mouse_liver_33.png,36,14044,28,8-connected foreground components
+mouse liver,mouse_liver_31.png,67,27573,22,8-connected foreground components
+mouse muscle_tibia,mouse_muscle_tibia_18.png,34,14529,7,8-connected foreground components
+mouse muscle_tibia,mouse_muscle_tibia_08.png,4,1543,3,8-connected foreground components
+mouse muscle_tibia,mouse_muscle_tibia_03.png,24,10330,11,8-connected foreground components
+mouse muscle_tibia,mouse_muscle_tibia_26.png,16,10155,2,8-connected foreground components
+mouse muscle_tibia,mouse_muscle_tibia_04.png,21,11432,4,8-connected foreground components
+mouse muscle_tibia,mouse_muscle_tibia_23.png,22,12076,7,8-connected foreground components
+mouse muscle_tibia,mouse_muscle_tibia_09.png,12,8521,8,8-connected foreground components
+mouse muscle_tibia,mouse_muscle_tibia_12.png,22,10984,4,8-connected foreground components
+mouse spleen,mouse_spleen_04.png,132,60869,241,8-connected foreground components
+mouse spleen,mouse_spleen_05.png,122,48539,227,8-connected foreground components
+mouse thymus,mouse_thymus_03.png,125,49313,201,8-connected foreground components
+mouse thymus,mouse_thymus_05.png,137,64516,255,8-connected foreground components

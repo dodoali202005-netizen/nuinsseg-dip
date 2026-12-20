@@ -1,3 +1,5 @@
+"""Log paired spatial-vs-frequency equivalence results to the master experiment log."""
+
 import csv
 import json
 from pathlib import Path
@@ -14,6 +16,11 @@ SEED = 42
 
 
 def main():
+    """Append unlogged spatial/frequency equivalence runs to ``experiment_log.csv``.
+
+    Reads the 6-row summary CSV and corresponding 463-image detail CSVs, writes
+    standardized per-image ``*_dev.csv`` files, and appends missing log rows.
+    """
 
     summary = pd.read_csv(
         EXP / "spatial_frequency_comparison.csv"

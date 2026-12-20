@@ -1,0 +1,21 @@
+{
+    "rank": 19,
+    "organ": "human muscle",
+    "image": "human_muscle_9.png",
+    "iou": 0.1454568194609468,
+    "dice": 0.25397172025986786,
+    "precision": 0.16358393698572332,
+    "recall": 0.5675939482674476,
+    "true_count": 4,
+    "predicted_count": 27,
+    "absolute_count_error": 23,
+    "signed_count_error": 23,
+    "true_positive_pixels": 2326,
+    "false_positive_pixels": 11893,
+    "false_negative_pixels": 1772,
+    "runtime_ms": 46.48779996205121,
+    "automatic_error_pattern": "over_segmentation",
+    "manual_failure_category": "",
+    "visual_observation": "",
+    "proposed_improvement": ""
+}

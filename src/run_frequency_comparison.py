@@ -1,3 +1,4 @@
+"""Compare ideal, Butterworth, and Gaussian frequency-domain filters on dev set."""
 
 import csv
 import json
@@ -17,6 +18,22 @@ from src.run_sharpening_comparison import sharpen
 
 
 def frequency_mask(shape, method, cutoff, mode, order=2):
+    """Construct a centered 2D radial low-pass or high-pass transfer function.
+
+    Args:
+        shape: ``(rows, cols)`` spatial shape of the frequency plane.
+        method: One of ``'ideal'``, ``'butterworth'``, or ``'gaussian'``.
+        cutoff: Radial cutoff frequency ``D0`` in DFT bins (must be positive
+            for Butterworth and Gaussian filters).
+        mode: Either ``'lowpass'`` or ``'highpass'`` (computed as ``1 - H``).
+        order: Filter order for ``'butterworth'`` (default ``2``).
+
+    Returns:
+        2D float64 transfer function array with values in ``[0.0, 1.0]``.
+
+    Raises:
+        ValueError: If ``method`` or ``mode`` is not recognized.
+    """
 
     rows, cols = shape
 
@@ -58,6 +75,22 @@ def frequency_mask(shape, method, cutoff, mode, order=2):
 def frequency_filter(
     image, method, cutoff, mode, order=2
 ):
+    """Apply an unpadded 2D DFT low-pass or high-frequency-emphasis filter.
+
+    Uses periodic wraparound DFT boundaries. When ``mode == 'highpass'``, adds
+    the filtered high-pass response back to the original image (gain=1.0).
+
+    Args:
+        image: 2D grayscale image array with intensities in ``[0, 255]``.
+        method: ``'none'``, ``'ideal'``, ``'butterworth'``, or ``'gaussian'``.
+        cutoff: Radial cutoff frequency ``D0`` in DFT bins (ignored when
+            ``method == 'none'``).
+        mode: ``'lowpass'`` or ``'highpass'``.
+        order: Butterworth filter order (default ``2``).
+
+    Returns:
+        2D uint8 filtered image clipped and rounded to ``[0, 255]``.
+    """
 
     if method == "none":
         return image.copy()
@@ -98,6 +131,7 @@ def frequency_filter(
 
 
 def main():
+    """Benchmark 19 frequency filter configurations on the 463 dev images."""
 
     pairs = discover_pairs("data/raw")
     dev, _ = split_dev_test(pairs)

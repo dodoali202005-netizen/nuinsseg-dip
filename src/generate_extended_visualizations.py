@@ -54,6 +54,12 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 
 def save_figure(fig, filename):
+    """Apply tight layout, save figure at ``DPI`` under ``OUT``, and close it.
+
+    Args:
+        fig: Matplotlib ``Figure`` instance to save.
+        filename: Output PNG filename relative to ``results/extended_visualizations``.
+    """
 
     path = OUT / filename
 
@@ -75,6 +81,14 @@ def save_figure(fig, filename):
 # ==========================================
 
 def histogram_comparison(gray):
+    """Plot original and enhanced grayscale images alongside 256-bin histograms.
+
+    Compares original, negative, log transform, gamma (0.7), contrast stretching,
+    histogram equalization, and CLAHE (clipLimit=2.0, tileGridSize=(8, 8)).
+
+    Args:
+        gray: 2D uint8 grayscale image with values in ``[0, 255]``.
+    """
 
     clahe = cv2.createCLAHE(
         clipLimit=2.0,
@@ -155,6 +169,14 @@ def histogram_comparison(gray):
 # ==========================================
 
 def frequency_comparison(gray):
+    """Plot log-enhanced input and ideal/Butterworth/Gaussian filtered spectra.
+
+    Evaluates both low-pass and high-pass modes at cutoff ``D0=60`` and shares
+    a common ``vmax`` across all log-magnitude spectrum panels.
+
+    Args:
+        gray: 2D uint8 grayscale image with values in ``[0, 255]``.
+    """
 
     enhanced = log_transform(gray)
 
@@ -243,6 +265,14 @@ def frequency_comparison(gray):
 # ==========================================
 
 def restoration_comparison(gray):
+    """Render restoration filter panels for Gaussian and salt-and-pepper noise.
+
+    Uses ``SEED=42`` with Gaussian sigma=20 and salt-and-pepper level=0.05,
+    comparing seven 3x3 filters and annotating each panel with MSE and PSNR.
+
+    Args:
+        gray: 2D uint8 clean reference grayscale image in ``[0, 255]``.
+    """
 
     noise_configs = [
 
@@ -365,6 +395,12 @@ def restoration_comparison(gray):
 # ==========================================
 
 def restoration_charts():
+    """Plot mean MSE, PSNR, IoU, and Dice curves from combined restoration CSV.
+
+    Reads all 48 configurations from
+    ``experiments/combined_restoration_comparison.csv`` and saves separate
+    charts for Gaussian and salt-and-pepper noise regimes.
+    """
 
     with open(
         EXP / "combined_restoration_comparison.csv",
@@ -500,6 +536,19 @@ def restoration_charts():
 # ==========================================
 
 def error_overlay(gray, pred, gt):
+    """Blend RGB TP/FP/FN masks onto a grayscale image converted to RGB.
+
+    Uses alpha=0.65 with green ``[0, 255, 0]`` for TP, red ``[255, 0, 0]`` for
+    FP, and blue ``[0, 100, 255]`` for FN.
+
+    Args:
+        gray: 2D uint8 grayscale image in ``[0, 255]``.
+        pred: 2D predicted foreground mask (bool or binary).
+        gt: 2D ground-truth foreground mask (bool or binary).
+
+    Returns:
+        3D uint8 RGB overlay image of shape ``(H, W, 3)`` in ``[0, 255]``.
+    """
 
     pred = pred.astype(bool)
     gt = gt.astype(bool)
@@ -541,6 +590,13 @@ def optimized_pipeline_comparison(
     gray,
     gt
 ):
+    """Plot original RGB, GT, prediction mask, and error overlay for Pipelines A/B/C.
+
+    Args:
+        rgb: 3D uint8 RGB tissue image of shape ``(H, W, 3)`` in ``[0, 255]``.
+        gray: 2D uint8 grayscale image in ``[0, 255]``.
+        gt: 2D boolean ground-truth nuclei mask.
+    """
 
     fig, axes = plt.subplots(
         3,
@@ -623,6 +679,7 @@ def optimized_pipeline_comparison(
 # ==========================================
 
 def pipeline_metrics_chart():
+    """Plot grouped bar chart of initial vs. optimized dev mean IoU (%) per pipeline."""
 
     with open(
         EXP / "optimized_pipelines_summary.csv",
@@ -720,6 +777,7 @@ def pipeline_metrics_chart():
 # ==========================================
 
 def main():
+    """Verify the dev split and generate all eight extended visualization figures."""
 
     pairs = discover_pairs("data/raw")
 

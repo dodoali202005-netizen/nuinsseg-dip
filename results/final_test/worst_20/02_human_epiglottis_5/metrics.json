@@ -1,0 +1,21 @@
+{
+    "rank": 2,
+    "organ": "human epiglottis",
+    "image": "human_epiglottis_5.png",
+    "iou": 0.03700660832291481,
+    "dice": 0.07137198167476146,
+    "precision": 0.03700925231307827,
+    "recall": 0.9980732177263969,
+    "true_count": 2,
+    "predicted_count": 75,
+    "absolute_count_error": 73,
+    "signed_count_error": 73,
+    "true_positive_pixels": 1036,
+    "false_positive_pixels": 26957,
+    "false_negative_pixels": 2,
+    "runtime_ms": 44.48280006181449,
+    "automatic_error_pattern": "over_segmentation",
+    "manual_failure_category": "",
+    "visual_observation": "",
+    "proposed_improvement": ""
+}

@@ -1,3 +1,5 @@
+"""Benchmark per-stage and total runtime of optimized Pipelines A, B, and C."""
+
 import csv
 import json
 import time
@@ -54,6 +56,12 @@ EXPECTED = {
 
 
 def save_csv(path, rows):
+    """Write a non-empty sequence of dicts to a UTF-8 CSV file.
+
+    Args:
+        path: Output CSV file path.
+        rows: Non-empty sequence of dicts sharing header column names.
+    """
 
     with open(
         path, "w", newline="", encoding="utf-8"
@@ -68,6 +76,16 @@ def save_csv(path, rows):
 
 
 def summarize_stage(pipeline, stage, rows):
+    """Compute timing distribution statistics (ms, s, share %) for one stage.
+
+    Args:
+        pipeline: Pipeline identifier (``'A'``, ``'B'``, or ``'C'``).
+        stage: Stage name key matching ``<stage>_sec`` columns in ``rows``.
+        rows: Per-image timing dicts containing ``total_sec`` and stage timings.
+
+    Returns:
+        Summary dict for the stage, or ``None`` if no non-null timings exist.
+    """
 
     values = np.array([
         r[f"{stage}_sec"]
@@ -100,6 +118,7 @@ def summarize_stage(pipeline, stage, rows):
 
 
 def main():
+    """Run warm-up and timed evaluations for Pipelines A, B, and C on dev."""
 
     dev = get_development()
 

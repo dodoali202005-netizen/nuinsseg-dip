@@ -1,3 +1,5 @@
+"""Generate point/line detection and morphological edge-linking figures."""
+
 import csv
 from pathlib import Path
 
@@ -5,7 +7,6 @@ import matplotlib
 matplotlib.use("Agg")
 
 import matplotlib.pyplot as plt
-import numpy as np
 
 from src.data import (
     discover_pairs,
@@ -33,6 +34,12 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 
 def save(fig, filename):
+    """Apply tight layout, save a Matplotlib figure under ``OUT``, and close it.
+
+    Args:
+        fig: Matplotlib ``Figure`` instance to export.
+        filename: Output PNG filename relative to ``results/extended_visualizations``.
+    """
 
     fig.tight_layout()
 
@@ -50,6 +57,14 @@ def save(fig, filename):
 
 
 def read_csv(filename):
+    """Read a UTF-8 CSV file from ``experiments/`` into a list of row dicts.
+
+    Args:
+        filename: CSV filename relative to ``experiments/``.
+
+    Returns:
+        List of dictionaries parsed by ``csv.DictReader``.
+    """
 
     with open(
         EXP / filename,
@@ -61,6 +76,13 @@ def read_csv(filename):
 
 
 def point_line_figure(gray, filtered, gt):
+    """Plot isolated point and directional line detector masks for one dev image.
+
+    Args:
+        gray: 2D uint8 original grayscale image in ``[0, 255]``.
+        filtered: 2D uint8 preprocessed grayscale image (log + ideal LPF D0=60).
+        gt: 2D boolean ground-truth nuclei mask.
+    """
 
     methods = [
         "point",
@@ -107,6 +129,13 @@ def point_line_figure(gray, filtered, gt):
 
 
 def edge_linking_figure(gray, filtered, gt):
+    """Compare unlinked vs. closing-linked Prewitt edges and reconstructed masks.
+
+    Args:
+        gray: 2D uint8 original grayscale image in ``[0, 255]``.
+        filtered: 2D uint8 preprocessed grayscale image (log + ideal LPF D0=60).
+        gt: 2D boolean ground-truth nuclei mask for display and IoU titles.
+    """
 
     edges = detect_edges(filtered, "prewitt")
 
@@ -186,6 +215,7 @@ def edge_linking_figure(gray, filtered, gt):
 
 
 def quantitative_figure():
+    """Plot mean IoU, Dice, boundary F1, and edge component counts from CSV."""
 
     rows = read_csv(
         "edge_linking_comparison.csv"
@@ -271,6 +301,7 @@ def quantitative_figure():
 
 
 def main():
+    """Verify the dev split and export point/line and edge-linking figures."""
 
     pairs = discover_pairs("data/raw")
 

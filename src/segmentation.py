@@ -1,4 +1,4 @@
-"""Dark-foreground thresholding and Sobel gradient."""
+"""Dark-foreground thresholding, edge/point/line responses, and edge linking."""
 import numpy as np
 from src.enhancement import correlate
 
@@ -14,6 +14,14 @@ def otsu(x):
 
 
 def sobel(x):
+    """Compute 3x3 Sobel gradient magnitude using reflect-101 correlation.
+
+    Args:
+        x: 2D grayscale image array.
+
+    Returns:
+        2D float64 gradient magnitude array of the same shape as ``x``.
+    """
     k = np.array([[-1,0,1],[-2,0,2],[-1,0,1]])
     return np.hypot(correlate(x,k),correlate(x,k.T))
 

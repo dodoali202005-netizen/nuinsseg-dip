@@ -1,3 +1,5 @@
+"""Compare isolated point and directional line detectors on the dev split."""
+
 import csv
 import json
 import time
@@ -46,6 +48,21 @@ DIRECTIONS = [
 
 
 def detect(image, method):
+    """Detect binary point or line features via reflect-101 response and Otsu.
+
+    Computes ``point_response``, single-direction ``line_response``, or the
+    pixel-wise maximum across all four directions (``'combined_lines'``),
+    min-max normalizes to uint8 ``[0, 255]``, and thresholds with Otsu.
+    Returns an all-False boolean mask if the response is constant.
+
+    Args:
+        image: 2D grayscale image array.
+        method: ``'point'``, ``'combined_lines'``, or a direction in
+            ``DIRECTIONS``.
+
+    Returns:
+        2D boolean feature map with the same shape as ``image``.
+    """
 
     if method == "point":
 
@@ -83,6 +100,12 @@ def detect(image, method):
 
 
 def save_csv(path, rows):
+    """Write a non-empty sequence of dicts to a UTF-8 CSV file.
+
+    Args:
+        path: Output CSV file path.
+        rows: Non-empty sequence of dicts sharing header column names.
+    """
 
     with open(
         path, "w", newline="", encoding="utf-8"
@@ -97,6 +120,7 @@ def save_csv(path, rows):
 
 
 def main():
+    """Benchmark point, directional line, and combined line detectors on dev."""
 
     pairs = discover_pairs("data/raw")
     dev, _ = split_dev_test(pairs)

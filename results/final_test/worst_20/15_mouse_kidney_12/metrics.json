@@ -1,0 +1,21 @@
+{
+    "rank": 15,
+    "organ": "mouse kidney",
+    "image": "mouse_kidney_12.png",
+    "iou": 0.13431097849423237,
+    "dice": 0.23681509046580265,
+    "precision": 0.4730838246603435,
+    "recall": 0.1579375267436885,
+    "true_count": 27,
+    "predicted_count": 26,
+    "absolute_count_error": 1,
+    "signed_count_error": -1,
+    "true_positive_pixels": 3691,
+    "false_positive_pixels": 4111,
+    "false_negative_pixels": 19679,
+    "runtime_ms": 41.885800077579916,
+    "automatic_error_pattern": "under_segmentation",
+    "manual_failure_category": "",
+    "visual_observation": "",
+    "proposed_improvement": ""
+}

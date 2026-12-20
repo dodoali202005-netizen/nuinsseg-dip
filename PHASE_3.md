@@ -402,9 +402,9 @@ Development-image demo runs for Pipelines A, B and C completed successfully.
 | Intermediate visualizations | Generated |
 | Runnable pipeline | Verified locally |
 | Individual member contributions | Pending |
-| Dataset license verification | Pending |
-| Clean repository reproducibility | Pending |
-| Google Colab runtime | Pending |
+| Dataset license verification | Completed in Phase 4; see docs/dataset_license.md |
+| Clean repository reproducibility | Colab evaluation verified; see PHASE_4.md |
+| Google Colab runtime | Verified in Phase 4 |
 
 ## 18. Proposed Team Responsibilities
 

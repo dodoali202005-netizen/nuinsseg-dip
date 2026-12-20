@@ -1,3 +1,5 @@
+"""Evaluate morphological edge linking configurations on Prewitt dev edges."""
+
 import csv
 import json
 import time
@@ -36,6 +38,14 @@ SEED = 42
 
 
 def component_count(mask):
+    """Count 8-connected foreground components in a binary mask.
+
+    Args:
+        mask: 2D binary/boolean array.
+
+    Returns:
+        Integer number of 8-connected foreground components.
+    """
 
     _, count = ndi.label(
         mask,
@@ -46,6 +56,14 @@ def component_count(mask):
 
 
 def reconstruct_mask(edges):
+    """Fill holes in linked edges and apply a 3x3 elliptical opening.
+
+    Args:
+        edges: 2D boolean/binary edge map.
+
+    Returns:
+        2D boolean reconstructed foreground mask.
+    """
 
     filled = ndi.binary_fill_holes(edges)
 
@@ -64,6 +82,12 @@ def reconstruct_mask(edges):
 
 
 def save_csv(path, rows):
+    """Write a non-empty sequence of dicts to a UTF-8 CSV file.
+
+    Args:
+        path: Output CSV file path.
+        rows: Non-empty sequence of dicts sharing header keys.
+    """
 
     with open(
         path, "w", newline="", encoding="utf-8"
@@ -78,6 +102,7 @@ def save_csv(path, rows):
 
 
 def main():
+    """Compare unlinked and closing-linked Prewitt edges on the 463 dev images."""
 
     pairs = discover_pairs("data/raw")
     dev, _ = split_dev_test(pairs)

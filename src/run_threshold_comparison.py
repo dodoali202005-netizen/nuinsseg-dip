@@ -1,3 +1,4 @@
+"""Compare fixed global, Otsu, and adaptive thresholding methods on the dev split."""
 
 import csv
 import json
@@ -22,6 +23,14 @@ SEED = 42
 
 
 def preprocess(image):
+    """Apply log transform, ideal low-pass DFT (D0=60), and Sobel sharpening (1.0).
+
+    Args:
+        image: 2D uint8 grayscale image with intensities in ``[0, 255]``.
+
+    Returns:
+        2D uint8 preprocessed grayscale image in ``[0, 255]``.
+    """
 
     enhanced = log_transform(image)
 
@@ -48,6 +57,22 @@ def apply_threshold(
     block_size=35,
     offset=5
 ):
+    """Segment dark nuclei foreground using inverse global, Otsu, or adaptive threshold.
+
+    Args:
+        image: 2D uint8 grayscale image with intensities in ``[0, 255]``.
+        method: ``'global_fixed'``, ``'otsu'``, ``'adaptive_mean'``, or
+            ``'adaptive_gaussian'``.
+        threshold: Cutoff intensity for ``'global_fixed'``.
+        block_size: Odd local neighborhood size for adaptive methods.
+        offset: Constant subtracted from the local mean/weighted mean.
+
+    Returns:
+        2D boolean foreground mask (``True`` = dark nuclei foreground).
+
+    Raises:
+        ValueError: If ``method`` is not recognized.
+    """
 
     if method == "global_fixed":
 
@@ -97,6 +122,16 @@ def apply_threshold(
 
 
 def postprocess(mask):
+    """Apply a single 3x3 square morphological opening to a binary mask.
+
+    Uses OpenCV default border handling.
+
+    Args:
+        mask: 2D binary/boolean foreground mask.
+
+    Returns:
+        2D boolean opened mask.
+    """
 
     kernel = np.ones(
         (3, 3), dtype=np.uint8
@@ -112,6 +147,7 @@ def postprocess(mask):
 
 
 def main():
+    """Benchmark global, Otsu, and adaptive thresholding configurations on dev."""
 
     pairs = discover_pairs("data/raw")
     dev, _ = split_dev_test(pairs)
