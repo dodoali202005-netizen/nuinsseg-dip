@@ -1,3 +1,4 @@
+"""Evaluate frozen Pipeline C robustness across multi-seed noise conditions."""
 
 import csv
 import json
@@ -34,6 +35,12 @@ CLEAN_DICE = 0.569795
 
 
 def save_csv(path, rows):
+    """Write a non-empty sequence of dicts to a UTF-8 CSV file.
+
+    Args:
+        path: Output CSV file path.
+        rows: Non-empty sequence of dicts sharing header column names.
+    """
 
     with open(
         path, "w",
@@ -49,6 +56,7 @@ def save_csv(path, rows):
 
 
 def main():
+    """Run Gaussian and salt-and-pepper noise robustness across three seeds on dev."""
 
     config = json.loads(
         CONFIG.read_text(encoding="utf-8")

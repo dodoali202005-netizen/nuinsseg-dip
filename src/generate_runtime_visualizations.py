@@ -1,3 +1,5 @@
+"""Generate runtime benchmark and accuracy-tradeoff figures for Pipelines A/B/C."""
+
 import csv
 from pathlib import Path
 
@@ -15,6 +17,14 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 
 def read_csv(filename):
+    """Read a UTF-8 CSV file from ``experiments/`` into a list of row dicts.
+
+    Args:
+        filename: CSV filename relative to ``experiments/``.
+
+    Returns:
+        List of dictionaries parsed by ``csv.DictReader``.
+    """
 
     with open(
         EXP / filename,
@@ -26,6 +36,12 @@ def read_csv(filename):
 
 
 def save(fig, filename):
+    """Apply tight layout, save a Matplotlib figure under ``OUT``, and close it.
+
+    Args:
+        fig: Matplotlib ``Figure`` instance to export.
+        filename: Output PNG filename relative to ``results/extended_visualizations``.
+    """
 
     fig.tight_layout()
 
@@ -43,6 +59,11 @@ def save(fig, filename):
 
 
 def runtime_comparison(rows):
+    """Plot mean, median, and P95 per-image runtimes (ms) per pipeline.
+
+    Args:
+        rows: Rows loaded from ``experiments/runtime_pipeline_summary.csv``.
+    """
 
     names = [
         r["pipeline"] for r in rows
@@ -85,6 +106,11 @@ def runtime_comparison(rows):
 
 
 def stage_breakdown(rows):
+    """Plot stacked mean per-stage runtime bars (ms) for Pipelines A, B, and C.
+
+    Args:
+        rows: Rows loaded from ``experiments/runtime_stage_summary.csv``.
+    """
 
     pipelines = ["A", "B", "C"]
 
@@ -152,6 +178,11 @@ def stage_breakdown(rows):
 
 
 def accuracy_runtime_tradeoff(rows):
+    """Scatter mean IoU against mean runtime (ms) for Pipelines A, B, and C.
+
+    Args:
+        rows: Rows loaded from ``experiments/runtime_pipeline_summary.csv``.
+    """
 
     fig, ax = plt.subplots(
         figsize=(9, 6)
@@ -194,6 +225,7 @@ def accuracy_runtime_tradeoff(rows):
 
 
 def main():
+    """Load runtime summary CSVs and export all three runtime analysis figures."""
 
     pipelines = read_csv(
         "runtime_pipeline_summary.csv"

@@ -1,3 +1,4 @@
+"""Generate the 12 core development-set visualization figures."""
 
 from pathlib import Path
 import csv
@@ -48,6 +49,17 @@ SEED = 42
 # =====================================
 
 def save_panel(filename, title, panels, cols=3):
+    """Arrange image/mask panels in a grid, save PNG to ``OUT``, and close figure.
+
+    Boolean 2D masks use grayscale range ``[0, 1]``; uint8 2D images use
+    ``[0, 255]``; other 2D arrays auto-scale; 3D arrays render as RGB.
+
+    Args:
+        filename: Output PNG filename relative to ``results/visualizations``.
+        title: Figure suptitle string.
+        panels: Sequence of ``(label, image_array)`` tuples.
+        cols: Maximum number of columns in the subplot grid.
+    """
 
     rows = int(np.ceil(len(panels) / cols))
 
@@ -122,6 +134,18 @@ def save_panel(filename, title, panels, cols=3):
 # =====================================
 
 def best_pipeline(gray):
+    """Run the pre-optimization best stage-by-stage development pipeline.
+
+    Applies log transform, ideal low-pass DFT filter (``D0=60``), Sobel
+    sharpening (strength=1.0), Otsu thresholding, and 5x5 elliptical erosion.
+
+    Args:
+        gray: 2D uint8 grayscale image in ``[0, 255]``.
+
+    Returns:
+        Dict of intermediate uint8/bool stage arrays: ``gray``, ``enhanced``,
+        ``filtered``, ``sharpened``, ``segmented``, and ``mask``.
+    """
 
     enhanced = log_transform(gray)
 
@@ -165,6 +189,19 @@ def best_pipeline(gray):
 # =====================================
 
 def error_overlay(gray, prediction, gt):
+    """Blend RGB TP/FP/FN error colors onto a grayscale image converted to RGB.
+
+    Uses alpha=0.65 with green ``[0, 255, 0]`` for TP, red ``[255, 0, 0]`` for
+    FP, and blue ``[0, 100, 255]`` for FN.
+
+    Args:
+        gray: 2D uint8 grayscale image in ``[0, 255]``.
+        prediction: 2D predicted foreground mask (bool or binary).
+        gt: 2D ground-truth foreground mask (bool or binary).
+
+    Returns:
+        3D uint8 RGB overlay image of shape ``(H, W, 3)`` clipped to ``[0, 255]``.
+    """
 
     prediction = np.asarray(
         prediction, dtype=bool
@@ -204,6 +241,7 @@ def error_overlay(gray, prediction, gt):
 # =====================================
 
 def figure_enhancement(gray):
+    """Save panel comparing seven intensity enhancement methods on ``gray``."""
 
     clahe = cv2.createCLAHE(
         clipLimit=2.0,
@@ -230,6 +268,7 @@ def figure_enhancement(gray):
 # =====================================
 
 def figure_smoothing(gray):
+    """Save panel comparing mean, Gaussian, and median smoothing (3/5/7) on log input."""
 
     enhanced = log_transform(gray)
 
@@ -271,6 +310,7 @@ def figure_smoothing(gray):
 # =====================================
 
 def figure_sharpening(gray):
+    """Save panel comparing Laplacian and Sobel sharpening strengths on log input."""
 
     enhanced = log_transform(gray)
 
@@ -312,6 +352,7 @@ def figure_sharpening(gray):
 # =====================================
 
 def figure_restoration(gray):
+    """Save panel restoring Gaussian (sigma=20) and salt-and-pepper (5%) noise."""
 
     gaussian_noisy = add_noise(
         gray, "gaussian", 20, SEED
@@ -368,6 +409,7 @@ def figure_restoration(gray):
 # =====================================
 
 def figure_frequency(gray):
+    """Save panel showing Fourier spectrum and ideal/Butterworth/Gaussian filters."""
 
     enhanced = log_transform(gray)
 
@@ -417,6 +459,7 @@ def figure_frequency(gray):
 # =====================================
 
 def figure_edges(gray):
+    """Save panel comparing Roberts, Prewitt, Sobel, Laplacian, and LoG edge maps."""
 
     enhanced = log_transform(gray)
 
@@ -460,6 +503,7 @@ def figure_edges(gray):
 # =====================================
 
 def figure_thresholding(gray, gt):
+    """Save panel comparing Otsu, fixed global, and adaptive thresholding masks."""
 
     stages = best_pipeline(gray)
 
@@ -513,6 +557,7 @@ def figure_thresholding(gray, gt):
 # =====================================
 
 def figure_morphology(gray, gt):
+    """Save panel comparing eight morphological post-processing ops with IoU labels."""
 
     stages = best_pipeline(gray)
 
@@ -565,6 +610,7 @@ def figure_morphology(gray, gt):
 # =====================================
 
 def figure_pipeline(original, gray, gt):
+    """Save step-by-step stage panel for the stage-wise best development pipeline."""
 
     stages = best_pipeline(gray)
 
@@ -606,6 +652,7 @@ def figure_pipeline(original, gray, gt):
 # =====================================
 
 def figure_prediction(original, gray, gt):
+    """Save 2x2 comparison of original RGB, GT, predicted mask, and error overlay."""
 
     prediction = best_pipeline(gray)["mask"]
 
@@ -630,6 +677,17 @@ def figure_prediction(original, gray, gt):
 # =====================================
 
 def figure_cases(dev):
+    """Evaluate all 463 dev images and save best, median-ranked, and worst panels.
+
+    Also writes per-image scores to
+    ``results/visualizations/development_case_scores.csv``.
+
+    Args:
+        dev: List of development record dicts ``{organ, image, mask}``.
+
+    Returns:
+        Tuple ``(mean_iou, mean_dice)`` across the development split (float).
+    """
 
     scores = []
 
@@ -765,6 +823,11 @@ def figure_cases(dev):
 # =====================================
 
 def figure_quantitative(mean_iou):
+    """Save bar chart of cumulative dev mean IoU (%) across progressive stages.
+
+    Args:
+        mean_iou: Mean development IoU (``[0.0, 1.0]``) after morphology stage.
+    """
 
     labels = [
         "Baseline",
@@ -834,6 +897,7 @@ def figure_quantitative(mean_iou):
 # =====================================
 
 def main():
+    """Verify dev split, select a seeded image, and generate all 12 core figures."""
 
     pairs = discover_pairs("data/raw")
 

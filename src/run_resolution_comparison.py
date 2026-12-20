@@ -1,3 +1,5 @@
+"""Evaluate Pipelines A, B, and C under spatial and gray-level degradation."""
+
 import csv
 import json
 import time
@@ -27,6 +29,12 @@ SEED = 42
 
 
 def save_csv(path, rows):
+    """Write a non-empty sequence of dicts to a UTF-8 CSV file.
+
+    Args:
+        path: Output CSV file path.
+        rows: Non-empty sequence of dicts sharing header column names.
+    """
 
     with open(
         path, "w", newline="", encoding="utf-8"
@@ -41,6 +49,20 @@ def save_csv(path, rows):
 
 
 def degrade_image(gray, method, level):
+    """Apply no degradation, spatial down/upsampling, or gray-level quantization.
+
+    Args:
+        gray: 2D uint8 grayscale image with intensities in ``[0, 255]``.
+        method: ``'original'``, ``'spatial'``, or ``'gray_levels'``.
+        level: Target square side length (for ``'spatial'``) or quantization
+            level count in ``[2, 256]`` (for ``'gray_levels'``).
+
+    Returns:
+        2D uint8 grayscale image of the same shape as ``gray``.
+
+    Raises:
+        ValueError: If ``method`` is not recognized.
+    """
 
     if method == "original":
         return gray.copy()
@@ -59,6 +81,7 @@ def degrade_image(gray, method, level):
 
 
 def main():
+    """Run resolution and quantization experiments for Pipelines A, B, and C on dev."""
 
     pairs = discover_pairs("data/raw")
     dev, _ = split_dev_test(pairs)

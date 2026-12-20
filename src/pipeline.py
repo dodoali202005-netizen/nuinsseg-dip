@@ -20,6 +20,19 @@ CONFIG_DIR = ROOT / "configs"
 
 
 def load_config(name):
+    """Load the saved JSON parameter dictionary for optimized pipeline A, B, or C.
+
+    Args:
+        name: Pipeline identifier (``'A'``, ``'B'``, or ``'C'``).
+
+    Returns:
+        Parsed configuration dictionary from
+        ``configs/pipeline_<name>_optimized.json``.
+
+    Raises:
+        ValueError: If ``name`` is not one of ``'A'``, ``'B'``, or ``'C'``.
+        FileNotFoundError: If the corresponding JSON file does not exist.
+    """
 
     if name not in ("A", "B", "C"):
         raise ValueError(f"Unknown pipeline: {name}")

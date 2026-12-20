@@ -3,7 +3,6 @@ import csv
 import hashlib
 import json
 import time
-from pathlib import Path
 
 import numpy as np
 from src.baselines import trivial_baseline, simple_baseline
@@ -64,8 +63,13 @@ def main():
                 and m['area'] == int(old['true_positive_pixels'])
                 + int(old['false_positive_pixels'])):
             raise RuntimeError(f'Frozen result mismatch: {identity}')
-        image_rows.append(dict(identity, predicted_count=m['count'], foreground_area=m['area'],
-                               true_count=true_count, decision_rule='8-connected foreground components'))
+        image_rows.append(dict(
+            identity,
+            predicted_count=m['count'],
+            foreground_area=m['area'],
+            true_count=true_count,
+            decision_rule='8-connected foreground components',
+        ))
         for obj in m['objects']:
             x0,y0,x1,y1 = obj['bbox']
             object_rows.append(dict(identity, label=obj['label'], area=obj['area'],
@@ -83,8 +87,14 @@ def main():
     write_rows(EXP/'test_baselines_per_image.csv', baseline_rows)
     write_rows(EXP/'test_baselines_comparison.csv', summaries)
     write_rows(EXP/'test_image_measurements.csv', image_rows)
-    write_rows(EXP/'test_component_measurements.csv', object_rows,
-               ['organ','image','label','area','x_min','y_min','x_max_exclusive','y_max_exclusive'])
+    write_rows(
+        EXP/'test_component_measurements.csv',
+        object_rows,
+        [
+            'organ', 'image', 'label', 'area',
+            'x_min', 'y_min', 'x_max_exclusive', 'y_max_exclusive',
+        ],
+    )
     print(f'PASS: {len(image_rows)} images, {len(baseline_rows)} baseline rows, '
           f'{len(object_rows)} objects; protected artifacts unchanged.')
 

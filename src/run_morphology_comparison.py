@@ -1,3 +1,4 @@
+"""Compare binary morphological post-processing operations on the dev split."""
 
 import csv
 import json
@@ -24,6 +25,18 @@ SEED = 42
 
 
 def create_kernel(size, shape):
+    """Build a uint8 binary structuring element of shape ``'square'`` or ``'ellipse'``.
+
+    Args:
+        size: Side length of the structuring element in pixels.
+        shape: Either ``'square'`` or ``'ellipse'``.
+
+    Returns:
+        2D uint8 structuring element array of shape ``(size, size)``.
+
+    Raises:
+        ValueError: If ``shape`` is not ``'square'`` or ``'ellipse'``.
+    """
 
     if shape == "square":
 
@@ -43,6 +56,15 @@ def create_kernel(size, shape):
 
 
 def remove_small_objects(mask, min_area):
+    """Remove 8-connected foreground components with pixel area below ``min_area``.
+
+    Args:
+        mask: 2D binary/boolean foreground mask.
+        min_area: Minimum pixel area required to retain a component.
+
+    Returns:
+        2D boolean mask with small foreground components removed.
+    """
 
     structure = np.ones(
         (3, 3), dtype=np.uint8
@@ -69,6 +91,26 @@ def apply_morphology(
     shape="square",
     min_area=20
 ):
+    """Apply the selected binary morphological post-processing operation.
+
+    Uses OpenCV default border handling for erosion/dilation/opening/closing
+    and 4-connected ``scipy.ndimage.binary_fill_holes`` for hole filling.
+
+    Args:
+        mask: 2D binary/boolean foreground mask.
+        method: One of ``'none'``, ``'fill_holes'``, ``'remove_small_objects'``,
+            ``'erosion'``, ``'dilation'``, ``'opening'``, ``'closing'``,
+            ``'open_close'``, or ``'close_open'``.
+        size: Structuring element side length in pixels.
+        shape: Structuring element shape (``'square'`` or ``'ellipse'``).
+        min_area: Minimum pixel area for ``'remove_small_objects'``.
+
+    Returns:
+        2D boolean post-processed mask.
+
+    Raises:
+        ValueError: If ``method`` is not recognized.
+    """
 
     if method == "none":
 
@@ -153,6 +195,7 @@ def apply_morphology(
 
 
 def main():
+    """Benchmark all morphological configurations on cached Otsu dev masks."""
 
     pairs = discover_pairs("data/raw")
     dev, _ = split_dev_test(pairs)

@@ -1,8 +1,8 @@
+"""Grid-search optimization and execution helpers for Pipelines A, B, and C."""
 
 import csv
 import json
 import time
-import cv2
 import numpy as np
 
 from pathlib import Path
@@ -47,6 +47,18 @@ CONFIGS.mkdir(exist_ok=True)
 # =====================================
 
 def enhance(gray, method):
+    """Apply a development-set intensity enhancement step.
+
+    Args:
+        gray: 2D uint8 grayscale image with intensities in ``[0, 255]``.
+        method: One of ``'raw'``, ``'log'``, ``'stretch'``, or ``'gamma'`` (power=0.7).
+
+    Returns:
+        2D uint8 enhanced grayscale image in ``[0, 255]``.
+
+    Raises:
+        ValueError: If ``method`` is not recognized.
+    """
 
     if method == "raw":
         return gray.copy()
@@ -68,6 +80,22 @@ def enhance(gray, method):
 # =====================================
 
 def denoise(image, method):
+    """Apply spatial or frequency-domain denoising before sharpening.
+
+    ``'gaussian3'`` and ``'median3'`` use 3x3 kernels (replicate borders for
+    Gaussian; OpenCV medianBlur border handling for median). ``'ideal60'`` uses
+    an unpadded ideal low-pass DFT filter with cutoff ``D0=60``.
+
+    Args:
+        image: 2D uint8 grayscale image in ``[0, 255]``.
+        method: One of ``'gaussian3'``, ``'median3'``, or ``'ideal60'``.
+
+    Returns:
+        2D uint8 denoised grayscale image in ``[0, 255]``.
+
+    Raises:
+        ValueError: If ``method`` is not recognized.
+    """
 
     if method == "gaussian3":
         return smooth(image, "gaussian", 3)
@@ -91,6 +119,19 @@ def denoise(image, method):
 # =====================================
 
 def timed_stage(timings, stage, function, *args, **kwargs):
+    """Execute ``function(*args, **kwargs)`` and optionally record its wall time.
+
+    Args:
+        timings: Mutable dict mapping stage names to elapsed seconds, or ``None``
+            to skip timing.
+        stage: Key under which elapsed time is stored in ``timings``.
+        function: Callable to invoke.
+        *args: Positional arguments forwarded to ``function``.
+        **kwargs: Keyword arguments forwarded to ``function``.
+
+    Returns:
+        Return value of ``function(*args, **kwargs)``.
+    """
 
     if timings is None:
         return function(*args, **kwargs)
@@ -105,6 +146,27 @@ def timed_stage(timings, stage, function, *args, **kwargs):
 
 
 def run_candidate(gray, name, config, timings=None):
+    """Execute Pipeline A, B, or C with the provided parameter dictionary.
+
+    Pipeline A applies enhancement + Otsu thresholding. Pipeline B adds
+    denoising, optional Sobel sharpening, and adaptive thresholding. Pipeline C
+    adds morphology, optional 4-connected hole filling, small-object removal,
+    and 8-connected component measurements.
+
+    Args:
+        gray: 2D uint8 grayscale image with intensities in ``[0, 255]``.
+        name: Pipeline identifier (``'A'``, ``'B'``, or ``'C'``).
+        config: Dict of stage hyperparameters for the selected pipeline.
+        timings: Optional mutable dict populated with per-stage durations in seconds.
+
+    Returns:
+        Tuple ``(stages, measurements)`` where ``stages`` maps stage names to
+        2D uint8/bool arrays and ``measurements`` is a dict for Pipeline C or
+        ``None`` for Pipelines A and B.
+
+    Raises:
+        ValueError: If ``gray`` is not 2D uint8 or ``name`` is invalid.
+    """
 
     if gray.ndim != 2 or gray.dtype != np.uint8:
         raise ValueError("Expected uint8 grayscale")
@@ -259,6 +321,7 @@ def run_candidate(gray, name, config, timings=None):
 # =====================================
 
 def configs_a():
+    """Return the 4 enhancement-only candidate configurations for Pipeline A."""
 
     return [
         {"enhancement": method}
@@ -276,6 +339,7 @@ def configs_a():
 # =====================================
 
 def configs_b():
+    """Return the 24 candidate hyperparameter configs for Pipeline B."""
 
     configurations = []
 
@@ -310,6 +374,15 @@ def configs_b():
 # =====================================
 
 def configs_c(best_b):
+    """Return 36 Pipeline C post-processing configs extending ``best_b``.
+
+    Args:
+        best_b: Best Pipeline B configuration dictionary.
+
+    Returns:
+        List of 36 config dicts varying morphology method, kernel size/shape,
+        and minimum component area with ``fill_holes=True``.
+    """
 
     configurations = []
 
@@ -346,6 +419,14 @@ def configs_c(best_b):
 # =====================================
 
 def get_development():
+    """Load and verify the 463-image development split against baselines_dev.csv.
+
+    Returns:
+        List of development record dicts ``{organ, image, mask}``.
+
+    Raises:
+        ValueError: If total count != 665, dev count != 463, or membership differs.
+    """
 
     pairs = discover_pairs("data/raw")
 
@@ -396,6 +477,17 @@ def get_development():
 # =====================================
 
 def evaluate(dev, name, config):
+    """Evaluate one candidate config on the dev set and persist per-image/log CSVs.
+
+    Args:
+        dev: List of development dataset record dicts.
+        name: Pipeline identifier (``'A'``, ``'B'``, or ``'C'``).
+        config: Hyperparameter dictionary for ``run_candidate``.
+
+    Returns:
+        Dict containing ``run_id``, ``pipeline``, ``config``, ``mean_iou``,
+        ``std_iou``, ``mean_dice``, ``total_sec``, and ``images``.
+    """
 
     run_id = uuid4().hex[:12]
 
@@ -534,6 +626,16 @@ def evaluate(dev, name, config):
 # =====================================
 
 def optimize(dev, name, configurations):
+    """Evaluate all candidate configs for one pipeline and save the best JSON.
+
+    Args:
+        dev: List of development dataset record dicts.
+        name: Pipeline identifier (``'A'``, ``'B'``, or ``'C'``).
+        configurations: Iterable of candidate hyperparameter dicts.
+
+    Returns:
+        Result dict of the highest mean-IoU candidate configuration.
+    """
 
     results = []
 
@@ -678,6 +780,11 @@ def optimize(dev, name, configurations):
 # =====================================
 
 def save_summary(results):
+    """Compare optimized pipeline scores with initial baselines and save summary CSV.
+
+    Args:
+        results: Sequence of best-result dicts for Pipelines A, B, and C.
+    """
 
     initial_iou = {
 
@@ -786,6 +893,7 @@ def save_summary(results):
 # =====================================
 
 def main():
+    """Run grid-search optimization for Pipelines A, B, and C on the dev set only."""
 
     dev = get_development()
 

@@ -3,10 +3,37 @@ import numpy as np
 
 
 def spectrum(x):
+    """Compute the log-scaled centered 2D Fourier magnitude spectrum.
+
+    Applies ``log(1 + |fftshift(fft2(x))|)`` with periodic DFT boundaries.
+
+    Args:
+        x: 2D grayscale image array (integer or floating-point).
+
+    Returns:
+        2D float64 array of the same shape containing non-negative log magnitudes.
+    """
     return np.log1p(np.abs(np.fft.fftshift(np.fft.fft2(x))))
 
 
 def lowpass(x, cutoff=30, method='gaussian', order=2):
+    """Apply a centered radial frequency-domain low-pass filter.
+
+    Uses an unpadded 2D DFT (periodic wraparound boundary assumption).
+
+    Args:
+        x: 2D grayscale image array with intensities in ``[0, 255]``.
+        cutoff: Positive radial cutoff frequency ``D0`` in DFT bins.
+        method: Filter type: ``'gaussian'``, ``'butterworth'``, or ``'ideal'``.
+        order: Positive filter order used by ``'butterworth'``.
+
+    Returns:
+        2D uint8 filtered image clipped and rounded to ``[0, 255]``.
+
+    Raises:
+        ValueError: If ``cutoff`` or ``order`` is non-positive, or ``method`` is
+            unknown.
+    """
     if cutoff <= 0 or order <= 0:
         raise ValueError('positive cutoff and order required')
     h,w = x.shape

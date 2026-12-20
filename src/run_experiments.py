@@ -26,6 +26,7 @@ EXP = Path("experiments")
 
 
 def main():
+    """Verify optimized Pipelines A, B, and C against saved dev reference metrics."""
 
     parser = argparse.ArgumentParser()
 

@@ -1,3 +1,5 @@
+"""Compare spatial correlation and frequency-domain correlation on the dev split."""
+
 import csv
 import time
 from pathlib import Path
@@ -27,6 +29,18 @@ EXP.mkdir(exist_ok=True)
 
 
 def create_kernel(method, size):
+    """Build a normalized 2D mean or Gaussian smoothing kernel.
+
+    Args:
+        method: ``'mean'`` or ``'gaussian'``.
+        size: Positive odd kernel side length in pixels.
+
+    Returns:
+        2D float64 kernel array of shape ``(size, size)`` summing to ``1.0``.
+
+    Raises:
+        ValueError: If ``method`` is neither ``'mean'`` nor ``'gaussian'``.
+    """
 
     if method == "mean":
         return np.ones((size, size)) / size**2
@@ -39,6 +53,14 @@ def create_kernel(method, size):
 
 
 def to_uint8(image):
+    """Round a float array (stabilized at 9 decimals) and clip to uint8 ``[0, 255]``.
+
+    Args:
+        image: Floating-point 2D image array.
+
+    Returns:
+        2D uint8 array with values in ``[0, 255]``.
+    """
 
     # Stabilize numerical differences around rounding ties
     return np.clip(
@@ -49,6 +71,14 @@ def to_uint8(image):
 
 
 def segment(image):
+    """Segment a filtered grayscale image via Sobel, Otsu, and 5x5 elliptical erosion.
+
+    Args:
+        image: 2D uint8 grayscale image with intensities in ``[0, 255]``.
+
+    Returns:
+        2D boolean foreground nuclei mask.
+    """
 
     image = sharpen(image, "sobel", 1.0)
 
@@ -63,6 +93,12 @@ def segment(image):
 
 
 def save_csv(path, rows):
+    """Write a non-empty sequence of dicts to a UTF-8 CSV file.
+
+    Args:
+        path: Output CSV file path.
+        rows: Non-empty sequence of dicts sharing header column names.
+    """
 
     with open(
         path,
@@ -81,6 +117,7 @@ def save_csv(path, rows):
 
 
 def main():
+    """Verify spatial vs. frequency equivalence for mean/Gaussian kernels on dev."""
 
     pairs = discover_pairs("data/raw")
     dev, _ = split_dev_test(pairs)

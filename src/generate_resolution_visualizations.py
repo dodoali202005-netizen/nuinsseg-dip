@@ -1,3 +1,5 @@
+"""Generate spatial-resolution and gray-level quantization figures on the dev set."""
+
 import csv
 from pathlib import Path
 
@@ -26,6 +28,12 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 
 def save(fig, filename):
+    """Apply tight layout, save a Matplotlib figure under ``OUT``, and close it.
+
+    Args:
+        fig: Matplotlib ``Figure`` instance to export.
+        filename: Output PNG filename relative to ``results/extended_visualizations``.
+    """
 
     fig.tight_layout()
 
@@ -43,6 +51,14 @@ def save(fig, filename):
 
 
 def read_csv(filename):
+    """Read a UTF-8 CSV file from ``experiments/`` into a list of row dicts.
+
+    Args:
+        filename: CSV filename relative to ``experiments/``.
+
+    Returns:
+        List of dictionaries parsed by ``csv.DictReader``.
+    """
 
     with open(
         EXP / filename,
@@ -54,6 +70,12 @@ def read_csv(filename):
 
 
 def spatial_figure(gray, gt):
+    """Render degraded spatial resolutions (512..64) and Pipeline A/B/C masks.
+
+    Args:
+        gray: 2D uint8 grayscale image in ``[0, 255]``.
+        gt: 2D boolean ground-truth nuclei mask for IoU titles.
+    """
 
     sizes = [512, 256, 128, 64]
 
@@ -111,6 +133,12 @@ def spatial_figure(gray, gt):
 
 
 def gray_level_figure(gray, gt):
+    """Render quantized gray-level images (256..2) and Pipeline A/B/C masks.
+
+    Args:
+        gray: 2D uint8 grayscale image in ``[0, 255]``.
+        gt: 2D boolean ground-truth nuclei mask for IoU titles.
+    """
 
     levels = [256, 64, 16, 4, 2]
 
@@ -168,6 +196,7 @@ def gray_level_figure(gray, gt):
 
 
 def quantitative_figure():
+    """Plot mean IoU and Dice curves across spatial and gray-level degradations."""
 
     rows = read_csv(
         "resolution_comparison.csv"
@@ -264,6 +293,7 @@ def quantitative_figure():
 
 
 def image_quality_figure():
+    """Plot log-scale mean MSE and mean PSNR (dB) across degradation levels."""
 
     rows = read_csv(
         "resolution_comparison.csv"
@@ -333,6 +363,7 @@ def image_quality_figure():
 
 
 def main():
+    """Verify the dev split and export all four resolution-study figures."""
 
     pairs = discover_pairs("data/raw")
 

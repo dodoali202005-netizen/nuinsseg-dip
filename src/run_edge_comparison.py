@@ -1,3 +1,4 @@
+"""Compare classical edge detectors and boundary metrics on the development split."""
 
 import csv
 import json
@@ -22,6 +23,23 @@ SEED = 42
 
 
 def edge_response(image, method):
+    """Compute continuous edge magnitude using replicate border padding.
+
+    Uses ``cv2.BORDER_REPLICATE`` and ``cv2.CV_32F`` precision across all
+    operators (Roberts, Prewitt, Sobel 3x3, Laplacian ksize=1, and LoG with
+    5x5 Gaussian sigma=1.0 followed by Laplacian ksize=1).
+
+    Args:
+        image: 2D grayscale image array.
+        method: One of ``'roberts'``, ``'prewitt'``, ``'sobel'``,
+            ``'laplacian'``, or ``'log'``.
+
+    Returns:
+        2D float32 non-negative edge response magnitude array.
+
+    Raises:
+        ValueError: If ``method`` is not recognized.
+    """
 
     img = image.astype(np.float32)
     border = cv2.BORDER_REPLICATE
@@ -114,6 +132,17 @@ def edge_response(image, method):
 
 
 def detect_edges(image, method):
+    """Detect binary edges by min-max normalizing ``edge_response`` and applying Otsu.
+
+    Returns an all-False boolean mask if the response image is constant.
+
+    Args:
+        image: 2D grayscale image array.
+        method: Edge operator name accepted by ``edge_response``.
+
+    Returns:
+        2D boolean edge map with the same shape as ``image``.
+    """
 
     response = edge_response(image, method)
 
@@ -142,6 +171,14 @@ def detect_edges(image, method):
 
 
 def ground_truth_boundary(mask):
+    """Extract 1-pixel inner object boundary via 3x3 erosion with zero border padding.
+
+    Args:
+        mask: 2D binary/boolean foreground mask.
+
+    Returns:
+        2D boolean mask containing foreground pixels removed by erosion.
+    """
 
     mask = (mask > 0).astype(np.uint8)
 
@@ -160,6 +197,19 @@ def ground_truth_boundary(mask):
 
 
 def boundary_metrics(pred, gt, tolerance=2):
+    """Compute distance-tolerant boundary precision, recall, and F1 score.
+
+    Uses Euclidean distance transforms to determine whether predicted and
+    ground-truth boundary pixels lie within ``tolerance`` pixels of each other.
+
+    Args:
+        pred: 2D predicted boolean/binary boundary mask.
+        gt: 2D ground-truth boolean/binary boundary mask.
+        tolerance: Maximum Euclidean pixel distance counted as a match.
+
+    Returns:
+        Tuple ``(precision, recall, f1)`` of floats in ``[0.0, 1.0]``.
+    """
 
     pred = pred.astype(bool)
     gt = gt.astype(bool)
@@ -201,6 +251,17 @@ def boundary_metrics(pred, gt, tolerance=2):
 
 
 def edges_to_mask(edges):
+    """Reconstruct a solid binary mask from edges via close, fill-holes, and open.
+
+    Uses a 3x3 elliptical structuring element with OpenCV default border
+    handling for closing/opening and 4-connected ``binary_fill_holes``.
+
+    Args:
+        edges: 2D boolean/binary edge map.
+
+    Returns:
+        2D boolean reconstructed foreground mask.
+    """
 
     binary = edges.astype(np.uint8)
 
@@ -229,6 +290,7 @@ def edges_to_mask(edges):
 
 
 def main():
+    """Benchmark all five edge detectors on the 463-image development split."""
 
     pairs = discover_pairs("data/raw")
     dev, _ = split_dev_test(pairs)

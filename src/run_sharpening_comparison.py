@@ -1,3 +1,4 @@
+"""Compare Laplacian and Sobel sharpening methods on the development split."""
 
 import csv
 import json
@@ -17,7 +18,23 @@ from src.run_stage_comparisons import log_transform, segment
 
 
 def sharpen(image, method, strength):
-    """Apply the selected sharpening method."""
+    """Apply Laplacian or scaled Sobel sharpening with replicate border padding.
+
+    Uses ``cv2.CV_32F`` and ``cv2.BORDER_REPLICATE``. For ``'sobel'``, uses
+    ``ksize=3`` and ``scale=0.25`` before computing gradient magnitude and
+    subtracting ``strength * magnitude`` from the input.
+
+    Args:
+        image: 2D uint8 grayscale image with intensities in ``[0, 255]``.
+        method: ``'none'``, ``'laplacian'``, or ``'sobel'``.
+        strength: Non-negative scalar multiplier on the sharpening term.
+
+    Returns:
+        2D uint8 sharpened image clipped and rounded to ``[0, 255]``.
+
+    Raises:
+        ValueError: If ``method`` is not recognized.
+    """
 
     if method == "none":
         return image.copy()
@@ -66,6 +83,7 @@ def sharpen(image, method, strength):
 
 
 def main():
+    """Benchmark none, Laplacian, and Sobel sharpening strengths on 463 dev images."""
 
     pairs = discover_pairs("data/raw")
     dev, _ = split_dev_test(pairs)

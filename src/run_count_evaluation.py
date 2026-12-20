@@ -1,3 +1,5 @@
+"""Evaluate nuclei counting accuracy for Pipelines A, B, and C on the dev set."""
+
 import csv
 import time
 from pathlib import Path
@@ -27,6 +29,7 @@ EXP.mkdir(exist_ok=True)
 
 
 def main():
+    """Validate instance masks and compute count error metrics on 463 dev images."""
 
     pairs = discover_pairs("data/raw")
     dev, _ = split_dev_test(pairs)

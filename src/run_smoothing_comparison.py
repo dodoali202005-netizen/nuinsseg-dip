@@ -1,3 +1,4 @@
+"""Compare mean, Gaussian, and median spatial smoothing filters on the dev split."""
 
 import csv
 import json
@@ -17,7 +18,22 @@ from src.run_stage_comparisons import log_transform, segment
 
 
 def smooth(image, method, size):
-    """Apply the selected smoothing filter."""
+    """Apply spatial mean, Gaussian, or median smoothing with a square kernel.
+
+    Uses ``cv2.BORDER_REPLICATE`` for ``'mean'`` and ``'gaussian'``
+    (``sigmaX=0``); ``'median'`` uses OpenCV ``cv2.medianBlur``.
+
+    Args:
+        image: 2D uint8 grayscale image with intensities in ``[0, 255]``.
+        method: ``'none'``, ``'mean'``, ``'gaussian'``, or ``'median'``.
+        size: Positive odd kernel side length in pixels (ignored for ``'none'``).
+
+    Returns:
+        2D uint8 smoothed image of the same shape as ``image``.
+
+    Raises:
+        ValueError: If ``method`` is not recognized.
+    """
 
     if method == "none":
         return image.copy()
@@ -44,6 +60,7 @@ def smooth(image, method, size):
 
 
 def main():
+    """Benchmark mean, Gaussian, and median filters (sizes 3/5/7) on dev."""
 
     pairs = discover_pairs("data/raw")
     dev, _ = split_dev_test(pairs)

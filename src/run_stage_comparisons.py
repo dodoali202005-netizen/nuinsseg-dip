@@ -1,3 +1,4 @@
+"""Compare intensity enhancement methods on the 463-image development split."""
 
 import csv
 import json
@@ -75,6 +76,7 @@ def segment(image, method):
 
 
 def main():
+    """Benchmark raw and six enhancement transforms with Otsu + 3x3 opening on dev."""
 
     pairs = discover_pairs("data/raw")
     dev, _ = split_dev_test(pairs)

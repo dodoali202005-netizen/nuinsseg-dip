@@ -1,3 +1,4 @@
+"""Run controlled single-stage ablation studies for Pipeline C on the dev split."""
 
 import csv
 import json
@@ -24,6 +25,19 @@ EXP.mkdir(exist_ok=True)
 
 
 def run_ablation(gray, config, experiment):
+    """Execute Pipeline C with one designated stage disabled for ablation.
+
+    Args:
+        gray: 2D uint8 grayscale image with intensities in ``[0, 255]``.
+        config: Base Pipeline C configuration dictionary.
+        experiment: One of ``'full_pipeline'``, ``'no_enhancement'``,
+            ``'no_filtering'``, ``'no_sharpening'``, ``'no_morphology'``,
+            ``'no_hole_filling'``, or ``'no_small_object_removal'``.
+
+    Returns:
+        Tuple ``(stages, measurements)`` produced by
+        ``optimize_pipelines.run_candidate``.
+    """
 
     cfg = config.copy()
 
@@ -48,6 +62,7 @@ def run_ablation(gray, config, experiment):
     original_morphology = opt.apply_morphology
 
     def controlled_morphology(mask, method, *args, **kwargs):
+        """Pass through or skip morphological steps according to the ablation name."""
 
         if (
             experiment == "no_morphology"
@@ -74,6 +89,7 @@ def run_ablation(gray, config, experiment):
 
 
 def main():
+    """Run all seven Pipeline C ablation experiments (E0-E6) on 463 dev images."""
 
     config = json.loads(
         CONFIG.read_text(encoding="utf-8")

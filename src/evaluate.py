@@ -1,3 +1,4 @@
+"""Frozen held-out test-set evaluation and failure-case export for Pipeline C."""
 
 import csv
 import json
@@ -47,6 +48,12 @@ WORST.mkdir(parents=True, exist_ok=True)
 
 
 def save_csv(path, rows):
+    """Write a non-empty list of dictionaries to a UTF-8 CSV file.
+
+    Args:
+        path: Output CSV file path.
+        rows: Non-empty sequence of dicts sharing the same keys as header columns.
+    """
 
     with open(
         path, "w",
@@ -62,6 +69,15 @@ def save_csv(path, rows):
 
 
 def verify_split():
+    """Verify the 665-image stratified 463/202 split against baselines and manifest.
+
+    Confirms zero overlap between development and test sets, checks development
+    membership against ``experiments/baselines_dev.csv``, and verifies both
+    splits match ``configs/split_manifest.csv``.
+
+    Returns:
+        List of held-out test record dicts ``{organ, image, mask}``.
+    """
 
     pairs = discover_pairs(DATA)
 
@@ -107,6 +123,7 @@ def verify_split():
         manifest_rows = list(csv.DictReader(f))
 
     def actual_members(records):
+        """Return normalized ``(organ, image_rel, mask_rel)`` tuples for a split."""
 
         return {
             (
@@ -118,6 +135,7 @@ def verify_split():
         }
 
     def manifest_members(split):
+        """Return normalized ``(organ, image_rel, mask_rel)`` tuples from the manifest."""
 
         return {
             (
@@ -144,6 +162,17 @@ def verify_split():
 
 
 def summarize(rows):
+    """Aggregate segmentation, counting, and runtime metrics across evaluation rows.
+
+    Args:
+        rows: Sequence of per-image metric dicts containing ``iou``, ``dice``,
+            ``true_count``, ``predicted_count``, ``absolute_count_error``,
+            ``signed_count_error``, and ``runtime_ms``.
+
+    Returns:
+        Dict of summary statistics including mean/std/median/min/max IoU,
+        mean/std Dice, count MAE/RMSE/median/bias, and runtime totals in ms/s.
+    """
 
     ious = np.array([r["iou"] for r in rows])
     dices = np.array([r["dice"] for r in rows])
@@ -200,6 +229,20 @@ def summarize(rows):
 
 
 def make_overlay(rgb, pred, gt):
+    """Blend TP/FP/FN error colors onto an RGB tissue image.
+
+    Applies alpha=0.6 blending with green ``[0, 255, 0]`` for true positives,
+    red ``[255, 0, 0]`` for false positives, and blue ``[0, 100, 255]`` for
+    false negatives.
+
+    Args:
+        rgb: RGB uint8 image array of shape ``(H, W, 3)`` in ``[0, 255]``.
+        pred: 2D predicted foreground mask (bool or binary).
+        gt: 2D ground-truth foreground mask (bool or binary).
+
+    Returns:
+        RGB uint8 overlay image of shape ``(H, W, 3)`` clipped to ``[0, 255]``.
+    """
 
     pred = pred.astype(bool)
     gt = gt.astype(bool)
@@ -231,6 +274,14 @@ def make_overlay(rgb, pred, gt):
 
 
 def save_failure(rank, row, record, stages):
+    """Export per-stage images, error overlay, panel figure, and JSON for one failure case.
+
+    Args:
+        rank: 1-based failure rank ordered by ascending IoU.
+        row: Per-image evaluation dict containing metrics and failure metadata.
+        record: Dataset record dict with ``image`` and ``mask`` paths.
+        stages: Dict of intermediate Pipeline C image arrays (uint8 or bool).
+    """
 
     folder = WORST / (
         f"{rank:02d}_"
@@ -363,6 +414,12 @@ def save_failure(rank, row, record, stages):
 
 
 def main():
+    """Run frozen Pipeline C evaluation on the 202 held-out test images.
+
+    Verifies configuration SHA256 integrity, split membership, and instance
+    annotation coverage, writes per-image/per-organ/summary/runtime CSVs, and
+    exports visual artifacts for the 20 lowest-IoU test cases.
+    """
 
     print("=" * 65)
     print("FINAL HELD-OUT TEST EVALUATION")

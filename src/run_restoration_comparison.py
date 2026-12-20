@@ -1,8 +1,8 @@
+"""Evaluate baseline mean, Gaussian, and median restoration filters on dev."""
 
 import csv
 import json
 import time
-import cv2
 import numpy as np
 
 from datetime import date
@@ -22,6 +22,7 @@ SEED = 42
 
 
 def main():
+    """Benchmark none, mean, Gaussian, and median 3x3 filters across noise levels."""
 
     pairs = discover_pairs("data/raw")
     dev, _ = split_dev_test(pairs)
