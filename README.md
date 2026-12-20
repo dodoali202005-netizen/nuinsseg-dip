@@ -1,5 +1,31 @@
 
-# NuInsSeg-DIP
+# NuInsSeg-DIP | NUCLEUS Research Studio
+
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![Tests](https://img.shields.io/badge/Tests-229%20passed-brightgreen)
+![Method](https://img.shields.io/badge/Method-Classical%20DIP-orange)
+![Bonuses](https://img.shields.io/badge/Bonuses-5%20implemented-brightgreen)
+
+**CSE281 - Digital Image Processing**
+
+[Live Interactive Demo](https://nucleus-vision.streamlit.app) |
+[Final Evaluation](PHASE_4.md) |
+[Team Contributions](CONTRIBUTIONS.md)
+
+## Project Highlights
+
+| Metric | Result |
+|---|---:|
+| NuInsSeg images | 665 |
+| Development images | 463 |
+| Held-out test images | 202 |
+| Held-out mean IoU | 41.02% |
+| Held-out mean Dice | 56.14% |
+| External dataset mean IoU | 51.46% |
+| External dataset mean Dice | 67.70% |
+| Colab CPU evaluation time | 16.92 seconds |
+| Automated tests passed | 229 |
+| Bonus implementations | 5/5 |
 
 ## Classical Nuclei Segmentation and Morphological Analysis
 
@@ -18,6 +44,89 @@ machine learning or deep learning models.
   pipeline optimization and integration completed.
 - Google Colab CPU verification completed.
 - Phase 4: Ablation, robustness, held-out evaluation and failure analysis completed.
+
+## Bonus Implementations
+
+All five optional bonus features have been implemented.
+
+| Bonus | Implementation | Result |
+|---|---|---|
+| Automated testing and CI | Pytest and GitHub Actions | 229 local tests passed |
+| Lossless compression | RLE, Huffman, bit packing and PNG | 808 exact reconstructions |
+| Public interactive demo | Streamlit Research Studio | Public deployment |
+| Performance optimization | Cached frequency masks and FFT optimization | 14.76% pipeline runtime reduction |
+| External generalization | MoNuSeg testing dataset | Mean IoU 0.514556 |
+
+### Interactive Research Studio
+
+Explore the public application:
+
+https://nucleus-vision.streamlit.app
+
+Features include:
+
+- Interactive image upload and segmentation.
+- Original image and prediction comparison.
+- Intermediate pipeline stages.
+- Connected-component measurements.
+- Research analytics and benchmark comparisons.
+- Lossless compression analysis.
+- Failure analysis gallery.
+
+### Lossless Compression
+
+All 202 held-out predicted masks were evaluated.
+
+| Method | Overall compression ratio | Storage saving |
+|---|---:|---:|
+| RLE | 17.13x | 94.16% |
+| Binary Huffman | 8.00x | 87.50% |
+| Bit packing | 8.00x | 87.50% |
+| PNG | 50.21x | 98.01% |
+
+All 808 reconstruction checks passed.
+
+![Compression results](results/bonus/compression/compression_ratio.png)
+
+[Compression documentation](docs/bonus_compression.md)
+
+### Performance Optimization
+
+| Metric | Before | After |
+|---|---:|---:|
+| Mean pipeline runtime | 47.857 ms | 40.795 ms |
+| Mean IoU | 0.410177 | 0.410177 |
+| Mean Dice | 0.561410 | 0.561410 |
+
+- Runtime reduction: 14.76%.
+- Speedup: 1.173x.
+- All 202 held-out outputs remained identical.
+- All 396 synthetic equivalence checks passed.
+
+![Runtime comparison](results/bonus/performance/runtime_comparison.png)
+
+[Performance documentation](docs/bonus_performance.md)
+
+### External Dataset Generalization
+
+The frozen pipeline was evaluated on all 14 MoNuSeg
+testing images at their native 1000 x 1000 resolution.
+
+No parameter retuning was performed.
+
+| Method | Mean IoU | Mean Dice |
+|---|---:|---:|
+| Trivial threshold | 0.408483 | 0.570932 |
+| Otsu + Opening | 0.382056 | 0.544154 |
+| Frozen Pipeline C | 0.514556 | 0.677000 |
+
+![Generalization results](results/bonus/generalization/dataset_comparison.png)
+
+The external dataset is small and differs in resolution,
+tissue composition and annotation conventions. These results
+support generalization but do not establish universal performance.
+
+[Generalization documentation](docs/bonus_generalization.md)
 
 ## Project Objectives
 
@@ -253,7 +362,7 @@ Google Colab CPU runtime verification passed.
 - 311 recorded experiment log entries.
 - Extensive development experiments and held-out evaluation.
 - 48 restoration configurations.
-- 185 passing automated tests at the last local test execution.
+- 229 passing automated tests at the last local test execution.
 - 27 documented hand-worked examples.
 - 20 generated visualization figures.
 - Three verified integrated pipelines.
@@ -280,6 +389,17 @@ runtime requirement.
 Windows and Colab accuracy metrics matched to six
 decimal places. Canonical configuration hashes matched.
 
+## Held-Out Baseline Comparison
+
+| Method | Mean IoU |
+|---|---:|
+| Fixed threshold 127 | 0.167890 |
+| Otsu + 3x3 opening | 0.359349 |
+| Frozen Pipeline C | 0.410177 |
+
+Pipeline C improved mean IoU by 5.08 percentage points
+over the Otsu baseline on the held-out test set.
+
 ## Final Evaluation and Documentation
 
 - [Phase 4 results](PHASE_4.md)
@@ -287,6 +407,12 @@ decimal places. Canonical configuration hashes matched.
 - [Team contributions](CONTRIBUTIONS.md)
 - [Failure analysis](docs/failure_analysis.md)
 - [Reproducibility guide](docs/reproducibility.md)
+- [Final requirements audit](docs/final_requirements_audit.md)
+- [Code quality audit](docs/code_quality_audit.md)
+- [Compression bonus](docs/bonus_compression.md)
+- [Performance bonus](docs/bonus_performance.md)
+- [Generalization bonus](docs/bonus_generalization.md)
+- [Results notebook](notebooks/02_results.ipynb)
 
 ### Final Evaluation Commands
 
@@ -304,6 +430,10 @@ Preserve the existing manual failure analysis before rerunning it.
 
     nuinsseg-dip/
     |
+    |-- .github/workflows/
+    |-- .streamlit/
+    |-- app/
+    |-- benchmarks/
     |-- archive/
     |-- configs/
     |-- data/
@@ -343,7 +473,7 @@ python -m pytest tests -v
 
 Last recorded result:
 
-    185 passed
+    229 passed
 
 ## Running the Pipelines
 
