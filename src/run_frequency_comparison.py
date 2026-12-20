@@ -8,6 +8,7 @@ import numpy as np
 from datetime import date
 from pathlib import Path
 from uuid import uuid4
+from functools import lru_cache
 
 from src.data import discover_pairs, split_dev_test
 from src.data import load_image, load_mask
@@ -71,40 +72,31 @@ def frequency_mask(shape, method, cutoff, mode, order=2):
 
     return H
 
+@lru_cache(maxsize=32)
+def _cached_frequency_mask(shape, method, cutoff, mode, order):
+    """Cache the unshifted frequency transfer function."""
+
+    mask = frequency_mask(
+        shape, method, cutoff, mode, order
+    )
+
+    mask = np.fft.ifftshift(mask)
+    mask.setflags(write=False)
+
+    return mask
+
 
 def frequency_filter(
     image, method, cutoff, mode, order=2
 ):
-    """Apply an unpadded 2D DFT low-pass or high-frequency-emphasis filter.
-
-    Uses periodic wraparound DFT boundaries. When ``mode == 'highpass'``, adds
-    the filtered high-pass response back to the original image (gain=1.0).
-
-    Args:
-        image: 2D grayscale image array with intensities in ``[0, 255]``.
-        method: ``'none'``, ``'ideal'``, ``'butterworth'``, or ``'gaussian'``.
-        cutoff: Radial cutoff frequency ``D0`` in DFT bins (ignored when
-            ``method == 'none'``).
-        mode: ``'lowpass'`` or ``'highpass'``.
-        order: Butterworth filter order (default ``2``).
-
-    Returns:
-        2D uint8 filtered image clipped and rounded to ``[0, 255]``.
-    """
+    """Apply frequency filtering using a cached transfer function."""
 
     if method == "none":
         return image.copy()
 
     img = image.astype(np.float64)
 
-    # Forward Fourier Transform
-    F = np.fft.fft2(img)
-
-    # Move low frequencies to the center
-    F_shifted = np.fft.fftshift(F)
-
-    # Construct frequency filter
-    H = frequency_mask(
+    H = _cached_frequency_mask(
         img.shape,
         method,
         cutoff,
@@ -112,17 +104,13 @@ def frequency_filter(
         order
     )
 
-    # Apply filter
-    G = F_shifted * H
+    F = np.fft.fft2(img)
 
-    # Inverse Fourier Transform
-    restored = np.fft.ifft2(
-        np.fft.ifftshift(G)
-    ).real
+    G = F * H
 
-    # High-frequency emphasis
+    restored = np.fft.ifft2(G).real
+
     if mode == "highpass":
-
         restored = img + restored
 
     return np.rint(

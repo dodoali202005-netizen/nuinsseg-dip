@@ -1,5 +1,6 @@
 """Centered Fourier spectrum and radial low-pass filters."""
 import numpy as np
+from functools import lru_cache
 
 
 def spectrum(x):
@@ -16,38 +17,52 @@ def spectrum(x):
     return np.log1p(np.abs(np.fft.fftshift(np.fft.fft2(x))))
 
 
-def lowpass(x, cutoff=30, method='gaussian', order=2):
-    """Apply a centered radial frequency-domain low-pass filter.
+@lru_cache(maxsize=32)
+def _cached_lowpass_mask(h, w, cutoff, method, order):
+    """Cache an unshifted radial frequency-domain mask."""
 
-    Uses an unpadded 2D DFT (periodic wraparound boundary assumption).
+    d2 = (
+        (np.arange(h) - h // 2)[:, None] ** 2
+        + (np.arange(w) - w // 2)[None, :] ** 2
+    )
 
-    Args:
-        x: 2D grayscale image array with intensities in ``[0, 255]``.
-        cutoff: Positive radial cutoff frequency ``D0`` in DFT bins.
-        method: Filter type: ``'gaussian'``, ``'butterworth'``, or ``'ideal'``.
-        order: Positive filter order used by ``'butterworth'``.
+    if method == "gaussian":
+        mask = np.exp(-d2 / (2 * cutoff ** 2))
 
-    Returns:
-        2D uint8 filtered image clipped and rounded to ``[0, 255]``.
+    elif method == "butterworth":
+        mask = 1 / (1 + (d2 / cutoff ** 2) ** order)
 
-    Raises:
-        ValueError: If ``cutoff`` or ``order`` is non-positive, or ``method`` is
-            unknown.
-    """
-    if cutoff <= 0 or order <= 0:
-        raise ValueError('positive cutoff and order required')
-    h,w = x.shape
-    d2 = (np.arange(h)-h//2)[:,None]**2 + (np.arange(w)-w//2)[None,:]**2
-    if method == 'gaussian':
-        mask = np.exp(-d2/(2*cutoff**2))
-    elif method == 'butterworth':
-        mask = 1/(1+(d2/cutoff**2)**order)
-    elif method == 'ideal':
-        mask = d2 <= cutoff**2
+    elif method == "ideal":
+        mask = d2 <= cutoff ** 2
+
     else:
         raise ValueError(method)
-    f = np.fft.fftshift(np.fft.fft2(x))
-    return np.clip(np.rint(np.fft.ifft2(np.fft.ifftshift(f*mask)).real),0,255).astype(np.uint8)
+
+    mask = np.fft.ifftshift(mask)
+    mask.setflags(write=False)
+
+    return mask
+
+
+def lowpass(x, cutoff=30, method="gaussian", order=2):
+    """Apply low-pass filtering using a cached frequency mask."""
+
+    if cutoff <= 0 or order <= 0:
+        raise ValueError("positive cutoff and order required")
+
+    h, w = x.shape
+
+    mask = _cached_lowpass_mask(
+        h, w, cutoff, method, order
+    )
+
+    f = np.fft.fft2(x)
+
+    result = np.fft.ifft2(f * mask).real
+
+    return np.clip(
+        np.rint(result), 0, 255
+    ).astype(np.uint8)
 
 def frequency_correlate(x, kernel):
     """Frequency-domain correlation with reflect-101 padding."""

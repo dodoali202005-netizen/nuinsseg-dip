@@ -1,0 +1,2 @@
+images,repeats_per_image,exact_matches,original_mean_ms,optimized_mean_ms,runtime_reduction_pct,speedup,original_mean_iou,optimized_mean_iou,original_mean_dice,optimized_mean_dice
+202,3,202,47.857145050950905,40.79450940941506,14.757745440135716,1.1731271130302119,0.4101773328514487,0.4101773328514487,0.5614097797580054,0.5614097797580054
